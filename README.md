@@ -39,3 +39,7 @@ Static HTML site — printablemama.com (free printable paper templates: coloring
 - Never set `dangerous-clean-slate: true`.
 - Never rename secrets without verifying the live workflow first.
 - Keep the repo in sync with the live site — manual FileZilla uploads and repo pushes must not fight each other. Pick ONE deploy path per change.
+
+## Sync status — 13 Dec 2026
+
+Repo HTML + sitemap synced to the 2026-12-12 deploy ZIP (329 HTML files, sitemap 320 URLs) while the FTP workflow was disabled, after the owner reversed the October no-FTP decision. The old out-of-sync warning above no longer applies to HTML. Images (139 webp/jpg) are synced separately. Deploy = push to `main` -> GitHub Actions FTP upload-only to `/public_html/` (`dangerous-clean-slate: false`, never deletes).
