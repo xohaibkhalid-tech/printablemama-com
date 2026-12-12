@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Free Weekly Meal Planner Generator | PrintableMama</title>
+<meta name="description" content="Make a free printable weekly meal planner in seconds: pick your week, tick the meals you want, fill it with ideas or your own meals, and print it on one page. No sign-up.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PrintableMama">
+<meta property="og:title" content="Free Weekly Meal Planner Generator">
+<meta property="og:description" content="Make a free printable weekly meal planner in seconds: pick your week, tick the meals you want, fill it with ideas or your own meals, and print it on one page. No sign-up.">
+<meta property="og:image" content="https://printablemama.com/images/hero-coloring.jpg">
+<meta property="og:url" content="https://printablemama.com/weekly-meal-planner-generator.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Weekly Meal Planner Generator">
+<meta name="twitter:description" content="Make a free printable weekly meal planner in seconds: pick your week, tick the meals you want, fill it with ideas or your own meals, and print it on one page. No sign-up.">
+<meta name="twitter:image" content="https://printablemama.com/images/hero-coloring.jpg">
+<link rel="canonical" href="https://printablemama.com/weekly-meal-planner-generator.html">
+<link rel="alternate" hreflang="en" href="https://printablemama.com/weekly-meal-planner-generator.html" />
+<link rel="alternate" hreflang="x-default" href="https://printablemama.com/weekly-meal-planner-generator.html" />
+<style>
+/* PM-DESIGN-v13 */
+:root{  --sage:#2D5A4C;--sage-d:#1E3D33;--sage-soft:#EAF1ED;--sage-mist:#F4F8F5;
+  --terra:#C67B5C;--terra-d:#A55F42;--terra-soft:#F9EDE3;
+  --coral:#2D5A4C;--coral-d:#1E3D33;--teal:#C67B5C;--teal-d:#A55F42;--yellow:#C67B5C;--peach:#F5EFE8;--mint:#EDE8E0;
+  --cream:#FDFCF9;
+  --ink:#23282D;
+  --primary:#2D5A4C;
+  --primary-d:#1E3D33;
+  --accent:#C67B5C;
+  --accent-d:#A55F42;
+  --muted:#7A7268;
+  --line:#EAE2D3;
+  --card:#ffffff;
+  --shadow:0 10px 32px rgba(45,90,76,.10);
+}
+.badge.b-article{background:linear-gradient(135deg,var(--terra),var(--terra-d))}
+h1,h2,.logo{font-family:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px}
+a{color:var(--teal-d);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:2px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:18px;padding:12px 18px}
+.logo{font-size:26px;font-weight:800;color:var(--coral);letter-spacing:-.5px}
+.logo span{color:var(--coral-d)}
+.mainnav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.mainnav a{padding:8px 14px;border-radius:999px;font-weight:600;color:var(--ink);font-size:16px}
+.mainnav a:hover{background:var(--coral);color:#fff;text-decoration:none}
+.navdrop{position:relative;display:inline-flex;align-items:center}
+.dropmenu{display:none;position:absolute;top:100%;left:0;background:#fff;border:2px solid var(--line,#E2E8F0);border-radius:12px;box-shadow:0 14px 32px rgba(74,74,104,.16);min-width:215px;z-index:80;padding:6px}
+.dropmenu a{display:block;padding:10px 14px;border-radius:8px;font-weight:600;color:var(--ink,#2D3748);font-size:15px;white-space:nowrap}
+.mainnav .dropmenu a:hover,.mainnav .dropmenu a:focus,.mainnav .dropmenu a.active{background:#2D5A4C;color:#fff;text-decoration:none}
+.navdrop:hover .dropmenu,.navdrop:focus-within .dropmenu{display:block}
+@media(max-width:640px){.mainnav.open .navdrop{display:block}.mainnav.open .dropmenu{position:static;display:block;box-shadow:none;border:none;padding:2px 0 2px 14px;min-width:0}}
+.section{margin:38px 0}
+.section h2{font-size:28px;margin-bottom:6px;letter-spacing:-.3px}
+.section .sub{color:var(--muted);margin-bottom:18px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.pcard{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;
+transition:transform .15s;display:block;color:var(--ink)}
+.pcard:hover{transform:translateY(-3px);text-decoration:none;border-color:var(--teal)}
+.pcard .thumb{height:130px;display:flex;align-items:center;justify-content:center;font-size:56px}
+.pcard .body{padding:14px 16px}
+.pcard .body b{display:block;font-size:17px;margin-bottom:4px}
+.pcard .body small{color:var(--muted)}
+.btn{display:inline-block;background:var(--coral);color:#fff;font-weight:700;font-size:18px;
+border:0;border-radius:999px;padding:14px 34px;cursor:pointer;margin:6px 8px 6px 0}
+.btn:hover{background:var(--coral-d);text-decoration:none;color:#fff}
+.btn-teal{background:var(--teal)}
+.btn-teal:hover{background:var(--teal-d)}
+.btn-ghost{background:#fff;color:var(--sage-d);border:2px solid var(--sage)}
+.btn-ghost:hover{background:var(--sage-soft)}
+.breadcrumb{font-size:15px;color:var(--muted);margin:18px 0 6px}
+.page-hero{background:#fff;border:2px solid var(--line);border-radius:22px;padding:30px;margin:14px 0 24px}
+.page-hero h1{font-size:32px;letter-spacing:-.4px;margin-bottom:10px}
+.printable-box{background:#fff;border:2px solid var(--line);border-radius:22px;padding:26px;margin:20px 0;text-align:center}
+.faq{margin:26px 0}
+.faq details{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer}
+.faq h3.fq{display:inline;font-size:17px}
+/* print - DO NOT MODIFY */
+@page{size:A4;margin:10mm}
+@media print{.pm-newsletter{display:none!important}
+.site-header,.site-footer,.no-print,.breadcrumb,.faq,.related-sec,.btn-row,.newsletter,.cta,.prevnext,.page-desc,.page-hero,.share-row,.dl-panel{display:none!important}
+body{background:#fff;margin:0!important}
+.wrap{max-width:100%!important;margin:0!important;padding:0!important}
+.printable-box{border:0;padding:0;margin:0;background:#fff}
+#printArea{break-inside:avoid;width:100%!important;max-width:190mm!important;box-shadow:none!important;margin:0 auto!important;padding:0!important}
+#printArea svg{width:100%!important;height:auto!important;max-width:100%!important;max-height:277mm!important}
+#printArea>*{max-width:100%!important}
+#printArea{transform:none!important}}
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1.2px;
+padding:4px 12px;border-radius:999px;color:#fff;margin-bottom:8px}
+.b-printable{background:var(--coral)}
+.btn{border-radius:999px;padding:16px 40px;font-weight:800;box-shadow:0 8px 22px rgba(30,58,95,.35);
+transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:scale(1.05);box-shadow:0 12px 28px rgba(30,58,95,.45)}
+@keyframes bounceBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.btn-dl:hover{animation:bounceBtn .5s}
+.printable-box{background:linear-gradient(160deg,#F1F5F9,#E8EDF3);border:0;border-radius:26px;
+padding:36px 24px;box-shadow:var(--shadow)}
+#printArea{background:#fff;border-radius:10px;box-shadow:0 20px 50px rgba(74,74,104,.18);
+padding:22px;overflow-x:auto}
+#printArea svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.dl-panel{background:#fff;border-radius:18px;padding:22px;margin:22px 0;box-shadow:0 8px 24px rgba(74,74,104,.10);
+text-align:center}
+.dl-panel h3{font-size:20px;margin-bottom:6px}
+.dl-panel .opt{display:inline-block;margin:10px 14px;vertical-align:top;max-width:220px}
+.dl-panel .opt small{display:block;color:var(--muted);margin-top:6px}
+.share-row{display:flex;gap:10px;align-items:center;margin:20px 0;flex-wrap:wrap}
+.share-row span{font-weight:800}
+.share-row a{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+font-size:20px;background:#fff;box-shadow:0 4px 12px rgba(74,74,104,.12);transition:transform .18s}
+.share-row a:hover{transform:scale(1.15);text-decoration:none}
+.share-row a.sp{background:#E60023;color:#fff}
+.share-row a.sf{background:#1877F2;color:#fff}
+.share-row a.se{background:var(--yellow);color:var(--ink)}
+.share-row a.sx{background:#111;color:#fff}
+.page-hero{background:#fff;border:0;border-radius:24px;box-shadow:var(--shadow)}
+.logo{font-size:28px;font-weight:900}
+.mainnav a{font-weight:700}
+.faq details{border:0;box-shadow:0 4px 14px rgba(74,74,104,.08)}
+@media(max-width:600px){.page-hero h1{font-size:25px}.dl-panel .opt{display:block;margin:12px auto}}
+html{scroll-behavior:smooth}
+.meta-info{text-align:center;color:var(--muted);font-size:16px;margin:4px 0 8px}
+.site-footer{background:#fff;border-top:2px solid var(--line);margin-top:50px;padding:30px 0;color:var(--muted);font-size:15px}
+.site-footer .wrap{display:flex;gap:26px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.hamb{display:none;border:0;background:var(--peach);border-radius:12px;min-width:46px;height:46px;
+font-size:22px;line-height:1;cursor:pointer;color:var(--ink);margin-left:auto;padding:0 12px}
+@media(max-width:640px){
+  .hamb{display:block}
+  .site-header .wrap{flex-wrap:nowrap}
+  .mainnav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+  align-items:stretch;padding:10px 18px 18px;margin:0;border-bottom:2px solid var(--line);
+  box-shadow:0 20px 34px rgba(74,74,104,.16);z-index:70}
+  .mainnav.open{display:flex}
+  .mainnav a{padding:13px 12px;font-size:17px;border-radius:12px}
+  .mainnav a:hover{background:var(--coral);color:#fff}
+}
+@media(max-width:600px){
+  .pgrid{grid-template-columns:1fr}
+  .section{margin:30px 0}
+  .page-hero{padding:24px 18px}
+  .printable-box{padding:22px 14px}
+}
+.pm-newsletter{padding:56px 0}
+.pm-newsletter-inner{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:44px 32px;text-align:center;max-width:640px;margin:0 auto}
+.pm-newsletter-inner h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter-inner p{color:var(--muted);margin-bottom:20px}
+.pm-newsletter-inner form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pm-newsletter-inner input[type=email]{padding:13px 16px;border:1px solid var(--line);border-radius:10px;font-size:15px;min-width:260px;font-family:inherit}
+.pm-newsletter-inner button{padding:13px 26px;border:none;border-radius:10px;cursor:pointer;background:var(--primary);color:#fff;font-weight:700;font-size:15px}
+.pm-newsletter-inner button:hover{background:var(--primary-d)}
+@media print{.pm-newsletter{display:none!important}}
+.pm-newsletter::before{pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note,.pm-newsletter .form-msg{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+.pm-newsletter button:disabled{opacity:.6;cursor:wait}
+.form-msg{font-weight:700;margin-top:10px}
+
+/* Meal planner generator */
+.builder{background:#fff;border:2px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:28px;margin:20px 0}
+.builder h2{font-size:26px;margin-bottom:16px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:6px;font-size:16px}
+.field input[type="text"],.field input[type="date"],.field input[type="number"],.field select{width:100%;font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;background:#fff;color:var(--ink)}
+.field small{color:var(--muted);font-size:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.checks{display:flex;gap:18px;flex-wrap:wrap}
+.check{display:flex;gap:10px;align-items:center;font-weight:600;font-size:16px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--sage)}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.meal-sheet{text-align:center;font-family:'Inter',Arial,sans-serif;color:#23282D}
+.meal-sheet .ms-head{border-bottom:3px solid #2D5A4C;padding-bottom:8px;margin-bottom:12px}
+.meal-sheet .ms-head h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;color:#2D5A4C;margin:0 0 2px}
+.meal-sheet .ms-head p{font-size:13.5px;color:#6B7280;margin:0}
+.meal-sheet .ms-name{display:flex;gap:24px;justify-content:center;font-size:14px;font-weight:600;margin:0 0 12px;flex-wrap:wrap}
+.meal-sheet .ms-name span{border-bottom:1.5px dotted #6B7280;min-width:150px;display:inline-block}
+table.plan{width:100%;border-collapse:collapse;table-layout:fixed;font-size:13.5px}
+table.plan th,table.plan td{border:1.5px solid #D8D2C4;padding:7px 6px;vertical-align:top;text-align:left}
+table.plan th{background:#2D5A4C;color:#fff;font-size:12.5px;text-align:center;line-height:1.35}
+table.plan th small{display:block;font-weight:400;font-size:11px;opacity:.9}
+table.plan td.meal-label{background:#EAF1ED;font-weight:800;font-size:13px;color:#1E3D33;text-align:center;width:74px}
+table.plan td.cell{min-height:52px;height:52px;line-height:1.4;outline:none}
+table.plan td.cell:focus{background:#FFF8E6;box-shadow:inset 0 0 0 2px #C67B5C}
+table.plan td.cell:empty::before{content:""; }
+.shop{margin-top:14px;text-align:left}
+.shop h3{font-family:'Playfair Display',Georgia,serif;font-size:18px;color:#2D5A4C;margin-bottom:6px}
+.shop ul{list-style:none;columns:2;column-gap:28px}
+.shop li{border-bottom:1.5px dotted #B9B2A4;padding:5px 2px 5px 22px;position:relative;font-size:13.5px;min-height:26px;outline:none;break-inside:avoid}
+.shop li::before{content:"☐";position:absolute;left:0;top:5px;font-size:14px}
+.shop li:focus{background:#FFF8E6}
+.meal-foot{text-align:center;margin-top:12px;padding-top:8px;border-top:2px solid #EAE2D3;font-size:15px;font-weight:700;color:#2D5A4C}
+.meal-foot small{display:block;font-size:11.5px;color:#8a7a6d;font-weight:400;margin-top:2px}
+.howto{max-width:760px;margin:36px auto}
+.howto h2{font-size:28px;margin-bottom:14px}
+.howto p{margin-bottom:14px}
+.howto ul{margin:0 0 14px 22px}
+.howto li{margin-bottom:6px}
+@media(max-width:640px){.row2,.row3{grid-template-columns:1fr}.builder{padding:22px 18px}.meal-sheet .ms-head h2{font-size:23px}table.plan{font-size:11px}table.plan td.cell{height:44px}.shop ul{columns:1}}
+@media print{
+  table.plan{font-size:12px}
+  table.plan td.cell{height:48px}
+  .shop li{font-size:12.5px}
+  .meal-sheet .ms-head h2{font-size:24px}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PrintableMama","url":"https://printablemama.com/","description":"Free printable calendars, planners, coloring pages and learning tools.","inLanguage":["en","pt-BR"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://printablemama.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://printablemama.com/tools.html"}, {"@type": "ListItem", "position": 3, "name": "Weekly Meal Planner Generator", "item": "https://printablemama.com/weekly-meal-planner-generator.html"}]}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication",
+"name":"Weekly Meal Planner Generator",
+"applicationCategory":"UtilitiesApplication",
+"operatingSystem":"Web",
+"url":"https://printablemama.com/weekly-meal-planner-generator.html",
+"description":"A free web tool that builds a printable weekly meal plan: pick your week, choose which meals to plan, fill it with family-friendly meal ideas or your own meals, add a shopping list, and print it on one page.",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"author":{"@type":"Organization","name":"PrintableMama","url":"https://printablemama.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo",
+"name":"How to make a weekly meal plan",
+"description":"Build a printable weekly meal plan: pick your week, choose your meals, fill in ideas or your own meals, add a shopping list, and print it on one page.",
+"step":[
+{"@type":"HowToStep","name":"Pick your week","text":"Choose the Monday your plan starts from. The dates fill themselves in across the top of the planner, Monday to Sunday."},
+{"@type":"HowToStep","name":"Choose which meals to plan","text":"Tick breakfast, lunch, dinner and snacks — or just the ones you actually need. If you only ever plan dinners, tick dinner only and the planner stays simple."},
+{"@type":"HowToStep","name":"Fill it in","text":"Hit 'Fill my week with ideas' for a ready-made week of family meals, or click any box and type your own. Every box is editable, so change anything you like."},
+{"@type":"HowToStep","name":"Add your shopping list","text":"Write the things you need in the shopping list at the bottom of the page. Tick the boxes off as you shop, or leave them blank and fill them in by hand."},
+{"@type":"HowToStep","name":"Print and stick it up","text":"Hit Print and the whole week comes out on a single page. Stick it on the fridge where everyone can see it — and where nobody can ask 'what's for dinner?' anymore."}
+]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the weekly meal planner generator really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — free for personal and classroom use. Make as many meal plans as you like, print one or fifty, no sign-up and no watermark."}}, {"@type": "Question", "name": "Can I type my own meals instead of using the ideas?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every box on the planner is editable — click it and type. The 'Fill my week with ideas' button is just a starting point; swap any meal for one of your own."}}, {"@type": "Question", "name": "Does the planner include a shopping list?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is a shopping list at the bottom of the page with tick boxes. Type the things you need before you print, or leave the lines blank and write them in by hand."}}, {"@type": "Question", "name": "Can I plan dinners only?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tick just the meals you want to plan — breakfast, lunch, dinner or snacks. If you only plan dinners, the planner shows a single dinner row."}}, {"@type": "Question", "name": "Will it print on one page?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pick US Letter or A4 above the print button, then print at 100% scale. The whole week plus the shopping list fits on a single page on both sizes."}}], "url": "https://printablemama.com/weekly-meal-planner-generator.html"}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DW5LWKNPNT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DW5LWKNPNT');
+</script>
+<style id="pmPageStyle">@page{size:letter;margin:10mm}</style>
+<style>
+.pm-sizebar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--sage-mist,#F4F8F5);border:1.5px dashed var(--sage,#2D5A4C);border-radius:14px;padding:14px 16px;margin:18px 0}
+.pm-sizebar b{font-size:15px;color:var(--sage-d,#1E3D33)}
+.pm-sizebtn{padding:10px 18px;border-radius:10px;border:2px solid var(--sage,#2D5A4C);background:#fff;color:var(--sage-d,#1E3D33);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.pm-sizebtn.active{background:var(--sage,#2D5A4C);color:#fff}
+.pm-sizebar small{color:var(--muted,#6b7280);font-size:13px;width:100%}
+#printArea svg,.printable-box svg{display:block;margin:0 auto;height:auto}
+body.pm-letter #printArea svg,body.pm-letter .printable-box svg{width:196mm;max-width:100%}
+body.pm-a4 #printArea svg,body.pm-a4 .printable-box svg{width:190mm;max-width:100%}
+</style>
+</head>
+<body>
+<header class="site-header no-print"><div class="wrap">
+<a class="logo" href="index.html">Printable<span>Mama</span></a>
+<button class="hamb" aria-label="Menu" onclick="var n=this.parentElement.querySelector('.mainnav');n.classList.toggle('open');this.textContent=n.classList.contains('open')?'&#10005;':'&#9776;'">&#9776;</button><nav class="mainnav">
+<a href="index.html">Home</a>
+<a href="calendars.html">Calendars</a>
+<div class="navdrop"><a href="browse.html">Printables &#9662;</a><div class="dropmenu"><a href="kids.html">Kids</a><a href="planners-organization.html">Planners</a><a href="party-and-fun.html">Party</a><a href="teachers.html">Teachers</a><a href="business.html">Business</a><a href="cards-stationery.html">Cards &amp; Labels</a></div></div>
+<div class="navdrop"><a href="tools.html">Tools &#9662;</a><div class="dropmenu"><a href="tools.html">All Tools</a><a href="fancy-text-generator.html">Fancy Text</a><a href="typing-practice-sheets.html">Typing Practice</a></div></div>
+<div class="navdrop"><a href="learning.html">Learning &#9662;</a><div class="dropmenu"><a href="learning/teachers.html">For Teachers</a><a href="learning/students.html">For Students</a></div></div>
+<a href="articles/index.html">Blog</a>
+<a href="br/index.html">BR &#127463;&#127479;</a>
+</nav></div></header>
+<div class="wrap">
+<div class="breadcrumb no-print"><a href="index.html">Home</a> › <a href="tools.html">Tools</a> › Weekly Meal Planner Generator</div>
+<div class="page-hero"><h1>Weekly Meal Planner Generator</h1><div class="page-desc"><p>It is 5 o'clock, the kids are asking what is for dinner, and you have no idea. Again. A weekly meal plan fixes that — not because planning meals is fun, but because deciding once, on a Sunday, beats deciding seven times while someone is tugging at your sleeve.</p><p>This tool builds your plan in about a minute. Pick your week, tick the meals you actually want to plan, and either type in your own meals or let the button fill the week with family-friendly ideas. Print it, stick it on the fridge, and the 5 o'clock question answers itself.</p></div></div>
+<div class="meta-info no-print">🍽️ <b>Your whole week on one page</b> · 🖨️ 1 page · 🛒 shopping list included · ✏️ every box editable</div>
+
+<section class="builder no-print" aria-label="Build your meal plan">
+<h2>Build your meal plan</h2>
+<div class="row2">
+<div class="field"><label for="mp-title">Plan title</label><input type="text" id="mp-title" value="Our Weekly Meal Plan" maxlength="40"></div>
+<div class="field"><label for="mp-week">Week starting (Monday)</label><input type="date" id="mp-week"></div>
+</div>
+<div class="row2">
+<div class="field"><label for="mp-serves">Serves (people)</label><input type="number" id="mp-serves" value="4" min="1" max="20"></div>
+<div class="field"><label>Meals to plan</label>
+<div class="checks" style="margin-top:10px">
+<label class="check"><input type="checkbox" id="mp-b" checked> Breakfast</label>
+<label class="check"><input type="checkbox" id="mp-l" checked> Lunch</label>
+<label class="check"><input type="checkbox" id="mp-d" checked> Dinner</label>
+<label class="check"><input type="checkbox" id="mp-s"> Snacks</label>
+</div></div>
+</div>
+<div class="field"><label class="check"><input type="checkbox" id="mp-shop" checked> Include a shopping list</label>
+<small>Tick this to add a shopping list with tick boxes at the bottom of the page.</small></div>
+<div class="btn-row">
+<button class="btn btn-teal" id="mp-ideas" type="button">Fill my week with ideas 🍲</button>
+<button class="btn btn-ghost" id="mp-clear" type="button">Clear the plan</button>
+<button class="btn" id="mp-print" type="button">Print my plan</button>
+</div>
+<p style="margin-top:10px;color:var(--muted);font-size:15px">Tip: click any box on the plan below and type — every meal and every shopping-list line is editable.</p>
+</section>
+
+<div class="printable-box"><div id="printArea"><div class="meal-sheet" id="mp-sheet">
+<div class="ms-head"><h2 id="mp-sheet-title">Our Weekly Meal Plan</h2><p id="mp-sheet-sub">Week of Monday, 16 November 2026</p></div>
+<div class="ms-name"><span id="mp-nameline">Family: ____________________</span><span id="mp-servesline">Serves: 4</span></div>
+<table class="plan" id="mp-table">
+<thead><tr><th style="width:74px"></th><th>Mon<small></small></th><th>Tue<small></small></th><th>Wed<small></small></th><th>Thu<small></small></th><th>Fri<small></small></th><th>Sat<small></small></th><th>Sun<small></small></th></tr></thead>
+<tbody id="mp-body"></tbody>
+</table>
+<div class="shop" id="mp-shopbox"><h3>🛒 Shopping list</h3><ul id="mp-shoplist"></ul></div>
+<div class="meal-foot">What's for dinner? Check the fridge! 🍽️<small>© 2026 PrintableMama · Free for personal &amp; household use · printablemama.com</small></div>
+</div></div></div>
+
+<div class="pm-sizebar no-print"><b>📄 Paper size:</b>
+<button type="button" class="pm-sizebtn active" id="btnLetter" onclick="pmSetSize('letter')">🇺🇸 US Letter <span style="font-weight:400">(8.5 × 11 in)</span></button>
+<button type="button" class="pm-sizebtn" id="btnA4" onclick="pmSetSize('a4')">🇪🇺 A4 <span style="font-weight:400">(210 × 297 mm)</span></button>
+<small>Pick your paper, then press Print below. The whole week fits one page on both sizes — only the paper changes.</small></div>
+<div class="dl-panel no-print"><h3>⬇️ Download options</h3><div class="opt"><button class="btn btn-dl" onclick="window.print()">🖨️ Print</button><small>Print — best for paper</small></div></div>
+<div class="share-row no-print"><span>Share:</span><a class="sp" href="https://pinterest.com/pin/create/button/?url=https%3A//printablemama.com/weekly-meal-planner-generator.html&amp;description=Free%20Weekly%20Meal%20Planner%20Generator" aria-label="Share on Pinterest" title="Pinterest">📌</a><a class="sf" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//printablemama.com/weekly-meal-planner-generator.html" aria-label="Share on Facebook" title="Facebook">f</a><a class="se" href="mailto:?subject=Free%20Weekly%20Meal%20Planner%20Generator&amp;body=https%3A//printablemama.com/weekly-meal-planner-generator.html" aria-label="Share by email" title="Email">✉️</a><a class="sx" href="https://x.com/intent/tweet?url=https%3A//printablemama.com/weekly-meal-planner-generator.html&amp;text=Free%20Weekly%20Meal%20Planner%20Generator" aria-label="Share on X" title="X">𝕏</a></div>
+
+<section class="howto no-print" id="howto">
+<h2>How to use the weekly meal planner generator</h2>
+<p>Meal planning sounds like one of those things organised people do, and the rest of us just feel guilty about. It is not. It is just deciding what to eat before you are hungry, tired, and standing in front of an open fridge. The plan does not have to be fancy, and it does not have to be perfect. It just has to exist. Once it is written down, the whole week gets easier: one food shop instead of four, no last-minute takeaway because there was nothing in, and no more standing in the kitchen at half past five wondering what on earth to cook.</p>
+<p>Start by picking your week. The date picker defaults to the coming Monday, and the dates fill themselves in across the top of the planner, Monday to Sunday. Then choose which meals you actually want to plan. If you only ever struggle with dinners, tick dinner only — a planner with one row is a planner you will actually use. If school mornings are the chaos, add breakfast too. There is no rule that says you have to plan everything. Plan the meals that cause you stress and leave the rest alone.</p>
+<p>Now fill it in. You can click any box on the planner and type your own meals — the ones your family actually eats, the ones you know how to cook without looking at a recipe. Or hit "Fill my week with ideas" and the tool will suggest a week of family meals: pancakes and scrambled eggs for breakfast, wraps and pasta for lunch, spaghetti bolognese and roast chicken for dinner. Treat the ideas as a starting point, not a final answer. Swap anything your family will not eat, move meals to different days, and keep the ones that make everyone happy. A meal plan only works if the food on it is food your family will eat.</p>
+<p>Before you print, add your shopping list. Read down each day, write what you need, and tick the boxes off as you shop. One list, one trip, done. A few things that make a plan stick: keep two or three meals in regular rotation instead of cooking something new every night — nobody minds spaghetti bolognese twice a month. Put the easiest meal on your busiest day, and save the slow-cooked one for the weekend. And leave one night blank on purpose, or write "leftovers" on it. Life happens, plans change, and a blank night is not a failed plan — it is a plan with room to breathe. Print the page, stick it on the fridge, and let the 5 o'clock question answer itself.</p>
+</section>
+
+<div class="faq no-print"><h2>Frequently Asked Questions</h2>
+<details><summary><h3 class="fq">Is the weekly meal planner generator really free?</h3></summary><p>Yes — free for personal and classroom use. Make as many meal plans as you like, print one or fifty, no sign-up and no watermark.</p></details>
+<details><summary><h3 class="fq">Can I type my own meals instead of using the ideas?</h3></summary><p>Yes. Every box on the planner is editable — click it and type. The "Fill my week with ideas" button is just a starting point; swap any meal for one of your own.</p></details>
+<details><summary><h3 class="fq">Does the planner include a shopping list?</h3></summary><p>Yes. There is a shopping list at the bottom of the page with tick boxes. Type the things you need before you print, or leave the lines blank and write them in by hand.</p></details>
+<details><summary><h3 class="fq">Can I plan dinners only?</h3></summary><p>Yes. Tick just the meals you want to plan — breakfast, lunch, dinner or snacks. If you only plan dinners, the planner shows a single dinner row.</p></details>
+<details><summary><h3 class="fq">Will it print on one page?</h3></summary><p>Yes. Pick US Letter or A4 above the print button, then print at 100% scale. The whole week plus the shopping list fits on a single page on both sizes.</p></details>
+</div>
+<div class="section related-sec no-print"><h2>You May Also Like</h2><div class="pgrid">
+<a class="pcard" href="meal-planner-printable.html" data-keywords="meal planner printable"><div class="thumb">🍽️</div><div class="body"><span class="badge b-printable">PRINTABLE</span><b>Meal Planner Printable</b><small>A ready-made weekly meal planner to print as it is</small></div></a>
+<a class="pcard" href="chore-chart-maker.html" data-keywords="chore chart maker"><div class="thumb">🧹</div><div class="body"><span class="badge b-printable">TOOL</span><b>Chore Chart Maker</b><small>Build a chore chart with your own jobs</small></div></a>
+<a class="pcard" href="habit-tracker-generator.html" data-keywords="habit tracker generator"><div class="thumb">✅</div><div class="body"><span class="badge b-printable">TOOL</span><b>Habit Tracker Generator</b><small>Make a habit tracker for any goal</small></div></a>
+<a class="pcard" href="reading-log-printable.html" data-keywords="reading log printable"><div class="thumb">📚</div><div class="body"><span class="badge b-printable">PRINTABLE</span><b>Reading Log Printable</b><small>Track books and reading minutes</small></div></a>
+<a class="pcard" href="name-tracing-generator.html" data-keywords="name tracing generator"><div class="thumb">✏️</div><div class="body"><span class="badge b-printable">TOOL</span><b>Name Tracing Generator</b><small>Tracing sheets with any name on them</small></div></a>
+</div></div>
+</div>
+<section class="pm-newsletter no-print">
+  <div class="pm-newsletter-inner">
+    <h2>Get new printables every week</h2>
+    <p>One short email, every Monday morning. The week's best printables, no fluff.</p>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="access_key" value="b105f3ed-9340-45ed-8e2c-fc252a65b961">
+      <input type="hidden" name="subject" value="New PrintableMama subscriber">
+      <input type="hidden" name="from_name" value="PrintableMama">
+      <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+      <button type="submit">Join free</button>
+    </form>
+    <p class="pm-newsletter-note">No spam, unsubscribe anytime.</p>
+  </div>
+</section>
+<footer class="site-footer no-print"><div class="wrap">
+<div><b style="color:var(--coral)">PrintableMama</b> — free printables for moms &amp; teachers.<br>
+<small>&copy; 2026 PrintableMama. Made with care.</small></div>
+<nav style="display:flex;gap:18px;flex-wrap:wrap">
+<a href="/about.html">About</a><a href="contact.html">Contact</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><a href="articles/index.html">Blog</a>
+</nav></div></footer>
+<script>
+(function(){
+  var pt=(document.documentElement.lang||'').toLowerCase().indexOf('pt')===0;
+  var OK=pt?'Obrigado! Recebemos sua mensagem ✅':'Thank you! We got it ✅';
+  var ERR=pt?'Ops, algo deu errado. Tente de novo.':'Sorry, something went wrong. Please try again.';
+  var SEND=pt?'Enviando…':'Sending…';
+  document.querySelectorAll('form[action="https://api.web3forms.com/submit"]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var b=f.querySelector('button'),t=b?b.innerHTML:'';
+      if(b){b.disabled=true;b.innerHTML=SEND;}
+      var old=f.parentNode.querySelector('.form-msg'); if(old) old.remove();
+      fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var m=document.createElement('p');m.className='form-msg';m.setAttribute('role','status');
+          m.textContent=d.success?OK:ERR; f.after(m); if(d.success) f.reset();
+        })
+        .catch(function(){var m=document.createElement('p');m.className='form-msg';m.textContent=ERR;f.after(m);})
+        .finally(function(){if(b){b.disabled=false;b.innerHTML=t;}});
+    });
+  });
+})();
+</script>
+<script>
+function pmSetSize(s){
+  var st=document.getElementById('pmPageStyle');
+  if(st){st.textContent='@page{size:'+(s==='a4'?'A4':'letter')+';margin:10mm}';}
+  document.body.classList.toggle('pm-a4',s==='a4');
+  document.body.classList.toggle('pm-letter',s!=='a4');
+  var bl=document.getElementById('btnLetter'),ba=document.getElementById('btnA4');
+  if(bl){bl.classList.toggle('active',s!=='a4');}
+  if(ba){ba.classList.toggle('active',s==='a4');}
+}
+document.body.classList.add('pm-letter');
+</script>
+<script>
+/* Weekly meal planner generator */
+var MEALS={
+  breakfast:['Pancakes with berries','Scrambled eggs on toast','Overnight oats','French toast','Cereal & fruit','Yogurt & granola','Breakfast burritos','Peanut butter & banana toast','Smoothie bowls','Porridge with honey'],
+  lunch:['Tomato pasta','Grilled cheese & soup','Chicken wraps','Tuna sandwiches','Homemade pizza','Veggie fried rice','Jacket potatoes & beans','Pasta salad','Quesadillas','Soup & crusty bread'],
+  dinner:['Spaghetti bolognese','Roast chicken & veg','Fish fingers & chips','Beef stew','Chicken curry & rice','Tacos','Stir-fry noodles','Shepherd\u2019s pie','Salmon & new potatoes','Sausage & mash'],
+  snacks:['Apple slices & peanut butter','Popcorn','Cheese & crackers','Fruit salad','Banana muffins','Carrot sticks & hummus','Yogurt tubes','Rice cakes','Trail mix','Frozen grapes']
+};
+var MEAL_ROWS=[['b','Breakfast','breakfast'],['l','Lunch','lunch'],['d','Dinner','dinner'],['s','Snacks','snacks']];
+var DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function $(id){return document.getElementById(id);}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function nextMonday(){
+  var d=new Date();d.setHours(0,0,0,0);
+  var day=d.getDay(); /* 0 Sun .. 6 Sat */
+  var add=(8-day)%7; if(add===0) add=0; /* today if Monday */
+  d.setDate(d.getDate()+add);
+  return d;
+}
+function isoDate(d){
+  var m=('0'+(d.getMonth()+1)).slice(-2),day=('0'+d.getDate()).slice(-2);
+  return d.getFullYear()+'-'+m+'-'+day;
+}
+function parseDateInput(v){
+  var p=v.split('-'); if(p.length!==3) return nextMonday();
+  var d=new Date(+p[0],+p[1]-1,+p[2]);
+  if(isNaN(d.getTime())) return nextMonday();
+  d.setDate(d.getDate()-((d.getDay()+6)%7)); /* snap to that week's Monday */
+  return d;
+}
+function fmtLong(d){return DAYS[d.getDay()==0?6:d.getDay()-1]+', '+d.getDate()+' '+MONTHS[d.getMonth()]+' '+d.getFullYear();}
+function fmtShort(d){return d.getDate()+' '+MONTHS[d.getMonth()].slice(0,3);}
+function pick(arr,used){
+  var pool=arr.filter(function(x){return used.indexOf(x)<0;});
+  if(!pool.length) pool=arr.slice();
+  var v=pool[Math.floor(Math.random()*pool.length)];
+  used.push(v); return v;
+}
+function selectedRows(){
+  return MEAL_ROWS.filter(function(r){return $('mp-'+r[0]).checked;});
+}
+function render(){
+  var title=($('mp-title').value||'Our Weekly Meal Plan').trim();
+  var monday=parseDateInput($('mp-week').value);
+  var serves=parseInt($('mp-serves').value,10)||4;
+  $('mp-sheet-title').textContent=title;
+  var sun=new Date(monday); sun.setDate(sun.getDate()+6);
+  $('mp-sheet-sub').textContent='Week of '+fmtLong(monday)+' — '+fmtLong(sun);
+  $('mp-servesline').textContent='Serves: '+serves;
+  /* day headers */
+  var ths=document.querySelectorAll('#mp-table thead th');
+  for(var i=0;i<7;i++){
+    var d=new Date(monday); d.setDate(d.getDate()+i);
+    var sm=ths[i+1].querySelector('small');
+    if(sm) sm.textContent=fmtShort(d);
+  }
+  /* rows: keep existing cell text, rebuild only when meal set changes */
+  var rows=selectedRows();
+  var body=$('mp-body');
+  var key=rows.map(function(r){return r[0];}).join(',');
+  if(body.getAttribute('data-key')!==key){
+    var html='';
+    rows.forEach(function(r){
+      html+='<tr><td class="meal-label">'+r[1]+'</td>';
+      for(var c=0;c<7;c++){html+='<td class="cell" contenteditable="true" spellcheck="false"></td>';}
+      html+='</tr>';
+    });
+    body.innerHTML=html;
+    body.setAttribute('data-key',key);
+  }
+  /* shopping list visibility */
+  $('mp-shopbox').style.display=$('mp-shop').checked?'':'none';
+}
+function buildShop(){
+  var ul=$('mp-shoplist');
+  if(!ul.children.length){
+    var html='';
+    for(var i=0;i<10;i++){html+='<li contenteditable="true" spellcheck="false"></li>';}
+    ul.innerHTML=html;
+  }
+}
+function fillIdeas(){
+  render();
+  var rows=selectedRows();
+  var body=$('mp-body');
+  rows.forEach(function(r,rowIdx){
+    var used=[];
+    var tr=body.children[rowIdx];
+    if(!tr) return;
+    for(var c=0;c<7;c++){
+      tr.children[c+1].textContent=pick(MEALS[r[2]],used);
+    }
+  });
+  $('mp-sheet').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function clearPlan(){
+  render();
+  document.querySelectorAll('#mp-body td.cell').forEach(function(td){td.textContent='';});
+  document.querySelectorAll('#mp-shoplist li').forEach(function(li){li.textContent='';});
+}
+/* init */
+(function(){
+  var m=nextMonday();
+  $('mp-week').value=isoDate(m);
+  buildShop();
+  render();
+  ['mp-title','mp-week','mp-serves','mp-b','mp-l','mp-d','mp-s','mp-shop'].forEach(function(id){
+    $(id).addEventListener('input',render);
+    $(id).addEventListener('change',render);
+  });
+  $('mp-ideas').addEventListener('click',fillIdeas);
+  $('mp-clear').addEventListener('click',clearPlan);
+  $('mp-print').addEventListener('click',function(){render();window.print();});
+})();
+</script>
+</body>
+</html>

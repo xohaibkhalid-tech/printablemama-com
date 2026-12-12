@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Typing Practice Sheets — Free Printable Kit | PrintableMama</title>
-<meta name="description" content="Free printable typing practice kit for students: finger placement chart, 3 timed practice paragraphs &amp; a WPM/accuracy log sheet. Print clean A4 pages — no sign-up.">
+<meta name="description" content="Free printable typing practice kit for students: finger placement chart, 3 timed practice paragraphs and a WPM/accuracy log. Print clean A4 pages, no sign-up.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,260 +27,173 @@
 {"@type":"HowToStep","name":"Record your score in the log","text":"Count your words per minute and accuracy, then write the date, WPM and accuracy in the practice log sheet. Repeat weekly to watch your speed climb."}
 ]}
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PrintableMama","url":"https://printablemama.com/","description":"Free printable calendars, planners, coloring pages and learning tools.","inLanguage":["en","pt-BR"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://printablemama.com/"},{"@type":"ListItem","position":2,"name":"Learning","item":"https://printablemama.com/learning.html"},{"@type":"ListItem","position":3,"name":"Typing Practice Sheets","item":"https://printablemama.com/typing-practice-sheets.html"}]}</script>
+<script>
+function downloadSVG(svgId, filename){
+  var s = document.getElementById(svgId);
+  if(!s){ alert('Sorry, download is not available.'); return; }
+  var blob = new Blob([new XMLSerializer().serializeToString(s)], {type:'image/svg+xml'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+</script>
 <style>
-/* PM-DESIGN-v12 */
-/* PrintableMama design tokens — v12 foundation */
-:root{  --coral:#1B4D3E;--coral-d:#143A2F;--teal:#C67B5C;--teal-d:#A96645;--yellow:#C67B5C;--peach:#F5EFE8;--mint:#EDE8E0;
-  --cream:#FDFCFB;
-  --ink:#1A2332;
-  --primary:#1B4D3E;
-  --primary-d:#143A2F;
-  --accent:#C67B5C;
-  --accent-d:#A96645;
-  --muted:#6B7280;
-  --line:#E8E0D5;
+/* PM-DESIGN-v13 PREMIUM — warm mom-blog aesthetic */
+:root{
+  --sage:#2D5A4C;--sage-d:#1E3D33;--sage-soft:#EAF1ED;--sage-mist:#F4F8F5;
+  --terra:#C67B5C;--terra-d:#A55F42;--terra-soft:#F9EDE3;--terra-glow:rgba(198,123,92,.14);
+  --gold:#D4A853;--gold-soft:#FAF3E3;
+  --cream:#FDFCF9;--paper:#FFFFFF;
+  --ink:#23282D;--ink-soft:#3A4148;
+  --muted:#7A7268;--faint:#A89E90;
+  --line:#EAE2D3;--line-soft:#F2EDE1;
   --card:#ffffff;
-  --shadow:0 10px 30px rgba(27,77,62,.10);
+  --shadow-sm:0 2px 8px rgba(45,90,76,.07);
+  --shadow:0 10px 32px rgba(45,90,76,.10);
+  --shadow-lg:0 20px 48px rgba(45,90,76,.16);
+  --radius:20px;--radius-sm:14px;
 }
+h1,h2,.logo{font-family:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Inter",-apple-system,"Segoe UI",Arial,sans-serif;background:#FDFCFB;color:var(--ink);line-height:1.7;font-size:17px}
-h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif}
-a{color:var(--teal);text-decoration:none}
-a:hover{text-decoration:underline;color:var(--terra-d)}
-.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-.site-header{position:sticky;top:0;z-index:50;background:#FDFCFB;border-bottom:1px solid var(--line)}
-.site-header .wrap{display:flex;align-items:center;gap:18px;padding:12px 20px}
-.logo{font-size:26px;font-weight:700;color:var(--ink);letter-spacing:-.5px}
-.logo span{color:var(--coral-d)}
-.mainnav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
-.mainnav a{padding:8px 14px;border-radius:999px;font-weight:600;color:var(--ink);font-size:15.5px}
-.mainnav a:hover{background:var(--coral);color:#fff;text-decoration:none}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+background:var(--cream);color:var(--ink);line-height:1.7;font-size:17px;
+-webkit-font-smoothing:antialiased}
+a{color:var(--sage);text-decoration:none;transition:color .15s}
+a:hover{color:var(--terra-d)}
+::selection{background:var(--terra-soft);color:var(--sage-d)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(253,252,249,.97);
+backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(45,90,76,.05)}
+.site-header .wrap{display:flex;align-items:center;gap:20px;padding:14px 22px}
+.logo{font-size:28px;font-weight:800;color:var(--sage);letter-spacing:-.5px}
+.logo span{color:var(--terra)}
+.mainnav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.mainnav a{padding:9px 16px;border-radius:999px;font-weight:600;color:var(--ink-soft);font-size:15.5px;transition:all .18s}
+.mainnav a:hover{background:var(--sage-soft);color:var(--sage);text-decoration:none}
 .navdrop{position:relative;display:inline-flex;align-items:center}
-.dropmenu{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 32px rgba(26,26,26,.12);min-width:215px;z-index:80;padding:6px}
-.dropmenu a{display:block;padding:10px 14px;border-radius:8px;font-weight:600;color:var(--ink);font-size:15px;white-space:nowrap}
-.mainnav .dropmenu a:hover,.mainnav .dropmenu a:focus{background:var(--coral);color:#fff;text-decoration:none}
-.navdrop:hover .dropmenu,.navdrop:focus-within .dropmenu{display:block}
-.hamb{display:none;border:1px solid var(--line);background:#fff;border-radius:8px;font-size:20px;padding:6px 12px;cursor:pointer;color:var(--ink)}
-@media(max-width:640px){.hamb{display:block}.mainnav{display:none;flex-direction:column;width:100%}.mainnav.open{display:flex}.navdrop{display:block}.navdrop .dropmenu{position:static;display:block;box-shadow:none;border:none;padding:2px 0 2px 14px;min-width:0}}
-.breadcrumb{font-size:14.5px;color:var(--muted);margin:20px 0 6px}
-.page-head{margin:10px 0 24px;text-align:center}
-.page-head h1{font-size:42px;line-height:1.2;margin-bottom:10px;letter-spacing:-.5px}
-.page-head h1 .accent{color:var(--terra)}
-.page-head p{font-size:18px;color:var(--muted);max-width:660px;margin:0 auto}
-.intro{max-width:760px;margin:0 auto 36px;color:#2b2b2b}
-.intro p{margin-bottom:14px}
-.sheet{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:34px;margin:34px 0;page-break-inside:avoid}
-.sheet h2{font-size:28px;margin-bottom:6px}
-.sheet h2 .accent{color:var(--terra)}
-.sheet .sheet-sub{color:var(--muted);margin-bottom:18px}
-.sheet-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.badge{display:inline-block;background:var(--teal);color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:5px 14px}
-.badge.terra{background:var(--terra)}
-.legend{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 4px;font-size:14px;color:var(--muted)}
-.legend span{display:inline-flex;align-items:center;gap:6px}
-.sw{display:inline-block;width:16px;height:16px;border-radius:4px;border:1px solid rgba(0,0,0,.15)}
-kbd.homerow-note{font-family:Inter,sans-serif;font-size:14px}
-.para{font-size:18px;line-height:2;background:repeating-linear-gradient(#fff,#fff 35px,#f3efe8 35px,#f3efe8 36px);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:14px 0}
-.para-meta{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;color:var(--muted);margin-bottom:6px}
-.timer-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0}
-.timer{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--teal)}
-.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:700;font-size:16px;border:0;border-radius:999px;padding:12px 30px;cursor:pointer}
-.btn:hover{background:var(--teal-d);text-decoration:none;color:#fff}
-.btn-terra{background:var(--terra)}
-.btn-terra:hover{background:var(--terra-d)}
-table.log{width:100%;border-collapse:collapse;margin-top:14px;font-size:16px}
-table.log th,table.log td{border:1.5px solid var(--ink);padding:12px 10px;text-align:left}
-table.log th{background:#f1ece4;font-family:"Playfair Display",serif;font-size:17px}
-table.log td{height:44px}
-.related{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;margin:44px 0}
-.related h2{font-size:24px;margin-bottom:14px}
-.related ul{list-style:none;display:grid;gap:10px}
-.related a{font-weight:600}
-.site-footer{background:#fff;border-top:1px solid var(--line);margin-top:50px;padding:30px 0;color:var(--muted);font-size:15px}
-.site-footer .wrap{display:flex;gap:26px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.site-footer b{color:var(--teal)}
-.kb{width:100%;height:auto;display:block;margin:8px 0}
-@media(max-width:640px){.page-head h1{font-size:32px}.sheet{padding:22px}}
-@page{size:A4;margin:14mm}
+.dropmenu{display:none;position:absolute;top:calc(100% + 8px);left:0;background:#fff;
+border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);
+min-width:230px;z-index:80;padding:8px}
+.dropmenu a{display:block;padding:11px 16px;border-radius:10px;font-weight:600;color:var(--ink-soft);font-size:15px;white-space:nowrap}
+.mainnav .dropmenu a:hover,.mainnav .dropmenu a:focus,.mainnav .dropmenu a.active{background:var(--sage);color:#fff;text-decoration:none}
+.navdrop:hover .dropmenu,.navdrop:focus-within .dropmenu{display:block;animation:dropIn .18s ease}
+@keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:640px){.mainnav.open .navdrop{display:block}.mainnav.open .dropmenu{position:static;display:block;box-shadow:none;border:none;padding:2px 0 2px 14px;min-width:0}}
+.hamb{display:none;background:var(--sage-soft);border:1px solid var(--line);border-radius:10px;
+padding:8px 14px;font-size:20px;cursor:pointer;color:var(--sage)}
+@media(max-width:860px){.hamb{display:block}.mainnav{display:none}.mainnav.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 18px;box-shadow:var(--shadow)}}
+/* ---------- hero ---------- */
+.page-hero{background:linear-gradient(165deg,#FFFFFF 0%,var(--sage-mist) 55%,#F5EFE2 100%);
+border:1px solid var(--line);border-radius:28px;padding:52px 40px;margin:22px 0 28px;
+box-shadow:var(--shadow);position:relative;overflow:hidden;text-align:center}
+.page-hero::before{content:"";position:absolute;inset:0;
+background:radial-gradient(700px 240px at 50% -60px,var(--terra-glow),transparent 70%);
+pointer-events:none}
+.page-hero::after{content:"";position:absolute;bottom:-2px;left:10%;right:10%;height:3px;
+background:linear-gradient(90deg,transparent,var(--terra),transparent);border-radius:3px;opacity:.5}
+.page-hero h1{font-size:clamp(30px,4.4vw,46px);line-height:1.18;letter-spacing:-.5px;
+margin-bottom:14px;position:relative;color:var(--sage-d)}
+.page-hero .page-desc{position:relative;max-width:720px;margin:0 auto;color:var(--ink-soft);font-size:18px}
+.page-hero .page-desc p{margin-bottom:12px}
+.meta-info{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 8px;
+font-size:15px;color:var(--muted);font-weight:600}
+.meta-info span{background:#fff;border:1px solid var(--line);border-radius:999px;
+padding:7px 18px;box-shadow:var(--shadow-sm)}
+/* ---------- sections & cards ---------- */
+.section{margin:46px 0}
+.section h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px;letter-spacing:-.4px;color:var(--sage-d)}
+.section .sub{color:var(--muted);margin-bottom:22px;font-size:17px;max-width:700px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+overflow:hidden;transition:transform .22s cubic-bezier(.2,.7,.3,1.2),box-shadow .22s,border-color .22s;
+display:block;color:var(--ink);box-shadow:var(--shadow-sm);position:relative}
+.pcard:hover{transform:translateY(-6px);text-decoration:none;border-color:var(--terra);
+box-shadow:var(--shadow-lg)}
+.pcard .thumb{min-height:140px;display:flex;align-items:center;justify-content:center;
+font-size:60px;background:linear-gradient(180deg,var(--sage-mist) 0%,#fff 100%);
+border-bottom:1px solid var(--line-soft);padding:24px 16px;position:relative;overflow:hidden}
+.pcard .thumb::after{content:"";position:absolute;inset:0;
+background:radial-gradient(200px 100px at 50% 0%,rgba(255,255,255,.7),transparent 70%);pointer-events:none}
+.pcard .body{padding:18px 20px 20px}
+.pcard .body b{display:block;font-size:17.5px;margin-bottom:6px;letter-spacing:-.2px;
+color:var(--ink);line-height:1.35}
+.pcard:hover .body b{color:var(--sage)}
+.pcard .body small{color:var(--muted);font-size:14.5px;line-height:1.55;display:block}
+/* badges */
+.badge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+padding:5px 13px;border-radius:999px;color:#fff;margin-bottom:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.b-printable{background:linear-gradient(135deg,var(--sage),var(--sage-d))}
+.badge.b-new{background:linear-gradient(135deg,var(--terra),var(--terra-d))}
+.badge.b-popular{background:linear-gradient(135deg,var(--gold),#B8933F)}
+/* ---------- buttons ---------- */
+.btn{display:inline-block;background:linear-gradient(135deg,var(--sage),var(--sage-d));
+color:#fff;font-weight:700;font-size:17px;border:0;border-radius:999px;
+padding:15px 38px;cursor:pointer;margin:6px 8px 6px 0;
+box-shadow:0 8px 20px rgba(45,90,76,.28);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 12px 28px rgba(45,90,76,.38);
+text-decoration:none;color:#fff}
+.btn:active{transform:translateY(0)}
+.btn-teal{background:linear-gradient(135deg,var(--terra),var(--terra-d));
+box-shadow:0 8px 20px rgba(198,123,92,.30)}
+.btn-teal:hover{box-shadow:0 12px 28px rgba(198,123,92,.42)}
+.btn-dl{animation:none}
+@keyframes bounceBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.btn-dl:hover{animation:bounceBtn .5s}
+/* ---------- misc content blocks ---------- */
+.breadcrumb{font-size:14.5px;color:var(--muted);margin:20px 0 8px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--sage)}
+.printable-box{background:#fff;border:1px solid var(--line);border-radius:24px;
+padding:32px;margin:24px 0;text-align:center;box-shadow:var(--shadow)}
+.faq{margin:30px 0}
+.faq h2{margin-bottom:16px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+padding:16px 20px;margin-bottom:12px;box-shadow:var(--shadow-sm);transition:border-color .15s}
+.faq details:hover{border-color:var(--terra)}
+.faq details[open]{border-color:var(--sage)}
+.faq summary{font-weight:700;cursor:pointer;color:var(--sage-d);font-size:16.5px}
+.faq summary::marker{color:var(--terra)}
+.faq details p{margin-top:10px;color:var(--ink-soft)}
+.related-sec{margin:36px 0}
+/* footer */
+.site-footer{margin-top:60px;border-top:1px solid var(--line);background:#fff;
+padding:36px 0}
+.site-footer .wrap{display:flex;justify-content:space-between;align-items:center;
+gap:20px;flex-wrap:wrap}
+.site-footer nav a{color:var(--muted);font-weight:600;font-size:15px}
+.site-footer nav a:hover{color:var(--sage)}
+/* newsletter */
+.pm-newsletter{background:linear-gradient(150deg,var(--sage) 0%,var(--sage-d) 100%);
+border-radius:24px;padding:36px;margin:40px 0;color:#fff;text-align:center;
+box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.pm-newsletter::before{content:"";position:absolute;inset:0;
+background:radial-gradient(500px 200px at 50% -50px,rgba(255,255,255,.12),transparent 70%);pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter p{opacity:.92;position:relative;max-width:520px;margin:0 auto 18px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+/* print - DO NOT MODIFY */
+@page{size:A4;margin:10mm}
 @media print{.pm-newsletter{display:none!important}
-  body{background:#fff;font-size:13px}
-  .no-print,.site-header,.site-footer,.breadcrumb,.timer-row,.page-head .btn-row{display:none!important}
-  .wrap{max-width:none;padding:0}
-  .sheet{box-shadow:none;border:none;border-radius:0;padding:0;margin:0 0 18px;page-break-inside:avoid}
-  .page-head{margin:0 0 10px}
-  .page-head h1{font-size:30px}
-  .intro{margin-bottom:14px}
-  .para{font-size:15px;line-height:2}
-  .related{page-break-before:always}
-  a{color:var(--ink);text-decoration:none}
-}
-
-/* PM-DESIGN-v12 */
-/* PM-DESIGN-v12 */
-/* PrintableMama card system — v12 foundation */
-.pm-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
-  gap:20px;
-}
-.pm-card{
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:12px;
-  box-shadow:var(--shadow);
-  overflow:hidden;
-  display:flex;
-  flex-direction:column;
-  position:relative;
-  transition:transform .18s ease,box-shadow .18s ease;
-  text-decoration:none;
-  color:var(--ink);
-}
-.pm-card:hover{
-  transform:translateY(-4px);
-  box-shadow:0 16px 40px rgba(27,77,62,.16);
-}
-.pm-thumb{
-  aspect-ratio:4/3;
-  background:linear-gradient(135deg,var(--primary) 0%,var(--primary-d) 100%);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  overflow:hidden;
-  position:relative;
-}
-.pm-thumb img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-.pm-thumb-letter{
-  font-family:'Playfair Display',Georgia,serif;
-  font-weight:800;
-  font-size:64px;
-  color:rgba(255,255,255,.9);
-  line-height:1;
-}
-.pm-body{
-  padding:14px 16px 16px;
-  display:flex;
-  flex-direction:column;
-  gap:8px;
-  flex:1;
-}
-.pm-avatar-row{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  font-size:13px;
-  font-weight:600;
-  color:var(--muted);
-}
-.pm-avatar{
-  width:28px;
-  height:28px;
-  border-radius:50%;
-  background:var(--primary);
-  color:#fff;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:.5px;
-  flex:none;
-}
-.pm-title{
-  font-family:'Playfair Display',Georgia,serif;
-  font-size:18px;
-  font-weight:700;
-  line-height:1.3;
-  margin:0;
-}
-.pm-stats{
-  display:flex;
-  gap:14px;
-  margin-top:auto;
-  padding-top:8px;
-  border-top:1px solid var(--line);
-  font-size:12.5px;
-  color:var(--muted);
-}
-.pm-stats span{white-space:nowrap}
-.pm-fav{
-  position:absolute;
-  top:10px;
-  right:10px;
-  width:34px;
-  height:34px;
-  border-radius:50%;
-  border:1px solid var(--line);
-  background:rgba(255,255,255,.95);
-  cursor:pointer;
-  font-size:16px;
-  line-height:1;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:0;
-  transition:transform .15s ease;
-}
-.pm-fav:hover{transform:scale(1.1)}
-.pm-fav .heart-empty{color:var(--muted)}
-.pm-fav .heart-full{display:none;color:#C0392B}
-.pm-fav.saved .heart-empty{display:none}
-.pm-fav.saved .heart-full{display:inline}
-@media print{.pm-newsletter{display:none!important}.pm-fav{display:none}}
-/* PM-DESIGN-v12 */
-/* PrintableMama checklist panel — v12 foundation */
-.pm-check{
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:12px;
-  box-shadow:var(--shadow);
-  padding:20px 22px;
-  margin:24px 0;
-}
-.pm-check h3{
-  font-family:'Playfair Display',Georgia,serif;
-  margin:0 0 12px;
-  font-size:20px;
-}
-.pm-check ul{
-  list-style:none;
-  margin:0;
-  padding:0;
-  display:grid;
-  gap:10px;
-}
-.pm-check li{
-  display:flex;
-  gap:10px;
-  align-items:flex-start;
-  font-size:15.5px;
-  line-height:1.5;
-}
-.pm-check li .tick{flex:none;font-weight:700}
-.pm-check li.do .tick{color:var(--primary)}
-.pm-check li.dont{color:var(--muted)}
-.pm-check li.dont .tick{color:var(--muted)}
-.pm-check li.dont span.txt{text-decoration:line-through}
-/* PM-FIX-v12b */
-/* PM-FIX-v12b: newsletter + personalize styles promoted site-wide */
-.pm-newsletter{padding:56px 0}
-.pm-newsletter-inner{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:44px 32px;text-align:center;max-width:640px;margin:0 auto}
-.pm-newsletter-inner h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;margin-bottom:8px}
-.pm-newsletter-inner p{color:var(--muted);margin-bottom:20px}
-.pm-newsletter-inner form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.pm-newsletter-inner input[type=email]{padding:13px 16px;border:1px solid var(--line);border-radius:10px;font-size:15px;min-width:260px;font-family:inherit}
-.pm-newsletter-inner button{padding:13px 26px;border:none;border-radius:10px;cursor:pointer;background:var(--primary);color:#fff;font-weight:700;font-size:15px}
-.pm-newsletter-inner button:hover{background:var(--primary-d)}
-.pm-personalize{background:linear-gradient(135deg,#F7EFE6 0%,#F1E4D4 100%);border:1px solid var(--line);border-radius:14px;padding:36px 30px;margin:48px 0 8px;text-align:center}
-.pm-personalize h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;margin-bottom:8px}
-.pm-personalize p{color:var(--muted);margin-bottom:20px}
-.pm-personalize-btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:14px 30px;border-radius:10px;text-decoration:none;font-size:16px}
-.pm-personalize-btn:hover{background:var(--accent-d)}
+.site-header,.site-footer,.no-print,.breadcrumb,.faq,.related-sec,.btn-row,.newsletter,.cta,.prevnext,.page-desc,.page-hero,.share-row,.dl-panel,.meta-info{display:none!important}
+body{background:#fff;margin:0!important}
+.wrap{max-width:100%!important;margin:0!important;padding:0!important}
+.printable-box{border:0;padding:0;margin:0;background:#fff;box-shadow:none}
+#printArea{break-inside:avoid;width:100%!important;max-width:190mm!important;box-shadow:none!important;margin:0 auto!important;padding:0!important}
+#printArea svg{width:100%!important;height:auto!important;max-width:100%!important;max-height:277mm!important}
+#printArea>*{max-width:100%!important}
+#printArea{transform:none!important}}
 
 </style>
 
@@ -294,12 +207,32 @@ table.log td{height:44px}
 .type-start-hint{font-size:13px;color:#a89c88;margin-top:6px;}
 @media print{.type-wrap{display:none!important;}}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DW5LWKNPNT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DW5LWKNPNT');
+</script>
+<style id="pmPageStyle">@page{size:letter;margin:10mm}</style>
+<style>
+.pm-sizebar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--sage-mist,#F4F8F5);border:1.5px dashed var(--sage,#2D5A4C);border-radius:14px;padding:14px 16px;margin:18px 0}
+.pm-sizebar b{font-size:15px;color:var(--sage-d,#1E3D33)}
+.pm-sizebtn{padding:10px 18px;border-radius:10px;border:2px solid var(--sage,#2D5A4C);background:#fff;color:var(--sage-d,#1E3D33);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.pm-sizebtn.active{background:var(--sage,#2D5A4C);color:#fff}
+.pm-sizebar small{color:var(--muted,#6b7280);font-size:13px;width:100%}
+#printArea svg,.printable-box svg{display:block;margin:0 auto;height:auto}
+body.pm-letter #printArea svg,body.pm-letter .printable-box svg{width:196mm;max-width:100%}
+body.pm-a4 #printArea svg,body.pm-a4 .printable-box svg{width:190mm;max-width:100%}
+@media print{body.pm-letter #printArea{max-width:196mm!important}body.pm-letter #printArea svg{max-height:255mm!important}body.pm-a4 #printArea{max-width:190mm!important}body.pm-a4 #printArea svg{max-height:273mm!important}}
+</style>
 </head>
 <body>
 <header class="site-header"><div class="wrap">
-<a class="logo" href="index.html">Printable<span>Mama</span></a>
+<a class="logo" href="/">Printable<span>Mama</span></a>
 <button class="hamb" aria-label="Menu" onclick="var n=this.parentElement.querySelector('.mainnav');n.classList.toggle('open');this.textContent=n.classList.contains('open')?'\u2715':'\u2630';">&#9776;</button><nav class="mainnav">
-<a href="index.html">Home</a>
+<a href="/">Home</a>
 <a href="calendars.html">Calendars</a>
 <div class="navdrop"><a href="browse.html">Printables &#9662;</a><div class="dropmenu"><a href="kids.html">Kids</a><a href="planners-organization.html">Planners</a><a href="party-and-fun.html">Party</a><a href="teachers.html">Teachers</a><a href="business.html">Business</a><a href="cards-stationery.html">Cards &amp; Labels</a></div></div>
 <div class="navdrop"><a href="tools.html">Tools &#9662;</a><div class="dropmenu"><a href="tools.html">All Tools</a><a href="fancy-text-generator.html">Fancy Text</a><a href="typing-practice-sheets.html">Typing Practice</a></div></div>
@@ -309,7 +242,7 @@ table.log td{height:44px}
 </nav></div></header>
 
 <main class="wrap">
-<nav class="breadcrumb"><a href="index.html">Home</a> &rsaquo; <a href="learning.html">Learning</a> &rsaquo; Typing Practice Sheets</nav>
+<nav class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="learning.html">Learning</a> &rsaquo; Typing Practice Sheets</nav>
 
 <div class="page-head">
 <h1>Typing Practice <span class="accent">Sheets</span></h1>
@@ -319,19 +252,33 @@ table.log td{height:44px}
 <div class="intro">
 <p>Here's something nobody tells students early enough: typing speed quietly decides how much of your homework actually gets done. A student who types 20 words a minute spends twice as long on every essay, every report, every online assignment as the one who types 40. It's not about talent — it's about practice, and practice works best when it's short, daily, and you can see your progress.</p>
 <p>That's exactly what this kit is for. The finger chart teaches your hands where to live on the keyboard. The timed paragraphs give you real text to race against the clock. And the log sheet turns invisible progress into numbers you can watch improve week after week. Ten minutes a day is plenty. Print the kit, grab a timer, and start.</p>
-<p class="no-print" style="margin-top:18px"><button class="btn btn-terra" onclick="window.print()">&#128438; Print the Full Kit</button></p>
+<div class="pm-sizebar no-print"><b>📄 Paper size:</b>
+<button type="button" class="pm-sizebtn active" id="btnLetter" onclick="pmSetSize('letter')">🇺🇸 US Letter <span style="font-weight:400">(8.5 × 11 in)</span></button>
+<button type="button" class="pm-sizebtn" id="btnA4" onclick="pmSetSize('a4')">🇪🇺 A4 <span style="font-weight:400">(210 × 297 mm)</span></button>
+<small>Pick your paper, then press Print. The printable fits one page on both sizes — only the paper changes.</small></div>
+<p class="no-print" style="margin-top:18px"><button class="btn btn-terra" onclick="window.print()">&#128438; Print the Full Kit</button> <button class="btn" onclick="downloadSVG('typingSvg','typing-finger-placement-chart.svg')">⬇️ SVG</button></p>
 </div>
 
 <section class="sheet" id="finger-chart">
 <div class="sheet-head"><h2><span class="accent">1.</span> Finger Placement Chart</h2><span class="badge">Print &amp; keep beside your keyboard</span></div>
 <p class="sheet-sub">Rest your fingers on the <b>home row</b> — A S D F for the left hand, J K L ; for the right. Each color shows which finger presses which keys. F and J have small bumps so you can find home without looking.</p>
 
-<svg width="960" height="400" class="kb" viewBox="0 0 960 400" role="img" aria-label="Keyboard finger placement chart" xmlns="http://www.w3.org/2000/svg">
+<svg id="typingSvg" width="960" height="400" class="kb" viewBox="0 0 960 400" role="img" aria-label="Keyboard finger placement chart" xmlns="http://www.w3.org/2000/svg">
 <defs><style>
 .k{font:600 15px Inter,sans-serif;fill:#1A1A1A}
 .kl{font:600 11px Inter,sans-serif;fill:#5C5C5C}
 .khome{stroke:#1A1A1A;stroke-width:3}
 .dot{fill:#1A1A1A}
+
+.pm-newsletter::before{pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note,.pm-newsletter .form-msg{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+.pm-newsletter button:disabled{opacity:.6;cursor:wait}
+.form-msg{font-weight:700;margin-top:10px}
 </style></defs>
 <g id="kb"></g>
 </svg>
@@ -408,11 +355,27 @@ table.log td{height:44px}
 </div>
 </main>
 
+<section class="pm-newsletter">
+  <div class="pm-newsletter-inner">
+    <h2>Get new printables every week</h2>
+    <p>One short email, every Monday morning. The week's best printables, no fluff.</p>
+    
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="access_key" value="b105f3ed-9340-45ed-8e2c-fc252a65b961">
+      <input type="hidden" name="subject" value="New PrintableMama subscriber">
+      <input type="hidden" name="from_name" value="PrintableMama">
+      <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+      <button type="submit">Join free</button>
+    </form>
+    <p class="pm-newsletter-note">No spam, unsubscribe anytime.</p>
+  </div>
+</section>
 <footer class="site-footer"><div class="wrap">
 <div><b>PrintableMama</b> — free printables for moms &amp; teachers.<br>
 <small>&copy; 2026 PrintableMama. Made with care.</small></div>
 <nav style="display:flex;gap:18px;flex-wrap:wrap">
-<a href="#">About</a><a href="contact.html">Contact</a><a href="#">Privacy Policy</a><a href="articles/index.html">Blog</a>
+<a href="/about.html">About</a><a href="contact.html">Contact</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><a href="articles/index.html">Blog</a>
 </nav></div></footer>
 
 <script>
@@ -582,20 +545,6 @@ resetBtn.addEventListener('click',function(){
 })();
 </script>
 <!-- PM-DESIGN-v12 newsletter snippet -->
-<section class="pm-newsletter">
-  <div class="pm-newsletter-inner">
-    <h2>Get new printables every week</h2>
-    <p>One short email, every Monday morning. The week's best printables, no fluff.</p>
-    <!-- OWNER: replace STORE_EMAIL with your email -->
-    <form action="https://formsubmit.co/STORE_EMAIL" method="POST">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-      <input type="hidden" name="_subject" value="New PrintableMama subscriber">
-      <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
-      <button type="submit">Join free</button>
-    </form>
-    <p class="pm-newsletter-note">No spam, unsubscribe anytime.</p>
-  </div>
-</section>
 
 <script>
 (function(){
@@ -649,6 +598,42 @@ resetBtn.addEventListener('click',function(){
     });
   });
 })();
+</script>
+<script>
+(function(){
+  var pt=(document.documentElement.lang||'').toLowerCase().indexOf('pt')===0;
+  var OK=pt?'Obrigado! Recebemos sua mensagem ✅':'Thank you! We got it ✅';
+  var ERR=pt?'Ops, algo deu errado. Tente de novo.':'Sorry, something went wrong. Please try again.';
+  var SEND=pt?'Enviando…':'Sending…';
+  document.querySelectorAll('form[action="https://api.web3forms.com/submit"]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var b=f.querySelector('button'),t=b?b.innerHTML:'';
+      if(b){b.disabled=true;b.innerHTML=SEND;}
+      var old=f.parentNode.querySelector('.form-msg'); if(old) old.remove();
+      fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var m=document.createElement('p');m.className='form-msg';m.setAttribute('role','status');
+          m.textContent=d.success?OK:ERR; f.after(m); if(d.success) f.reset();
+        })
+        .catch(function(){var m=document.createElement('p');m.className='form-msg';m.textContent=ERR;f.after(m);})
+        .finally(function(){if(b){b.disabled=false;b.innerHTML=t;}});
+    });
+  });
+})();
+</script>
+<script>
+function pmSetSize(s){
+  var st=document.getElementById('pmPageStyle');
+  if(st){st.textContent='@page{size:'+(s==='a4'?'A4':'letter')+';margin:10mm}';}
+  document.body.classList.toggle('pm-a4',s==='a4');
+  document.body.classList.toggle('pm-letter',s!=='a4');
+  var bl=document.getElementById('btnLetter'),ba=document.getElementById('btnA4');
+  if(bl){bl.classList.toggle('active',s!=='a4');}
+  if(ba){ba.classList.toggle('active',s==='a4');}
+}
+document.body.classList.add('pm-letter');
 </script>
 </body>
 </html>
