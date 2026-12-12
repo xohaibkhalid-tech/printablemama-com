@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Free Reading Log Tracker Generator | PrintableMama</title>
+<meta name="description" content="Make a free printable reading log in seconds: add your child's name, pick the month and a reading goal, choose how many book rows you need, and print it on one page. No sign-up.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PrintableMama">
+<meta property="og:title" content="Free Reading Log Tracker Generator">
+<meta property="og:description" content="Make a free printable reading log in seconds: add your child's name, pick the month and a reading goal, choose how many book rows you need, and print it on one page. No sign-up.">
+<meta property="og:image" content="https://printablemama.com/images/hero-coloring.jpg">
+<meta property="og:url" content="https://printablemama.com/reading-log-tracker-generator.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Reading Log Tracker Generator">
+<meta name="twitter:description" content="Make a free printable reading log in seconds: add your child's name, pick the month and a reading goal, choose how many book rows you need, and print it on one page. No sign-up.">
+<meta name="twitter:image" content="https://printablemama.com/images/hero-coloring.jpg">
+<link rel="canonical" href="https://printablemama.com/reading-log-tracker-generator.html">
+<link rel="alternate" hreflang="en" href="https://printablemama.com/reading-log-tracker-generator.html" />
+<link rel="alternate" hreflang="x-default" href="https://printablemama.com/reading-log-tracker-generator.html" />
+<style>
+/* PM-DESIGN-v13 */
+:root{  --sage:#2D5A4C;--sage-d:#1E3D33;--sage-soft:#EAF1ED;--sage-mist:#F4F8F5;
+  --terra:#C67B5C;--terra-d:#A55F42;--terra-soft:#F9EDE3;
+  --coral:#2D5A4C;--coral-d:#1E3D33;--teal:#C67B5C;--teal-d:#A55F42;--yellow:#C67B5C;--peach:#F5EFE8;--mint:#EDE8E0;
+  --cream:#FDFCF9;
+  --ink:#23282D;
+  --primary:#2D5A4C;
+  --primary-d:#1E3D33;
+  --accent:#C67B5C;
+  --accent-d:#A55F42;
+  --muted:#7A7268;
+  --line:#EAE2D3;
+  --card:#ffffff;
+  --shadow:0 10px 32px rgba(45,90,76,.10);
+}
+.badge.b-article{background:linear-gradient(135deg,var(--terra),var(--terra-d))}
+h1,h2,.logo{font-family:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px}
+a{color:var(--teal-d);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:2px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:18px;padding:12px 18px}
+.logo{font-size:26px;font-weight:800;color:var(--coral);letter-spacing:-.5px}
+.logo span{color:var(--coral-d)}
+.mainnav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.mainnav a{padding:8px 14px;border-radius:999px;font-weight:600;color:var(--ink);font-size:16px}
+.mainnav a:hover{background:var(--coral);color:#fff;text-decoration:none}
+.navdrop{position:relative;display:inline-flex;align-items:center}
+.dropmenu{display:none;position:absolute;top:100%;left:0;background:#fff;border:2px solid var(--line,#E2E8F0);border-radius:12px;box-shadow:0 14px 32px rgba(74,74,104,.16);min-width:215px;z-index:80;padding:6px}
+.dropmenu a{display:block;padding:10px 14px;border-radius:8px;font-weight:600;color:var(--ink,#2D3748);font-size:15px;white-space:nowrap}
+.mainnav .dropmenu a:hover,.mainnav .dropmenu a:focus,.mainnav .dropmenu a.active{background:#2D5A4C;color:#fff;text-decoration:none}
+.navdrop:hover .dropmenu,.navdrop:focus-within .dropmenu{display:block}
+@media(max-width:640px){.mainnav.open .navdrop{display:block}.mainnav.open .dropmenu{position:static;display:block;box-shadow:none;border:none;padding:2px 0 2px 14px;min-width:0}}
+.section{margin:38px 0}
+.section h2{font-size:28px;margin-bottom:6px;letter-spacing:-.3px}
+.section .sub{color:var(--muted);margin-bottom:18px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.pcard{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;
+transition:transform .15s;display:block;color:var(--ink)}
+.pcard:hover{transform:translateY(-3px);text-decoration:none;border-color:var(--teal)}
+.pcard .thumb{height:130px;display:flex;align-items:center;justify-content:center;font-size:56px}
+.pcard .body{padding:14px 16px}
+.pcard .body b{display:block;font-size:17px;margin-bottom:4px}
+.pcard .body small{color:var(--muted)}
+.btn{display:inline-block;background:var(--coral);color:#fff;font-weight:700;font-size:18px;
+border:0;border-radius:999px;padding:14px 34px;cursor:pointer;margin:6px 8px 6px 0}
+.btn:hover{background:var(--coral-d);text-decoration:none;color:#fff}
+.btn-teal{background:var(--teal)}
+.btn-teal:hover{background:var(--teal-d)}
+.btn-ghost{background:#fff;color:var(--sage-d);border:2px solid var(--sage)}
+.btn-ghost:hover{background:var(--sage-soft)}
+.breadcrumb{font-size:15px;color:var(--muted);margin:18px 0 6px}
+.page-hero{background:#fff;border:2px solid var(--line);border-radius:22px;padding:30px;margin:14px 0 24px}
+.page-hero h1{font-size:32px;letter-spacing:-.4px;margin-bottom:10px}
+.printable-box{background:#fff;border:2px solid var(--line);border-radius:22px;padding:26px;margin:20px 0;text-align:center}
+.faq{margin:26px 0}
+.faq details{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer}
+.faq h3.fq{display:inline;font-size:17px}
+/* print - DO NOT MODIFY */
+@page{size:A4;margin:10mm}
+@media print{.pm-newsletter{display:none!important}
+.site-header,.site-footer,.no-print,.breadcrumb,.faq,.related-sec,.btn-row,.newsletter,.cta,.prevnext,.page-desc,.page-hero,.share-row,.dl-panel{display:none!important}
+body{background:#fff;margin:0!important}
+.wrap{max-width:100%!important;margin:0!important;padding:0!important}
+.printable-box{border:0;padding:0;margin:0;background:#fff}
+#printArea{break-inside:avoid;width:100%!important;max-width:190mm!important;box-shadow:none!important;margin:0 auto!important;padding:0!important}
+#printArea svg{width:100%!important;height:auto!important;max-width:100%!important;max-height:277mm!important}
+#printArea>*{max-width:100%!important}
+#printArea{transform:none!important}}
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1.2px;
+padding:4px 12px;border-radius:999px;color:#fff;margin-bottom:8px}
+.b-printable{background:var(--coral)}
+.btn{border-radius:999px;padding:16px 40px;font-weight:800;box-shadow:0 8px 22px rgba(30,58,95,.35);
+transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:scale(1.05);box-shadow:0 12px 28px rgba(30,58,95,.45)}
+@keyframes bounceBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.btn-dl:hover{animation:bounceBtn .5s}
+.printable-box{background:linear-gradient(160deg,#F1F5F9,#E8EDF3);border:0;border-radius:26px;
+padding:36px 24px;box-shadow:var(--shadow)}
+#printArea{background:#fff;border-radius:10px;box-shadow:0 20px 50px rgba(74,74,104,.18);
+padding:22px;overflow-x:auto}
+#printArea svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.dl-panel{background:#fff;border-radius:18px;padding:22px;margin:22px 0;box-shadow:0 8px 24px rgba(74,74,104,.10);
+text-align:center}
+.dl-panel h3{font-size:20px;margin-bottom:6px}
+.dl-panel .opt{display:inline-block;margin:10px 14px;vertical-align:top;max-width:220px}
+.dl-panel .opt small{display:block;color:var(--muted);margin-top:6px}
+.share-row{display:flex;gap:10px;align-items:center;margin:20px 0;flex-wrap:wrap}
+.share-row span{font-weight:800}
+.share-row a{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+font-size:20px;background:#fff;box-shadow:0 4px 12px rgba(74,74,104,.12);transition:transform .18s}
+.share-row a:hover{transform:scale(1.15);text-decoration:none}
+.share-row a.sp{background:#E60023;color:#fff}
+.share-row a.sf{background:#1877F2;color:#fff}
+.share-row a.se{background:var(--yellow);color:var(--ink)}
+.share-row a.sx{background:#111;color:#fff}
+.page-hero{background:#fff;border:0;border-radius:24px;box-shadow:var(--shadow)}
+.logo{font-size:28px;font-weight:900}
+.mainnav a{font-weight:700}
+.faq details{border:0;box-shadow:0 4px 14px rgba(74,74,104,.08)}
+@media(max-width:600px){.page-hero h1{font-size:25px}.dl-panel .opt{display:block;margin:12px auto}}
+html{scroll-behavior:smooth}
+.meta-info{text-align:center;color:var(--muted);font-size:16px;margin:4px 0 8px}
+.site-footer{background:#fff;border-top:2px solid var(--line);margin-top:50px;padding:30px 0;color:var(--muted);font-size:15px}
+.site-footer .wrap{display:flex;gap:26px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.hamb{display:none;border:0;background:var(--peach);border-radius:12px;min-width:46px;height:46px;
+font-size:22px;line-height:1;cursor:pointer;color:var(--ink);margin-left:auto;padding:0 12px}
+@media(max-width:640px){
+  .hamb{display:block}
+  .site-header .wrap{flex-wrap:nowrap}
+  .mainnav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+  align-items:stretch;padding:10px 18px 18px;margin:0;border-bottom:2px solid var(--line);
+  box-shadow:0 20px 34px rgba(74,74,104,.16);z-index:70}
+  .mainnav.open{display:flex}
+  .mainnav a{padding:13px 12px;font-size:17px;border-radius:12px}
+  .mainnav a:hover{background:var(--coral);color:#fff}
+}
+@media(max-width:600px){
+  .pgrid{grid-template-columns:1fr}
+  .section{margin:30px 0}
+  .page-hero{padding:24px 18px}
+  .printable-box{padding:22px 14px}
+}
+.pm-newsletter{padding:56px 0}
+.pm-newsletter-inner{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:44px 32px;text-align:center;max-width:640px;margin:0 auto}
+.pm-newsletter-inner h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter-inner p{color:var(--muted);margin-bottom:20px}
+.pm-newsletter-inner form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pm-newsletter-inner input[type=email]{padding:13px 16px;border:1px solid var(--line);border-radius:10px;font-size:15px;min-width:260px;font-family:inherit}
+.pm-newsletter-inner button{padding:13px 26px;border:none;border-radius:10px;cursor:pointer;background:var(--primary);color:#fff;font-weight:700;font-size:15px}
+.pm-newsletter-inner button:hover{background:var(--primary-d)}
+@media print{.pm-newsletter{display:none!important}}
+.pm-newsletter::before{pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note,.pm-newsletter .form-msg{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+.pm-newsletter button:disabled{opacity:.6;cursor:wait}
+.form-msg{font-weight:700;margin-top:10px}
+
+/* Reading log generator */
+.builder{background:#fff;border:2px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:28px;margin:20px 0}
+.builder h2{font-size:26px;margin-bottom:16px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;margin-bottom:6px;font-size:16px}
+.field input[type="text"],.field input[type="month"],.field input[type="number"],.field select{width:100%;font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;background:#fff;color:var(--ink)}
+.field small{color:var(--muted);font-size:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.checks{display:flex;gap:18px;flex-wrap:wrap}
+.check{display:flex;gap:10px;align-items:center;font-weight:600;font-size:16px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--sage)}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.read-sheet{text-align:center;font-family:'Inter',Arial,sans-serif;color:#23282D}
+.read-sheet .rs-head{border-bottom:3px solid #2D5A4C;padding-bottom:8px;margin-bottom:12px}
+.read-sheet .rs-head h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;color:#2D5A4C;margin:0 0 2px}
+.read-sheet .rs-head p{font-size:13.5px;color:#6B7280;margin:0}
+.rs-goals{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0 0 12px}
+.rs-goal{background:#EAF1ED;border:1.5px solid #D8D2C4;border-radius:10px;padding:8px 14px;font-size:13.5px;font-weight:600;color:#1E3D33}
+.rs-goal span{border-bottom:1.5px dotted #6B7280;min-width:60px;display:inline-block;font-weight:700}
+table.readlog{width:100%;border-collapse:collapse;table-layout:fixed;font-size:13.5px}
+table.readlog th,table.readlog td{border:1.5px solid #D8D2C4;padding:7px 6px;vertical-align:middle;text-align:left}
+table.readlog th{background:#2D5A4C;color:#fff;font-size:12.5px;text-align:center;line-height:1.35}
+table.readlog td{height:34px;line-height:1.4;outline:none}
+table.readlog td:focus{background:#FFF8E6;box-shadow:inset 0 0 0 2px #C67B5C}
+table.readlog td.num{text-align:center}
+table.readlog td.stars{text-align:center;font-size:15px;letter-spacing:2px;color:#C67B5C}
+table.readlog tr.total td{background:#F9EDE3;font-weight:800;text-align:center}
+.read-foot{text-align:center;margin-top:12px;padding-top:8px;border-top:2px solid #EAE2D3;font-size:15px;font-weight:700;color:#2D5A4C}
+.read-foot small{display:block;font-size:11.5px;color:#8a7a6d;font-weight:400;margin-top:2px}
+.howto{max-width:760px;margin:36px auto}
+.howto h2{font-size:28px;margin-bottom:14px}
+.howto p{margin-bottom:14px}
+.howto ul{margin:0 0 14px 22px}
+.howto li{margin-bottom:6px}
+@media(max-width:640px){.row2,.row3{grid-template-columns:1fr}.builder{padding:22px 18px}.read-sheet .rs-head h2{font-size:23px}table.readlog{font-size:11px}table.readlog td{height:30px}.rs-goals{flex-direction:column;align-items:stretch}}
+@media print{
+  table.readlog{font-size:12px}
+  table.readlog td{height:32px}
+  .read-sheet .rs-head h2{font-size:24px}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PrintableMama","url":"https://printablemama.com/","description":"Free printable calendars, planners, coloring pages and learning tools.","inLanguage":["en","pt-BR"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://printablemama.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://printablemama.com/tools.html"}, {"@type": "ListItem", "position": 3, "name": "Reading Log Tracker Generator", "item": "https://printablemama.com/reading-log-tracker-generator.html"}]}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication",
+"name":"Reading Log Tracker Generator",
+"applicationCategory":"UtilitiesApplication",
+"operatingSystem":"Web",
+"url":"https://printablemama.com/reading-log-tracker-generator.html",
+"description":"A free web tool that builds a printable reading log: add your child's name, pick the month and a reading goal, choose how many book rows you need, rate each book with stars, and print it on one page.",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"author":{"@type":"Organization","name":"PrintableMama","url":"https://printablemama.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo",
+"name":"How to make a reading log",
+"description":"Build a printable reading log: add the reader's name, pick the month and a reading goal, choose how many book rows you need, and print it on one page.",
+"step":[
+{"@type":"HowToStep","name":"Add the reader's name","text":"Type in your child's name so the log feels like theirs. A log with their name on it is one they actually want to fill in."},
+{"@type":"HowToStep","name":"Pick the month and a goal","text":"Choose the month the log is for, then set a goal that fits your child — a number of books, or minutes a day. Small goals work best; a goal they can reach beats a big one they give up on."},
+{"@type":"HowToStep","name":"Choose how many book rows","text":"Pick 10, 15 or 20 rows depending on how much your child reads. Fewer rows fit bigger handwriting; more rows fit a hungry reader."},
+{"@type":"HowToStep","name":"Fill it in as you read","text":"After each book, write the title, the date, how many pages and minutes, and colour in the stars. Every row is editable on screen before you print, or by hand afterwards."},
+{"@type":"HowToStep","name":"Print and celebrate","text":"Hit Print and the whole month comes out on a single page. Pin it on the fridge or the bedroom wall, and celebrate when the goal is reached."}
+]}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the reading log tracker generator really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — free for personal and classroom use. Make as many reading logs as you like, print one or fifty, no sign-up and no watermark."}}, {"@type": "Question", "name": "What reading goal should I set for my child?", "acceptedAnswer": {"@type": "Answer", "text": "Keep it small and reachable. For a new reader, 4 books a month or 10 minutes a day is plenty. For a confident reader, try 8 to 10 books or 20 minutes a day. A goal they can reach builds the habit; a goal they cannot reach kills it."}}, {"@type": "Question", "name": "Can I use this reading log in my classroom?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Teachers can print a log for every pupil, or one per class with a different name on each. Change the month and the number of rows to suit your class."}}, {"@type": "Question", "name": "How do the star ratings work?", "acceptedAnswer": {"@type": "Answer", "text": "Each book row has five stars. After finishing a book, your child colours in as many stars as they liked it — one star for 'not for me', five for 'read it again right now'. It turns rating a book into the fun part."}}, {"@type": "Question", "name": "Will it print on one page?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pick US Letter or A4 above the print button, then print at 100% scale. The whole month's log fits on a single page on both sizes."}}], "url": "https://printablemama.com/reading-log-tracker-generator.html"}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DW5LWKNPNT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DW5LWKNPNT');
+</script>
+<style id="pmPageStyle">@page{size:letter;margin:10mm}</style>
+<style>
+.pm-sizebar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--sage-mist,#F4F8F5);border:1.5px dashed var(--sage,#2D5A4C);border-radius:14px;padding:14px 16px;margin:18px 0}
+.pm-sizebar b{font-size:15px;color:var(--sage-d,#1E3D33)}
+.pm-sizebtn{padding:10px 18px;border-radius:10px;border:2px solid var(--sage,#2D5A4C);background:#fff;color:var(--sage-d,#1E3D33);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.pm-sizebtn.active{background:var(--sage,#2D5A4C);color:#fff}
+.pm-sizebar small{color:var(--muted,#6b7280);font-size:13px;width:100%}
+#printArea svg,.printable-box svg{display:block;margin:0 auto;height:auto}
+body.pm-letter #printArea svg,body.pm-letter .printable-box svg{width:196mm;max-width:100%}
+body.pm-a4 #printArea svg,body.pm-a4 .printable-box svg{width:190mm;max-width:100%}
+</style>
+</head>
+<body>
+<header class="site-header no-print"><div class="wrap">
+<a class="logo" href="index.html">Printable<span>Mama</span></a>
+<button class="hamb" aria-label="Menu" onclick="var n=this.parentElement.querySelector('.mainnav');n.classList.toggle('open');this.textContent=n.classList.contains('open')?'&#10005;':'&#9776;'">&#9776;</button><nav class="mainnav">
+<a href="index.html">Home</a>
+<a href="calendars.html">Calendars</a>
+<div class="navdrop"><a href="browse.html">Printables &#9662;</a><div class="dropmenu"><a href="kids.html">Kids</a><a href="planners-organization.html">Planners</a><a href="teachers.html">Teachers</a><a href="business.html">Business</a><a href="cards-stationery.html">Cards &amp; Labels</a></div></div>
+<div class="navdrop"><a href="tools.html">Tools &#9662;</a><div class="dropmenu"><a href="tools.html">All Tools</a><a href="fancy-text-generator.html">Fancy Text</a><a href="typing-practice-sheets.html">Typing Practice</a></div></div>
+<div class="navdrop"><a href="learning.html">Learning &#9662;</a><div class="dropmenu"><a href="learning/teachers.html">For Teachers</a><a href="learning/students.html">For Students</a></div></div>
+<a href="articles/index.html">Blog</a>
+<a href="br/index.html">BR &#127463;&#127479;</a>
+</nav></div></header>
+<div class="wrap">
+<div class="breadcrumb no-print"><a href="index.html">Home</a> › <a href="tools.html">Tools</a> › Reading Log Tracker Generator</div>
+<div class="page-hero"><h1>Reading Log Tracker Generator</h1><div class="page-desc"><p>Some kids read because they love it. Most kids read because someone asked them to — and then they forget the book, lose the log, and the whole thing falls apart by the second week. A reading log works when it is simple, when it belongs to the child, and when filling it in feels like a small win instead of homework.</p><p>This tool makes a log your child will actually use. Put their name on it, pick the month, set a goal they can reach, and print a page with room for every book, a star rating for each one, and a place to add up the minutes. One page, one month, and a reading habit that builds itself.</p></div></div>
+<div class="meta-info no-print">📚 <b>A whole month of reading on one page</b> · ⭐ star ratings · 🎯 your own goal · 🖨️ 1 page</div>
+
+<section class="builder no-print" aria-label="Build your reading log">
+<h2>Build your reading log</h2>
+<div class="row2">
+<div class="field"><label for="rl-name">Reader's name</label><input type="text" id="rl-name" value="" placeholder="e.g. Sophia" maxlength="30"></div>
+<div class="field"><label for="rl-month">Month</label><input type="month" id="rl-month"></div>
+</div>
+<div class="row3">
+<div class="field"><label for="rl-goal-books">Goal: books this month</label><input type="number" id="rl-goal-books" value="8" min="1" max="50"></div>
+<div class="field"><label for="rl-goal-mins">Goal: minutes a day</label><input type="number" id="rl-goal-mins" value="20" min="5" max="180" step="5"></div>
+<div class="field"><label for="rl-rows">Book rows</label>
+<select id="rl-rows">
+<option value="10">10 books</option>
+<option value="15" selected>15 books</option>
+<option value="20">20 books</option>
+</select></div>
+</div>
+<div class="field"><label class="check"><input type="checkbox" id="rl-stars" checked> Include star ratings</label>
+<small>Tick this to add a five-star rating column so your child can rate each book when they finish it.</small></div>
+<div class="btn-row">
+<button class="btn btn-teal" id="rl-sample" type="button">Fill with sample books 📚</button>
+<button class="btn btn-ghost" id="rl-clear" type="button">Clear the log</button>
+<button class="btn" id="rl-print" type="button">Print my log</button>
+</div>
+<p style="margin-top:10px;color:var(--muted);font-size:15px">Tip: click any box on the log below and type — every title, date, page and minute count is editable.</p>
+</section>
+
+<div class="printable-box"><div id="printArea"><div class="read-sheet" id="rl-sheet">
+<div class="rs-head"><h2 id="rl-sheet-title">My Reading Log</h2><p id="rl-sheet-sub">November 2026</p></div>
+<div class="rs-goals">
+<div class="rs-goal">📖 Reader: <span id="rl-nameline">____________________</span></div>
+<div class="rs-goal">🎯 My goal: <span id="rl-goalbooks">8</span> books this month</div>
+<div class="rs-goal">⏱️ <span id="rl-goalmins">20</span> minutes a day</div>
+</div>
+<table class="readlog" id="rl-table">
+<thead><tr><th style="width:34px">#</th><th style="width:82px">Date finished</th><th>Book title</th><th style="width:64px">Pages</th><th style="width:70px">Minutes</th><th class="stars-col" style="width:96px">My stars</th></tr></thead>
+<tbody id="rl-body"></tbody>
+</table>
+<div class="read-foot">Books finished: ______ &nbsp;·&nbsp; Total minutes: ______ &nbsp;·&nbsp; Goal reached? ☐ Yes! 🎉<small>© 2026 PrintableMama · Free for personal &amp; classroom use · printablemama.com</small></div>
+</div></div></div>
+
+<div class="pm-sizebar no-print"><b>📄 Paper size:</b>
+<button type="button" class="pm-sizebtn active" id="btnLetter" onclick="pmSetSize('letter')">🇺🇸 US Letter <span style="font-weight:400">(8.5 × 11 in)</span></button>
+<button type="button" class="pm-sizebtn" id="btnA4" onclick="pmSetSize('a4')">🇪🇺 A4 <span style="font-weight:400">(210 × 297 mm)</span></button>
+<small>Pick your paper, then press Print below. The whole month fits one page on both sizes — only the paper changes.</small></div>
+<div class="dl-panel no-print"><h3>⬇️ Download options</h3><div class="opt"><button class="btn btn-dl" onclick="window.print()">🖨️ Print</button><small>Print — best for paper</small></div></div>
+<div class="share-row no-print"><span>Share:</span><a class="sp" href="https://pinterest.com/pin/create/button/?url=https%3A//printablemama.com/reading-log-tracker-generator.html&amp;description=Free%20Reading%20Log%20Tracker%20Generator" aria-label="Share on Pinterest" title="Pinterest">📌</a><a class="sf" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//printablemama.com/reading-log-tracker-generator.html" aria-label="Share on Facebook" title="Facebook">f</a><a class="se" href="mailto:?subject=Free%20Reading%20Log%20Tracker%20Generator&amp;body=https%3A//printablemama.com/reading-log-tracker-generator.html" aria-label="Share by email" title="Email">✉️</a><a class="sx" href="https://x.com/intent/tweet?url=https%3A//printablemama.com/reading-log-tracker-generator.html&amp;text=Free%20Reading%20Log%20Tracker%20Generator" aria-label="Share on X" title="X">𝕏</a></div>
+
+<section class="howto no-print" id="howto">
+<h2>How to use the reading log tracker generator</h2>
+<p>Reading logs have a bad reputation, and most of it is deserved. The usual version is a dull grid, handed out on a Monday, forgotten by Wednesday, and found crumpled at the bottom of a school bag in June. The problem is not the child. The problem is the log: it looks like homework, it asks for too much, and nobody ever looks at it again. A good log does the opposite. It belongs to the child, it takes ten seconds to fill in, and finishing a row feels like a small win. That is what this page makes.</p>
+<p>Start with the name. Type your child's name at the top and the log stops being a school form and starts being theirs. Then pick the month. The log covers one month at a time, which matters more than it sounds — a whole term on one page looks endless to a seven-year-old, but one month looks doable. Now set the goal, and keep it small on purpose. For a new reader, four books in a month or ten minutes a day is plenty. For a confident reader, eight to ten books or twenty minutes a day is a fair stretch. The right goal is one your child can reach without dreading it. A goal they reach builds the habit; a goal they cannot reach teaches them that reading logs are something you fail at.</p>
+<p>Choose how many book rows you need. Fifteen is the default and suits most children — enough room for a busy month, but the rows stay big enough for real handwriting. If your child reads a picture book a night, twenty rows will suit them better. If they take two weeks over one long book, ten rows is plenty and the page stays calm. Then decide about the stars. The star column is the part children care about most: after finishing a book they colour in as many stars as they liked it, one star for "not for me" and five for "read it again right now". It turns rating a book into the fun part, and over a few months you can see their taste taking shape.</p>
+<p>Once you print it, the routine is what makes it work. Keep the log somewhere visible — the fridge, the bedroom wall, the side of a bookshelf — and fill it in straight after finishing a book, not at the end of the week when nobody remembers the title. Write the date, the title, the pages and the minutes, then colour the stars. At the end of the month, add up the books and the minutes in the boxes at the bottom, and tick the "Goal reached?" box together. That little moment of counting it all up is the whole point: your child can see, in their own handwriting, how much they read. If the goal was reached, celebrate it — a sticker, a new book, a trip to the library. Then print next month's log and start again. Teachers can use the same page for a whole class: print one per pupil, change the month and the row count to suit, and the stars give you a quick read on which books the class actually loved.</p>
+</section>
+
+<div class="faq no-print"><h2>Frequently Asked Questions</h2>
+<details><summary><h3 class="fq">Is the reading log tracker generator really free?</h3></summary><p>Yes — free for personal and classroom use. Make as many reading logs as you like, print one or fifty, no sign-up and no watermark.</p></details>
+<details><summary><h3 class="fq">What reading goal should I set for my child?</h3></summary><p>Keep it small and reachable. For a new reader, 4 books a month or 10 minutes a day is plenty. For a confident reader, try 8 to 10 books or 20 minutes a day. A goal they can reach builds the habit; a goal they cannot reach kills it.</p></details>
+<details><summary><h3 class="fq">Can I use this reading log in my classroom?</h3></summary><p>Yes. Teachers can print a log for every pupil, or one per class with a different name on each. Change the month and the number of rows to suit your class.</p></details>
+<details><summary><h3 class="fq">How do the star ratings work?</h3></summary><p>Each book row has five stars. After finishing a book, your child colours in as many stars as they liked it — one star for "not for me", five for "read it again right now". It turns rating a book into the fun part.</p></details>
+<details><summary><h3 class="fq">Will it print on one page?</h3></summary><p>Yes. Pick US Letter or A4 above the print button, then print at 100% scale. The whole month's log fits on a single page on both sizes.</p></details>
+</div>
+<div class="section related-sec no-print"><h2>You May Also Like</h2><div class="pgrid">
+<a class="pcard" href="reading-log-printable.html" data-keywords="reading log printable"><div class="thumb">📚</div><div class="body"><span class="badge b-printable">PRINTABLE</span><b>Reading Log Printable</b><small>A ready-made reading log to print as it is</small></div></a>
+<a class="pcard" href="habit-tracker-generator.html" data-keywords="habit tracker generator"><div class="thumb">✅</div><div class="body"><span class="badge b-printable">TOOL</span><b>Habit Tracker Generator</b><small>Make a habit tracker for any goal</small></div></a>
+<a class="pcard" href="reward-chart-maker.html" data-keywords="reward chart maker"><div class="thumb">⭐</div><div class="body"><span class="badge b-printable">TOOL</span><b>Reward Chart Maker</b><small>Build a reward chart with your own goals</small></div></a>
+<a class="pcard" href="name-tracing-generator.html" data-keywords="name tracing generator"><div class="thumb">✏️</div><div class="body"><span class="badge b-printable">TOOL</span><b>Name Tracing Generator</b><small>Tracing sheets with any name on them</small></div></a>
+<a class="pcard" href="word-search-generator.html" data-keywords="word search generator"><div class="thumb">🔍</div><div class="body"><span class="badge b-printable">TOOL</span><b>Word Search Generator</b><small>Make a word search with your own words</small></div></a>
+</div></div>
+</div>
+<section class="pm-newsletter no-print">
+  <div class="pm-newsletter-inner">
+    <h2>Get new printables every week</h2>
+    <p>One short email, every Monday morning. The week's best printables, no fluff.</p>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="access_key" value="b105f3ed-9340-45ed-8e2c-fc252a65b961">
+      <input type="hidden" name="subject" value="New PrintableMama subscriber">
+      <input type="hidden" name="from_name" value="PrintableMama">
+      <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+      <button type="submit">Join free</button>
+    </form>
+    <p class="pm-newsletter-note">No spam, unsubscribe anytime.</p>
+  </div>
+</section>
+<footer class="site-footer no-print"><div class="wrap">
+<div><b style="color:var(--coral)">PrintableMama</b> — free printables for moms &amp; teachers.<br>
+<small>&copy; 2026 PrintableMama. Made with care.</small></div>
+<nav style="display:flex;gap:18px;flex-wrap:wrap">
+<a href="/about.html">About</a><a href="contact.html">Contact</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><a href="articles/index.html">Blog</a>
+</nav></div></footer>
+<script>
+(function(){
+  var pt=(document.documentElement.lang||'').toLowerCase().indexOf('pt')===0;
+  var OK=pt?'Obrigado! Recebemos sua mensagem ✅':'Thank you! We got it ✅';
+  var ERR=pt?'Ops, algo deu errado. Tente de novo.':'Sorry, something went wrong. Please try again.';
+  var SEND=pt?'Enviando…':'Sending…';
+  document.querySelectorAll('form[action="https://api.web3forms.com/submit"]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var b=f.querySelector('button'),t=b?b.innerHTML:'';
+      if(b){b.disabled=true;b.innerHTML=SEND;}
+      var old=f.parentNode.querySelector('.form-msg'); if(old) old.remove();
+      fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var m=document.createElement('p');m.className='form-msg';m.setAttribute('role','status');
+          m.textContent=d.success?OK:ERR; f.after(m); if(d.success) f.reset();
+        })
+        .catch(function(){var m=document.createElement('p');m.className='form-msg';m.textContent=ERR;f.after(m);})
+        .finally(function(){if(b){b.disabled=false;b.innerHTML=t;}});
+    });
+  });
+})();
+</script>
+<script>
+function pmSetSize(s){
+  var st=document.getElementById('pmPageStyle');
+  if(st){st.textContent='@page{size:'+(s==='a4'?'A4':'letter')+';margin:10mm}';}
+  document.body.classList.toggle('pm-a4',s==='a4');
+  document.body.classList.toggle('pm-letter',s!=='a4');
+  var bl=document.getElementById('btnLetter'),ba=document.getElementById('btnA4');
+  if(bl){bl.classList.toggle('active',s!=='a4');}
+  if(ba){ba.classList.toggle('active',s==='a4');}
+}
+document.body.classList.add('pm-letter');
+</script>
+<script>
+/* Reading log tracker generator */
+var SAMPLE_BOOKS=['The Very Hungry Caterpillar','Goodnight Moon','Where the Wild Things Are','The Gruffalo','Room on the Broom','The Cat in the Hat','Green Eggs and Ham','The Tale of Peter Rabbit','Fantastic Mr Fox','The BFG','The Twits','Charlotte\u2019s Web','Matilda','Horrid Henry','Dog Man','Diary of a Wimpy Kid','Winnie-the-Pooh','Paddington','The Lion, the Witch and the Wardrobe','Harry Potter and the Philosopher\u2019s Stone'];
+var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function $(id){return document.getElementById(id);}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function curMonth(){
+  var d=new Date();
+  return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2);
+}
+function fmtMonth(v){
+  var p=(v||'').split('-');
+  if(p.length!==2) return '';
+  var y=+p[0], m=+p[1];
+  if(!y||m<1||m>12) return '';
+  return MONTHS[m-1]+' '+y;
+}
+function render(){
+  var name=($('rl-name').value||'').trim();
+  var month=fmtMonth($('rl-month').value)||fmtMonth(curMonth());
+  var gb=parseInt($('rl-goal-books').value,10); if(!gb||gb<1) gb=8;
+  var gm=parseInt($('rl-goal-mins').value,10); if(!gm||gm<1) gm=20;
+  var rows=parseInt($('rl-rows').value,10)||15;
+  var stars=$('rl-stars').checked;
+  $('rl-sheet-title').textContent=name? name+'\u2019s Reading Log':'My Reading Log';
+  $('rl-sheet-sub').textContent=month;
+  $('rl-nameline').textContent=name||'____________________';
+  $('rl-goalbooks').textContent=gb;
+  $('rl-goalmins').textContent=gm;
+  /* rebuild rows only when count or stars toggle changes */
+  var body=$('rl-body');
+  var key=rows+'|'+(stars?'s':'n');
+  if(body.getAttribute('data-key')!==key){
+    var html='';
+    for(var i=1;i<=rows;i++){
+      html+='<tr><td class="num">'+i+'</td>'
+        +'<td contenteditable="true" spellcheck="false"></td>'
+        +'<td contenteditable="true" spellcheck="false"></td>'
+        +'<td class="num" contenteditable="true" spellcheck="false"></td>'
+        +'<td class="num" contenteditable="true" spellcheck="false"></td>';
+      if(stars){html+='<td class="stars" contenteditable="true" spellcheck="false">☆☆☆☆☆</td>';}
+      html+='</tr>';
+    }
+    html+='<tr class="total"><td colspan="2">TOTALS</td><td style="text-align:center">Books finished: ______</td><td colspan="2">Total minutes: ______</td>';
+    if(stars){html+='<td>Favourite: ______</td>';}
+    html+='</tr>';
+    body.innerHTML=html;
+    body.setAttribute('data-key',key);
+  }
+  /* hide/show stars column header */
+  var th=document.querySelector('#rl-table thead th.stars-col');
+  if(th){th.style.display=stars?'':'none';}
+}
+function fillSample(){
+  render();
+  var rows=document.querySelectorAll('#rl-body tr:not(.total)');
+  var used=[];
+  rows.forEach(function(tr,i){
+    if(i>=SAMPLE_BOOKS.length) return;
+    var title=tr.children[2];
+    if(title && !title.textContent.trim()){title.textContent=SAMPLE_BOOKS[i];}
+  });
+  $('rl-sheet').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function clearLog(){
+  render();
+  document.querySelectorAll('#rl-body td[contenteditable]').forEach(function(td){
+    td.textContent = td.classList.contains('stars') ? '☆☆☆☆☆' : '';
+  });
+}
+/* init */
+(function(){
+  $('rl-month').value=curMonth();
+  render();
+  ['rl-name','rl-month','rl-goal-books','rl-goal-mins','rl-rows','rl-stars'].forEach(function(id){
+    $(id).addEventListener('input',render);
+    $(id).addEventListener('change',render);
+  });
+  $('rl-sample').addEventListener('click',fillSample);
+  $('rl-clear').addEventListener('click',clearLog);
+  $('rl-print').addEventListener('click',function(){render();window.print();});
+})();
+</script>
+</body>
+</html>

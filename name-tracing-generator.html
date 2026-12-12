@@ -1,132 +1,567 @@
 <!DOCTYPE html>
-<html lang="en-us"
-    prefix="content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# sioc: http://rdfs.org/sioc/ns# sioct: http://rdfs.org/sioc/types# skos: http://www.w3.org/2004/02/skos/core# xsd: http://www.w3.org/2001/XMLSchema#">
-
+<html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <style type="text/css">
-        @charset "UTF-8";
-
-        [ng\:cloak],
-        [ng-cloak],
-        [data-ng-cloak],
-        [x-ng-cloak],
-        .ng-cloak,
-        .x-ng-cloak,
-        .ng-hide:not(.ng-hide-animate) {
-            display: none !important;
-        }
-
-        ng\:form {
-            display: block;
-        }
-
-        .ng-animate-shim {
-            visibility: hidden;
-        }
-
-        .ng-anchor {
-            position: absolute;
-        }
-    </style>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>This Page Does Not Exist</title>
-    <meta name="description" content="Oops, looks like the page is lost.">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-    <link href="https://fonts.googleapis.com/css?family=DM+Sans:300,300i,400,400i,600,600i,700,700i,800,800i"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,600,600i,700,700i,800,800i"
-        rel="stylesheet">
-
-    <script type="text/javascript" async=""
-        src="https://www.googletagmanager.com/gtag/js?id=G-9Q6H0QETRF&amp;cx=c&amp;_slc=1"></script>
-    <script async="" src="https://www.google-analytics.com/analytics.js"></script>
-    <script>
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date(); a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
-
-        ga('create', 'UA-26575989-46', 'auto');
-        ga('send', 'pageview');
-
-    </script>
-<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-DW5LWKNPNT"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DW5LWKNPNT');</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PrintableMama","url":"https://printablemama.com/","description":"Free printable calendars, planners, coloring pages and learning tools.","inLanguage":["en","pt-BR"]}</script><link rel="alternate" hreflang="en" href="https://printablemama.com/name-tracing-generator.html" />
-</head>
-
-<body>
-    <iframe allow="join-ad-interest-group" data-tagging-id="G-9Q6H0QETRF" data-load-time="1744709464093" height="0"
-        width="0"
-        src="https://td.doubleclick.net/td/ga/rul?tid=G-9Q6H0QETRF&amp;gacid=1669583486.1744709463&amp;gtm=45je54b0v9125959112za200&amp;dma=1&amp;dma_cps=syphamo&amp;gcd=13l3lPl2l2l1&amp;npa=0&amp;pscdl=noapi&amp;aip=1&amp;fledge=1&amp;frm=0&amp;tag_exp=102509683~102803279~102813109~102887800~102926062~103021830~103027016~103051953~103055465~103077950&amp;z=2108504389"
-        style="display: none; visibility: hidden;">
-    </iframe>
-    <div class="page-not-found">
-        <img class="image" alt="Page Not Found" src="/htdocs_error/page_not_found.svg" />
-        <h1 class="title">This Page Does Not Exist</h1>
-        <p class="text">
-            Sorry, the page you are looking for could not be found. It's just an
-            accident that was not intentional.
-        </p>
-    </div>
-
-</body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Name Tracing Generator (Free Printable) | PrintableMama</title>
+<meta name="description" content="Free name tracing generator: type any name and print personalized handwriting practice sheets instantly. Perfect for preschool and kindergarten.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PrintableMama">
+<meta property="og:title" content="Name Tracing Generator (Free Printable)">
+<meta property="og:description" content="Type any name, print personalized handwriting practice sheets instantly. Free for preschool and kindergarten.">
+<meta property="og:image" content="https://printablemama.com/images/name-tracing-preview.webp">
+<meta property="og:url" content="https://printablemama.com/name-tracing-generator.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Name Tracing Generator (Free Printable)">
+<meta name="twitter:description" content="Type any name, print personalized handwriting practice sheets instantly. Free.">
+<meta name="twitter:image" content="https://printablemama.com/images/name-tracing-preview.webp">
+<link rel="canonical" href="https://printablemama.com/name-tracing-generator.html">
+<link rel="alternate" hreflang="en" href="https://printablemama.com/name-tracing-generator.html">
+<link rel="alternate" hreflang="x-default" href="https://printablemama.com/name-tracing-generator.html">
 <style>
-    body {
-        color: #1d1e20;
-        background: #f4f5ff;
+/* PM-DESIGN-v13 PREMIUM — warm mom-blog aesthetic */
+:root{
+  --sage:#2D5A4C;--sage-d:#1E3D33;--sage-soft:#EAF1ED;--sage-mist:#F4F8F5;
+  --terra:#C67B5C;--terra-d:#A55F42;--terra-soft:#F9EDE3;--terra-glow:rgba(198,123,92,.14);
+  --gold:#D4A853;--gold-soft:#FAF3E3;
+  --cream:#FDFCF9;--paper:#FFFFFF;
+  --ink:#23282D;--ink-soft:#3A4148;
+  --muted:#7A7268;--faint:#A89E90;
+  --line:#EAE2D3;--line-soft:#F2EDE1;
+  --card:#ffffff;
+  --shadow-sm:0 2px 8px rgba(45,90,76,.07);
+  --shadow:0 10px 32px rgba(45,90,76,.10);
+  --shadow-lg:0 20px 48px rgba(45,90,76,.16);
+  --radius:20px;--radius-sm:14px;
+}
+h1,h2,.logo{font-family:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+background:var(--cream);color:var(--ink);line-height:1.7;font-size:17px;
+-webkit-font-smoothing:antialiased}
+a{color:var(--sage);text-decoration:none;transition:color .15s}
+a:hover{color:var(--terra-d)}
+::selection{background:var(--terra-soft);color:var(--sage-d)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(253,252,249,.97);
+backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(45,90,76,.05)}
+.site-header .wrap{display:flex;align-items:center;gap:20px;padding:14px 22px}
+.logo{font-size:28px;font-weight:800;color:var(--sage);letter-spacing:-.5px}
+.logo span{color:var(--terra)}
+.mainnav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.mainnav a{padding:9px 16px;border-radius:999px;font-weight:600;color:var(--ink-soft);font-size:15.5px;transition:all .18s}
+.mainnav a:hover{background:var(--sage-soft);color:var(--sage);text-decoration:none}
+.navdrop{position:relative;display:inline-flex;align-items:center}
+.dropmenu{display:none;position:absolute;top:calc(100% + 8px);left:0;background:#fff;
+border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);
+min-width:230px;z-index:80;padding:8px}
+.dropmenu a{display:block;padding:11px 16px;border-radius:10px;font-weight:600;color:var(--ink-soft);font-size:15px;white-space:nowrap}
+.mainnav .dropmenu a:hover,.mainnav .dropmenu a:focus,.mainnav .dropmenu a.active{background:var(--sage);color:#fff;text-decoration:none}
+.navdrop:hover .dropmenu,.navdrop:focus-within .dropmenu{display:block;animation:dropIn .18s ease}
+@keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:640px){.mainnav.open .navdrop{display:block}.mainnav.open .dropmenu{position:static;display:block;box-shadow:none;border:none;padding:2px 0 2px 14px;min-width:0}}
+.hamb{display:none;background:var(--sage-soft);border:1px solid var(--line);border-radius:10px;
+padding:8px 14px;font-size:20px;cursor:pointer;color:var(--sage)}
+@media(max-width:860px){.hamb{display:block}.mainnav{display:none}.mainnav.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 18px;box-shadow:var(--shadow)}}
+/* ---------- hero ---------- */
+.page-hero{background:linear-gradient(165deg,#FFFFFF 0%,var(--sage-mist) 55%,#F5EFE2 100%);
+border:1px solid var(--line);border-radius:28px;padding:52px 40px;margin:22px 0 28px;
+box-shadow:var(--shadow);position:relative;overflow:hidden;text-align:center}
+.page-hero::before{content:"";position:absolute;inset:0;
+background:radial-gradient(700px 240px at 50% -60px,var(--terra-glow),transparent 70%);
+pointer-events:none}
+.page-hero::after{content:"";position:absolute;bottom:-2px;left:10%;right:10%;height:3px;
+background:linear-gradient(90deg,transparent,var(--terra),transparent);border-radius:3px;opacity:.5}
+.page-hero h1{font-size:clamp(30px,4.4vw,46px);line-height:1.18;letter-spacing:-.5px;
+margin-bottom:14px;position:relative;color:var(--sage-d)}
+.page-hero .page-desc{position:relative;max-width:720px;margin:0 auto;color:var(--ink-soft);font-size:18px}
+.page-hero .page-desc p{margin-bottom:12px}
+.meta-info{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 8px;
+font-size:15px;color:var(--muted);font-weight:600}
+.meta-info span{background:#fff;border:1px solid var(--line);border-radius:999px;
+padding:7px 18px;box-shadow:var(--shadow-sm)}
+/* ---------- sections & cards ---------- */
+.section{margin:46px 0}
+.section h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px;letter-spacing:-.4px;color:var(--sage-d)}
+.section .sub{color:var(--muted);margin-bottom:22px;font-size:17px;max-width:700px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+overflow:hidden;transition:transform .22s cubic-bezier(.2,.7,.3,1.2),box-shadow .22s,border-color .22s;
+display:block;color:var(--ink);box-shadow:var(--shadow-sm);position:relative}
+.pcard:hover{transform:translateY(-6px);text-decoration:none;border-color:var(--terra);
+box-shadow:var(--shadow-lg)}
+.pcard .thumb{min-height:140px;display:flex;align-items:center;justify-content:center;
+font-size:60px;background:linear-gradient(180deg,var(--sage-mist) 0%,#fff 100%);
+border-bottom:1px solid var(--line-soft);padding:24px 16px;position:relative;overflow:hidden}
+.pcard .thumb::after{content:"";position:absolute;inset:0;
+background:radial-gradient(200px 100px at 50% 0%,rgba(255,255,255,.7),transparent 70%);pointer-events:none}
+.pcard .body{padding:18px 20px 20px}
+.pcard .body b{display:block;font-size:17.5px;margin-bottom:6px;letter-spacing:-.2px;
+color:var(--ink);line-height:1.35}
+.pcard:hover .body b{color:var(--sage)}
+.pcard .body small{color:var(--muted);font-size:14.5px;line-height:1.55;display:block}
+/* badges */
+.badge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+padding:5px 13px;border-radius:999px;color:#fff;margin-bottom:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.b-printable{background:linear-gradient(135deg,var(--sage),var(--sage-d))}
+.badge.b-new{background:linear-gradient(135deg,var(--terra),var(--terra-d))}
+.badge.b-popular{background:linear-gradient(135deg,var(--gold),#B8933F)}
+/* ---------- buttons ---------- */
+.btn{display:inline-block;background:linear-gradient(135deg,var(--sage),var(--sage-d));
+color:#fff;font-weight:700;font-size:17px;border:0;border-radius:999px;
+padding:15px 38px;cursor:pointer;margin:6px 8px 6px 0;
+box-shadow:0 8px 20px rgba(45,90,76,.28);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 12px 28px rgba(45,90,76,.38);
+text-decoration:none;color:#fff}
+.btn:active{transform:translateY(0)}
+.btn-teal{background:linear-gradient(135deg,var(--terra),var(--terra-d));
+box-shadow:0 8px 20px rgba(198,123,92,.30)}
+.btn-teal:hover{box-shadow:0 12px 28px rgba(198,123,92,.42)}
+.btn-dl{animation:none}
+@keyframes bounceBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.btn-dl:hover{animation:bounceBtn .5s}
+/* ---------- misc content blocks ---------- */
+.breadcrumb{font-size:14.5px;color:var(--muted);margin:20px 0 8px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--sage)}
+.printable-box{background:#fff;border:1px solid var(--line);border-radius:24px;
+padding:32px;margin:24px 0;text-align:center;box-shadow:var(--shadow)}
+.faq{margin:30px 0}
+.faq h2{margin-bottom:16px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+padding:16px 20px;margin-bottom:12px;box-shadow:var(--shadow-sm);transition:border-color .15s}
+.faq details:hover{border-color:var(--terra)}
+.faq details[open]{border-color:var(--sage)}
+.faq summary{font-weight:700;cursor:pointer;color:var(--sage-d);font-size:16.5px}
+.faq summary::marker{color:var(--terra)}
+.faq details p{margin-top:10px;color:var(--ink-soft)}
+.related-sec{margin:36px 0}
+/* footer */
+.site-footer{margin-top:60px;border-top:1px solid var(--line);background:#fff;
+padding:36px 0}
+.site-footer .wrap{display:flex;justify-content:space-between;align-items:center;
+gap:20px;flex-wrap:wrap}
+.site-footer nav a{color:var(--muted);font-weight:600;font-size:15px}
+.site-footer nav a:hover{color:var(--sage)}
+/* newsletter */
+.pm-newsletter{background:linear-gradient(150deg,var(--sage) 0%,var(--sage-d) 100%);
+border-radius:24px;padding:36px;margin:40px 0;color:#fff;text-align:center;
+box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.pm-newsletter::before{content:"";position:absolute;inset:0;
+background:radial-gradient(500px 200px at 50% -50px,rgba(255,255,255,.12),transparent 70%);pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter p{opacity:.92;position:relative;max-width:520px;margin:0 auto 18px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+/* print - DO NOT MODIFY */
+@page{size:A4;margin:10mm}
+@media print{.pm-newsletter{display:none!important}
+.site-header,.site-footer,.no-print,.breadcrumb,.faq,.related-sec,.btn-row,.newsletter,.cta,.prevnext,.page-desc,.page-hero,.share-row,.dl-panel,.meta-info{display:none!important}
+body{background:#fff;margin:0!important}
+.wrap{max-width:100%!important;margin:0!important;padding:0!important}
+.printable-box{border:0;padding:0;margin:0;background:#fff;box-shadow:none}
+#printArea{break-inside:avoid;width:100%!important;max-width:190mm!important;box-shadow:none!important;margin:0 auto!important;padding:0!important}
+#printArea svg{width:100%!important;height:auto!important;max-width:100%!important;max-height:277mm!important}
+#printArea>*{max-width:100%!important}
+#printArea{transform:none!important}}
 
-        font-size: 14px;
-        font-family: "DM Sans", "Roboto", sans-serif !important;
-        font-weight: 400;
-        -ms-text-size-adjust: 100%;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-    }
 
-    .page-not-found {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        height: 100vh;
-        padding: 0 16px;
+.page-hero-img{width:100%;max-width:800px;height:auto;border-radius:16px;margin:24px auto;display:block;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+@media print{.page-hero-img{display:none}}
 
-        img {
-            vertical-align: middle;
-            border-style: none;
-        }
-
-        .image {
-            max-width: 100%;
-            margin-bottom: 32px;
-            height: auto;
-            object-fit: contain;
-        }
-
-        .title {
-            text-align: center;
-            margin-top: 0;
-            margin-bottom: 8px;
-            font-size: 24px;
-            line-height: 32px;
-            font-weight: 700;
-        }
-
-        .text {
-            text-align: center;
-            max-width: 650px;
-            margin-bottom: 24px;
-            font-size: 16px;
-            line-height: 24px;
-            font-weight: 400;
-            color: #6D7081;
-        }
-
-
-    }
+.pm-newsletter::before{pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note,.pm-newsletter .form-msg{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+.pm-newsletter button:disabled{opacity:.6;cursor:wait}
+.form-msg{font-weight:700;margin-top:10px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PrintableMama","url":"https://printablemama.com/","description":"Free printable calendars, planners, coloring pages and learning tools.","inLanguage":["en","pt-BR"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Name Tracing Generator","applicationCategory":"EducationalApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://printablemama.com/name-tracing-generator.html","description":"Free name tracing generator: type any name and print personalized handwriting practice sheets."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://printablemama.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://printablemama.com/tools.html"},{"@type":"ListItem","position":3,"name":"Name Tracing Generator","item":"https://printablemama.com/name-tracing-generator.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age is name tracing for?", "acceptedAnswer": {"@type": "Answer", "text": "Typically ages 3–6, once a child shows interest in writing and can hold a crayon with some control. There's no rush."}}, {"@type": "Question", "name": "Should I use uppercase or lowercase?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the first letter uppercase and the rest lowercase (like “Emma”) — that's how names are written, and it teaches the correct form from the start."}}, {"@type": "Question", "name": "How long should practice sessions be?", "acceptedAnswer": {"@type": "Answer", "text": "Five to ten minutes for preschoolers. Short, happy sessions build the habit; long, forced ones build resistance."}}, {"@type": "Question", "name": "Can I make sheets for a whole class?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — and it's free. Paste up to 60 names in the class-list box above and you'll get one printable page per child. No account, no charge — unlike some sites that ask $12 for a class pack."}}, {"@type": "Question", "name": "What writing tool is best for beginners?", "acceptedAnswer": {"@type": "Answer", "text": "Thick crayons or chunky pencils — easier to grip, harder to break, more forgiving. Save skinny pencils for later."}}, {"@type": "Question", "name": "Does the generator save my child's name?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your child's name never leaves your browser — the sheet is built on your own device and nothing is uploaded or stored."}}, {"@type": "Question", "name": "What size letters should I use for a 3-year-old?", "acceptedAnswer": {"@type": "Answer", "text": "Big ones — ¾ to 1 inch tall. Pick Large above. Large letters give small hands room to steer; move down to Medium (¾ inch) around age 4 or 5."}}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DW5LWKNPNT"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DW5LWKNPNT');
+</script>
+<style id="pmPageStyle">@page{size:letter;margin:10mm}</style>
+<style>
+.pm-sizebar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--sage-mist,#F4F8F5);border:1.5px dashed var(--sage,#2D5A4C);border-radius:14px;padding:14px 16px;margin:18px 0}
+.pm-sizebar b{font-size:15px;color:var(--sage-d,#1E3D33)}
+.pm-sizebtn{padding:10px 18px;border-radius:10px;border:2px solid var(--sage,#2D5A4C);background:#fff;color:var(--sage-d,#1E3D33);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.pm-sizebtn.active{background:var(--sage,#2D5A4C);color:#fff}
+.pm-sizebar small{color:var(--muted,#6b7280);font-size:13px;width:100%}
+#printArea svg,.printable-box svg{display:block;margin:0 auto;height:auto}
+body.pm-letter #printArea svg,body.pm-letter .printable-box svg{width:196mm;max-width:100%}
+body.pm-a4 #printArea svg,body.pm-a4 .printable-box svg{width:190mm;max-width:100%}
+@media print{body.pm-letter #printArea{max-width:196mm!important}body.pm-letter #printArea svg{max-height:255mm!important}body.pm-a4 #printArea{max-width:190mm!important}body.pm-a4 #printArea svg{max-height:273mm!important}}
 </style>
 
+<style>
+/* M1 name-tracing generator — live tool styles (2026-11-04) */
+.tool-panel,.class-panel{background:#fff;border:1px solid var(--line);border-radius:24px;
+padding:30px 32px;margin:24px 0;box-shadow:var(--shadow)}
+.tool-panel h2,.class-panel h2{font-size:clamp(22px,2.6vw,28px);color:var(--sage-d);margin-bottom:6px}
+.tool-free{font-size:17px;color:var(--ink-soft);margin-bottom:18px}
+.tool-free strong{color:var(--sage-d)}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:640px){.tool-grid{grid-template-columns:1fr}.tool-panel,.class-panel{padding:24px 20px}}
+.field label{display:block;font-weight:700;color:var(--sage-d);margin-bottom:7px;font-size:16px}
+.field input[type=text],.field input[type=number],.field select,.class-panel textarea{
+width:100%;padding:13px 16px;border:2px solid var(--line);border-radius:12px;
+font-size:17px;font-family:inherit;color:var(--ink);background:#fff}
+.field input:focus,.field select:focus,.class-panel textarea:focus{outline:none;border-color:var(--sage)}
+.field-hint{display:block;color:var(--muted);font-size:14px;margin-top:7px;line-height:1.5}
+.seg{display:flex;gap:8px}
+.seg-btn{flex:1;padding:12px 10px;border:2px solid var(--sage);background:#fff;border-radius:12px;
+font-weight:700;font-size:16px;cursor:pointer;color:var(--sage-d);font-family:inherit}
+.seg-btn.active{background:var(--sage);color:#fff}
+.checks{display:grid;gap:11px;margin:20px 0 6px}
+.checkline{display:flex;gap:11px;align-items:flex-start;font-weight:600;color:var(--ink-soft);
+font-size:16px;line-height:1.5;cursor:pointer}
+.checkline input{width:21px;height:21px;flex:none;margin-top:2px;accent-color:var(--sage)}
+.tool-note{color:var(--muted);font-size:14.5px;margin-top:12px;line-height:1.55}
+.class-panel p{color:var(--ink-soft);margin-bottom:14px}
+.class-panel textarea{min-height:132px;resize:vertical;margin-bottom:14px;line-height:1.6}
+#printArea{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;
+box-shadow:var(--shadow-sm);margin:24px 0}
+#printArea:empty{display:none}
+#printArea svg{display:block;width:100%;height:auto}
+.trace-page{margin-bottom:26px}
+.trace-page:last-child{margin-bottom:0}
+.guide-sec table{width:100%;border-collapse:collapse;margin:18px 0;background:#fff;
+border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:16px}
+.guide-sec th,.guide-sec td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line-soft)}
+.guide-sec th{background:var(--sage-mist);color:var(--sage-d)}
+.guide-sec tr:last-child td{border-bottom:0}
+.guide-sec p{margin-bottom:14px;color:var(--ink-soft)}
+.hero-img-wrap{margin:8px 0 4px}
+@media print{
+.tool-panel,.class-panel,.guide-sec,.hero-img-wrap{display:none!important}
+#printArea{break-inside:auto!important}
+#printArea .trace-page{break-inside:avoid;page-break-after:always}
+#printArea .trace-page:last-child{page-break-after:auto}
+}
+</style>
+</head>
+<body>
+<header class="site-header no-print"><div class="wrap">
+<a class="logo" href="/">Printable<span>Mama</span></a>
+<button class="hamb" aria-label="Menu" onclick="var n=this.parentElement.querySelector('.mainnav');n.classList.toggle('open');this.textContent=n.classList.contains('open')?'\u2715':'\u2630';">&#9776;</button><nav class="mainnav">
+<a href="/">Home</a>
+<a href="calendars.html">Calendars</a>
+<div class="navdrop"><a href="browse.html">Printables &#9662;</a><div class="dropmenu"><a href="kids.html">Kids</a><a href="planners-organization.html">Planners</a><a href="party-and-fun.html">Party</a><a href="teachers.html">Teachers</a><a href="business.html">Business</a><a href="cards-stationery.html">Cards &amp; Labels</a></div></div>
+<div class="navdrop"><a href="tools.html">Tools &#9662;</a><div class="dropmenu"><a href="tools.html">All Tools</a><a href="fancy-text-generator.html">Fancy Text</a><a href="typing-practice-sheets.html">Typing Practice</a></div></div>
+<div class="navdrop"><a href="learning.html">Learning &#9662;</a><div class="dropmenu"><a href="learning/teachers.html">For Teachers</a><a href="learning/students.html">For Students</a></div></div>
+<a href="articles/index.html">Blog</a>
+<a href="br/index.html">BR &#127463;&#127479;</a>
+</nav></div></header>
+<div class="wrap">
+<div class="breadcrumb no-print"><a href="/">Home</a> › <a href="tools.html">Tools</a> › Name Tracing Generator</div>
+<div class="page-hero"><h1>✏️ Free Name Tracing Generator</h1>
+<div class="page-desc">
+<p>Type any name and watch the tracing sheet build itself — dotted letters, guide lines, and rows to practise on. Print it and hand over a pencil.</p>
+</div></div>
+<div class="meta-info no-print">🆓 <b>Free — no sign-up</b> · 🔒 <b>Names never leave your browser</b> · 🖨️ <b>Print-ready</b></div>
+
+<div class="tool-panel no-print" id="toolPanel">
+<p class="tool-free"><strong>Free — no sign-up.</strong> Names never leave your browser — everything runs on your own device, nothing is uploaded or stored.</p>
+<h2>Make a tracing sheet</h2>
+<div class="tool-grid">
+<div class="field"><label for="ntName">Child's name</label><input type="text" id="ntName" value="Emma" maxlength="20" autocomplete="off"></div>
+<div class="field"><label>Letter style</label><div class="seg" role="group" aria-label="Letter style"><button type="button" id="ntPrintBtn" class="seg-btn active" onclick="ntSetStyle('print')">Print</button><button type="button" id="ntCursiveBtn" class="seg-btn" onclick="ntSetStyle('cursive')">Cursive</button></div></div>
+<div class="field"><label for="ntSize">Letter size</label><select id="ntSize"><option value="large" selected>Large — 1 inch (ages 3–4)</option><option value="medium">Medium — ¾ inch (ages 4–5)</option><option value="small">Small — ½ inch (ages 5–6)</option></select><small class="field-hint">Ages 3–4: use ¾–1 inch letters. Big letters give small hands room to steer.</small></div>
+<div class="field"><label for="ntReps">Tracing rows (1–10)</label><input type="number" id="ntReps" value="5" min="1" max="10"></div>
+</div>
+<div class="checks">
+<label class="checkline"><input type="checkbox" id="ntGuides" checked> Handwriting guide lines (top, middle, baseline)</label>
+<label class="checkline"><input type="checkbox" id="ntTraceWrite" checked> Trace-then-write rows (a traced row, then a blank row to try alone)</label>
+<label class="checkline"><input type="checkbox" id="ntCopywork"> Blank copywork rows at the end (2 rows)</label>
+<label class="checkline"><input type="checkbox" id="ntArrows"> Letter-formation arrows (start dots and arrows on each letter)</label>
+</div>
+<div><button class="btn" onclick="window.print()">🖨️ Print sheet</button><button class="btn btn-teal" onclick="ntDownloadPNG()">⬇️ Download PNG</button></div>
+<p class="tool-note">The preview below updates as you type — one clean page, no ads, no watermark.</p>
+</div>
+
+<div class="pm-sizebar no-print"><b>📄 Paper size:</b>
+<button type="button" class="pm-sizebtn active" id="btnLetter" onclick="pmSetSize('letter')">🇺🇸 US Letter <span style="font-weight:400">(8.5 × 11 in)</span></button>
+<button type="button" class="pm-sizebtn" id="btnA4" onclick="pmSetSize('a4')">🇪🇺 A4 <span style="font-weight:400">(210 × 297 mm)</span></button>
+<small>Pick your paper, then press Print. One page on both sizes — only the paper changes.</small></div>
+<div id="printArea"></div>
+<div class="no-print" style="text-align:center;margin:10px 0 24px"><button class="btn btn-teal" onclick="window.print()">🖨️ Print Sheet</button></div>
+
+<div class="class-panel no-print" id="classPanel">
+<h2>For teachers: a whole class in one go — free</h2>
+<p>Paste your class list, one name per line (up to 60 names). You get one printable page per child, each with their own name. No account, no charge.</p>
+<textarea id="ntClassList" rows="6" placeholder="Emma&#10;Liam&#10;Sofia" aria-label="Class list, one name per line"></textarea>
+<div><button class="btn" onclick="ntMakeClassSet()">Make class set</button><button class="btn btn-teal" onclick="ntBackToSingle()" id="ntBackBtn" style="display:none">Back to one name</button></div>
+<p class="tool-note" id="ntClassMsg" role="status"></p>
+</div>
+
+<div class="hero-img-wrap no-print"><img src="images/name-tracing-preview.webp" alt="Preschool name tracing worksheet with dotted letters and crayons" class="page-hero-img" srcset="images/name-tracing-preview-sm.webp 800w, images/name-tracing-preview.webp 1200w" sizes="(max-width: 850px) 100vw, 800px" loading="lazy" width="1200" height="800"></div>
+
+<div class="section guide-sec no-print">
+<h2>Why your child's own name comes first</h2>
+<p>A child's own name is the most motivating word they know — the first they learn to recognise, and the first they want to write. Tracing it turns handwriting practice from a chore into something personal.</p>
+<p>Start with a thick pencil or crayon — easier to grip than a skinny pencil. Show the first letter yourself, slowly, saying what your hand does (“around and around for the O”). Don't fuss over the grip every minute; enthusiasm counts for more than perfect form at this age. Keep it to five or ten minutes and stop on a win, even mid-sheet. When they write it without tracing, celebrate loudly — that's a fridge-worthy moment.</p>
+<p>Teachers: print a fresh set each month and date it. The dated sheets make a lovely portfolio piece for parent conferences — and a personalised sheet beats a generic alphabet page every time.</p>
+<h2>Which font should a beginner start with?</h2>
+<p>Start with print. Print letters are the shapes children see in their books, on signs, and on their cubby labels, so the sheet matches their world. The print style above uses plain, clear shapes with no fancy curls — exactly what a beginner needs to copy. Save cursive for later, once print sits steadily on the line and school starts joined writing (around age 6 or 7). The switch above lets you try cursive for a day and change straight back if a letter looks confusing.</p>
+<h2>What size letters for each age?</h2>
+<p>Little hands need big letters. The size box above sets the letter height; the table is the rule of thumb most preschool teachers use. If a child keeps bumping into the lines, go one size up.</p>
+<table><tr><th>Age</th><th>Letter height</th><th>Setting above</th></tr><tr><td>3–4 years</td><td>¾–1 inch</td><td>Large</td></tr><tr><td>4–5 years</td><td>½–¾ inch</td><td>Medium</td></tr><tr><td>5–6 years</td><td>½ inch</td><td>Small</td></tr></table>
+<h2>How to use the rows</h2>
+<p>Trace first, then write. Each traced row is for slow, careful copying — finger on the dots, following the dashed shape. With trace-then-write on, every traced row is followed by a blank row, so your child tries the name from memory while the shape is still fresh. The copywork rows at the end are for children who can already write their name alone. The arrows show where each letter starts, which stops the habit of drawing letters bottom-up. Three to five rows is plenty for one sitting.</p>
+<h2>Printing tips</h2>
+<p>Pick Letter or A4 above before you print, so the sheet fills the page. Plain copy paper works fine; use thicker paper if your child presses hard with crayons. Choose 100% or Actual Size in your printer settings, not Fit to Page, or the letters will come out smaller than the size you picked. One sheet prints on one page — no ads, no watermark. Keep the old sheets; the pile tells the story of the year.</p>
+</div>
+
+<div class="faq no-print"><h2>Frequently Asked Questions</h2>
+<details><summary>What age is name tracing for?</summary><p>Typically ages 3–6, once a child shows interest in writing and can hold a crayon with some control. There's no rush.</p></details>
+<details><summary>Should I use uppercase or lowercase?</summary><p>Start with the first letter uppercase and the rest lowercase (like “Emma”) — that's how names are written, and it teaches the correct form from the start.</p></details>
+<details><summary>How long should practice sessions be?</summary><p>Five to ten minutes for preschoolers. Short, happy sessions build the habit; long, forced ones build resistance.</p></details>
+<details><summary>Can I make sheets for a whole class?</summary><p>Yes — and it's free. Paste up to 60 names in the class-list box above and you'll get one printable page per child. No account, no charge — unlike some sites that ask $12 for a class pack.</p></details>
+<details><summary>What writing tool is best for beginners?</summary><p>Thick crayons or chunky pencils — easier to grip, harder to break, more forgiving. Save skinny pencils for later.</p></details>
+<details><summary>Does the generator save my child's name?</summary><p>No. Your child's name never leaves your browser — the sheet is built on your own device and nothing is uploaded or stored.</p></details>
+<details><summary>What size letters should I use for a 3-year-old?</summary><p>Big ones — ¾ to 1 inch tall. Pick Large above. Large letters give small hands room to steer; move down to Medium (¾ inch) around age 4 or 5.</p></details>
+</div>
+
+<div class="related-sec no-print"><h2>More tools you'll like</h2><div class="pgrid">
+<a class="pcard" href="flashcard-maker.html"><div class="thumb">📇</div><div class="body"><b>Flashcard Maker</b><small>Printable flashcards from any list, double-sided.</small></div></a>
+<a class="pcard" href="typing-practice-sheets.html"><div class="thumb">⌨️</div><div class="body"><b>Typing Practice Sheets</b><small>Build keyboard skills once handwriting is steady.</small></div></a>
+<a class="pcard" href="alphabet-flashcards-printable.html"><div class="thumb">🔤</div><div class="body"><b>Alphabet Flashcards</b><small>A–Z picture cards for letter sounds.</small></div></a>
+<a class="pcard" href="qr-code-generator.html"><div class="thumb">🔲</div><div class="body"><b>QR Code Generator</b><small>Free QR codes for classroom or party.</small></div></a>
+</div></div>
+
+<div class="share-row no-print"><span>Share:</span><a class="sp" href="https://pinterest.com/pin/create/button/?url=https%3A//printablemama.com/name-tracing-generator.html&description=Name%20Tracing%20Generator%20(Free%20Printable)" aria-label="Share on Pinterest" title="Pinterest">📌</a><a class="sf" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//printablemama.com/name-tracing-generator.html" aria-label="Share on Facebook" title="Facebook">f</a><a class="se" href="mailto:?subject=Name%20Tracing%20Generator%20(Free%20Printable)&body=https%3A//printablemama.com/name-tracing-generator.html" aria-label="Share by email" title="Email">✉️</a><a class="sx" href="https://x.com/intent/tweet?url=https%3A//printablemama.com/name-tracing-generator.html&text=Name%20Tracing%20Generator%20(Free%20Printable)" aria-label="Share on X" title="X">𝕏</a></div>
+</div>
+<section class="pm-newsletter no-print">
+<div class="pm-newsletter-inner">
+<h2>Get new printables every week</h2>
+<p>One short email, every Monday morning. The week's best printables, no fluff.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="access_key" value="b105f3ed-9340-45ed-8e2c-fc252a65b961">
+      <input type="hidden" name="subject" value="New PrintableMama subscriber">
+      <input type="hidden" name="from_name" value="PrintableMama">
+<input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+<button type="submit">Join free</button>
+</form>
+<p class="pm-newsletter-note">No spam, unsubscribe anytime.</p>
+</div>
+</section>
+<footer class="site-footer no-print"><div class="wrap">
+<div><b style="color:var(--coral)">PrintableMama</b> — free printables for moms &amp; teachers.<br>
+<small>&copy; 2026 PrintableMama. Made with care.</small></div>
+<nav style="display:flex;gap:18px;flex-wrap:wrap">
+<a href="/about.html">About</a><a href="contact.html">Contact</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><a href="articles/index.html">Blog</a>
+</nav></div></footer>
+<script>
+function escHtml(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+var ntStyle='print';
+var ntClassMode=false;
+var ntClassNames=[];
+function ntTitleName(raw){
+  var n=String(raw||'').trim().replace(/\s+/g,' ');
+  if(!n){return 'Emma';}
+  return n.split(' ').map(function(w){return w.charAt(0).toUpperCase()+w.slice(1).toLowerCase();}).join(' ');
+}
+function ntSizePx(){
+  var v=document.getElementById('ntSize').value;
+  if(v==='small'){return 48;}
+  if(v==='medium'){return 72;}
+  return 96;
+}
+function ntCharW(ch,fs){
+  var f=0.58;
+  if('ilj.,\'|!;:'.indexOf(ch)>=0){f=0.30;}
+  else if('mwMW@%'.indexOf(ch)>=0){f=0.86;}
+  else if(ch===' '){f=0.35;}
+  else if(ch>='A'&&ch<='Z'){f=0.68;}
+  if(ntStyle==='cursive'){f=f*0.92;}
+  return f*fs;
+}
+function ntFont(){
+  return ntStyle==='cursive' ? "'Comic Sans MS','Chalkboard SE','Segoe Print',cursive" : "'Inter',Arial,sans-serif";
+}
+function ntSheetSVG(name){
+  var fs=ntSizePx();
+  var guides=document.getElementById('ntGuides').checked;
+  var traceWrite=document.getElementById('ntTraceWrite').checked;
+  var copywork=document.getElementById('ntCopywork').checked;
+  var arrows=document.getElementById('ntArrows').checked;
+  var reps=parseInt(document.getElementById('ntReps').value,10);
+  if(isNaN(reps)){reps=5;}
+  reps=Math.max(1,Math.min(10,reps));
+  var rows=[];
+  for(var r=0;r<reps;r++){rows.push((traceWrite&&r%2===1)?'write':'trace');}
+  if(copywork){rows.push('write');rows.push('write');}
+  var rowH=fs+56, topPad=118, footH=44;
+  var W=1000, H=topPad+rows.length*rowH+footH;
+  var s='';
+  s+='<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="'+H+'" viewBox="0 0 1000 '+H+'" role="img" aria-label="Name tracing sheet for '+escHtml(name)+'">';
+  s+='<defs><marker id="ntArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C67B5C"/></marker></defs>';
+  s+='<rect x="0" y="0" width="1000" height="'+H+'" fill="#ffffff"/>';
+  s+='<text x="500" y="52" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="44" font-weight="700" fill="#1E3D33">Trace My Name</text>';
+  s+='<text x="500" y="92" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" fill="#7A7268">Trace each letter, then try writing it on your own!</text>';
+  for(var i=0;i<rows.length;i++){
+    var y0=topPad+i*rowH;
+    var top=y0+18, base=y0+18+fs, mid=y0+18+fs*0.5;
+    var kind=rows[i];
+    if(guides){
+      s+='<line x1="70" y1="'+top+'" x2="960" y2="'+top+'" stroke="#5B8DBF" stroke-width="2"/>';
+      s+='<line x1="70" y1="'+mid+'" x2="960" y2="'+mid+'" stroke="#D76A6A" stroke-width="1.5" stroke-dasharray="8 6"/>';
+      s+='<line x1="70" y1="'+base+'" x2="960" y2="'+base+'" stroke="#5B8DBF" stroke-width="2.5"/>';
+    }else{
+      s+='<line x1="70" y1="'+base+'" x2="960" y2="'+base+'" stroke="#B9B2A6" stroke-width="1.5"/>';
+    }
+    s+='<text x="12" y="'+(top+24)+'" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700" fill="#A89E90">'+(kind==='trace'?'Trace':'Write')+'</text>';
+    if(kind==='trace'){
+      var x=78;
+      for(var c=0;c<name.length;c++){
+        var ch=name[c];
+        if(ch===' '){x+=ntCharW(' ',fs);continue;}
+        s+='<text x="'+Math.round(x)+'" y="'+base+'" font-family="'+ntFont()+'" font-size="'+fs+'" fill="transparent" stroke="#2D5A4C" stroke-width="2.5" stroke-dasharray="7 5" stroke-linejoin="round">'+escHtml(ch)+'</text>';
+        if(arrows){
+          s+='<circle cx="'+Math.round(x+6)+'" cy="'+(top+12)+'" r="5" fill="#C67B5C"/>';
+          s+='<line x1="'+Math.round(x+6)+'" y1="'+(top+20)+'" x2="'+Math.round(x+6)+'" y2="'+(top+38)+'" stroke="#C67B5C" stroke-width="2.5" marker-end="url(#ntArr)"/>';
+        }
+        x+=ntCharW(ch,fs);
+      }
+    }
+  }
+  s+='<text x="500" y="'+(H-14)+'" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" fill="#A89E90">\u00a9 2026 PrintableMama \u00b7 Free for personal &amp; classroom use \u00b7 printablemama.com</text>';
+  s+='</svg>';
+  return s;
+}
+function ntRenderSingle(){
+  var name=ntTitleName(document.getElementById('ntName').value);
+  document.getElementById('printArea').innerHTML='<div class="trace-page">'+ntSheetSVG(name)+'</div>';
+}
+function ntRenderClass(){
+  var html='';
+  for(var i=0;i<ntClassNames.length;i++){html+='<div class="trace-page">'+ntSheetSVG(ntClassNames[i])+'</div>';}
+  document.getElementById('printArea').innerHTML=html;
+}
+function ntRenderCurrent(){
+  if(ntClassMode){ntRenderClass();}else{ntRenderSingle();}
+}
+function ntMakeClassSet(){
+  var raw=document.getElementById('ntClassList').value.split('\n');
+  var names=[];
+  for(var i=0;i<raw.length;i++){
+    if(raw[i].trim()===''){continue;}
+    var n=ntTitleName(raw[i]);
+    if(names.indexOf(n)<0){names.push(n);}
+  }
+  names=names.slice(0,60);
+  var msg=document.getElementById('ntClassMsg');
+  if(names.length===0){msg.textContent='Paste at least one name \u2014 one name per line.';return;}
+  ntClassNames=names;ntClassMode=true;
+  ntRenderClass();
+  document.getElementById('ntBackBtn').style.display='inline-block';
+  msg.textContent='Made '+names.length+' page'+(names.length>1?'s':'')+' \u2014 one per child. Press Print for the whole set, or Download PNG for the first sheet.';
+  document.getElementById('printArea').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function ntBackToSingle(){
+  ntClassMode=false;ntClassNames=[];
+  document.getElementById('ntClassMsg').textContent='';
+  document.getElementById('ntBackBtn').style.display='none';
+  ntRenderSingle();
+  document.getElementById('toolPanel').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function ntSetStyle(st){
+  ntStyle=st;
+  document.getElementById('ntPrintBtn').classList.toggle('active',st==='print');
+  document.getElementById('ntCursiveBtn').classList.toggle('active',st==='cursive');
+  ntRenderCurrent();
+}
+function ntDownloadPNG(){
+  var svg=document.querySelector('#printArea svg');
+  if(!svg){return;}
+  var xml=new XMLSerializer().serializeToString(svg);
+  var svg64=window.btoa(unescape(encodeURIComponent(xml)));
+  var img=new Image();
+  img.onload=function(){
+    var scale=2;
+    var cv=document.createElement('canvas');
+    cv.width=1000*scale;
+    cv.height=parseInt(svg.getAttribute('height'),10)*scale;
+    var ctx=cv.getContext('2d');
+    ctx.fillStyle='#ffffff';ctx.fillRect(0,0,cv.width,cv.height);
+    ctx.drawImage(img,0,0,cv.width,cv.height);
+    cv.toBlob(function(blob){
+      if(!blob){return;}
+      var a=document.createElement('a');
+      var name=ntClassMode?ntClassNames[0]:ntTitleName(document.getElementById('ntName').value);
+      a.href=URL.createObjectURL(blob);
+      a.download='name-tracing-'+name.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'.png';
+      document.body.appendChild(a);a.click();a.remove();
+      setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+    },'image/png');
+  };
+  img.src='data:image/svg+xml;base64,'+svg64;
+}
+function generateTracing(){ntRenderCurrent();}
+document.getElementById('ntName').addEventListener('input',ntRenderCurrent);
+document.getElementById('ntReps').addEventListener('input',ntRenderCurrent);
+document.getElementById('ntSize').addEventListener('change',ntRenderCurrent);
+document.getElementById('ntGuides').addEventListener('change',ntRenderCurrent);
+document.getElementById('ntTraceWrite').addEventListener('change',ntRenderCurrent);
+document.getElementById('ntCopywork').addEventListener('change',ntRenderCurrent);
+document.getElementById('ntArrows').addEventListener('change',ntRenderCurrent);
+ntRenderSingle();
+</script>
+<script>
+(function(){
+  var pt=(document.documentElement.lang||'').toLowerCase().indexOf('pt')===0;
+  var OK=pt?'Obrigado! Recebemos sua mensagem ✅':'Thank you! We got it ✅';
+  var ERR=pt?'Ops, algo deu errado. Tente de novo.':'Sorry, something went wrong. Please try again.';
+  var SEND=pt?'Enviando…':'Sending…';
+  document.querySelectorAll('form[action="https://api.web3forms.com/submit"]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var b=f.querySelector('button'),t=b?b.innerHTML:'';
+      if(b){b.disabled=true;b.innerHTML=SEND;}
+      var old=f.parentNode.querySelector('.form-msg'); if(old) old.remove();
+      fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var m=document.createElement('p');m.className='form-msg';m.setAttribute('role','status');
+          m.textContent=d.success?OK:ERR; f.after(m); if(d.success) f.reset();
+        })
+        .catch(function(){var m=document.createElement('p');m.className='form-msg';m.textContent=ERR;f.after(m);})
+        .finally(function(){if(b){b.disabled=false;b.innerHTML=t;}});
+    });
+  });
+})();
+</script>
+<script>
+function pmSetSize(s){
+  var st=document.getElementById('pmPageStyle');
+  if(st){st.textContent='@page{size:'+(s==='a4'?'A4':'letter')+';margin:10mm}';}
+  document.body.classList.toggle('pm-a4',s==='a4');
+  document.body.classList.toggle('pm-letter',s!=='a4');
+  var bl=document.getElementById('btnLetter'),ba=document.getElementById('btnA4');
+  if(bl){bl.classList.toggle('active',s!=='a4');}
+  if(ba){ba.classList.toggle('active',s==='a4');}
+}
+document.body.classList.add('pm-letter');
+</script>
+</body>
 </html>
