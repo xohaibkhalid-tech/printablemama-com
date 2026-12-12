@@ -1,132 +1,675 @@
 <!DOCTYPE html>
-<html lang="en-us"
-    prefix="content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ og: http://ogp.me/ns# rdfs: http://www.w3.org/2000/01/rdf-schema# sioc: http://rdfs.org/sioc/ns# sioct: http://rdfs.org/sioc/types# skos: http://www.w3.org/2004/02/skos/core# xsd: http://www.w3.org/2001/XMLSchema#">
-
+<html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <style type="text/css">
-        @charset "UTF-8";
-
-        [ng\:cloak],
-        [ng-cloak],
-        [data-ng-cloak],
-        [x-ng-cloak],
-        .ng-cloak,
-        .x-ng-cloak,
-        .ng-hide:not(.ng-hide-animate) {
-            display: none !important;
-        }
-
-        ng\:form {
-            display: block;
-        }
-
-        .ng-animate-shim {
-            visibility: hidden;
-        }
-
-        .ng-anchor {
-            position: absolute;
-        }
-    </style>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>This Page Does Not Exist</title>
-    <meta name="description" content="Oops, looks like the page is lost.">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-    <link href="https://fonts.googleapis.com/css?family=DM+Sans:300,300i,400,400i,600,600i,700,700i,800,800i"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,600,600i,700,700i,800,800i"
-        rel="stylesheet">
-
-    <script type="text/javascript" async=""
-        src="https://www.googletagmanager.com/gtag/js?id=G-9Q6H0QETRF&amp;cx=c&amp;_slc=1"></script>
-    <script async="" src="https://www.google-analytics.com/analytics.js"></script>
-    <script>
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date(); a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
-
-        ga('create', 'UA-26575989-46', 'auto');
-        ga('send', 'pageview');
-
-    </script>
-<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-DW5LWKNPNT"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DW5LWKNPNT');</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PrintableMama","url":"https://printablemama.com/","description":"Free printable calendars, planners, coloring pages and learning tools.","inLanguage":["en","pt-BR"]}</script><link rel="alternate" hreflang="en" href="https://printablemama.com/flashcard-maker.html" />
-</head>
-
-<body>
-    <iframe allow="join-ad-interest-group" data-tagging-id="G-9Q6H0QETRF" data-load-time="1744709464093" height="0"
-        width="0"
-        src="https://td.doubleclick.net/td/ga/rul?tid=G-9Q6H0QETRF&amp;gacid=1669583486.1744709463&amp;gtm=45je54b0v9125959112za200&amp;dma=1&amp;dma_cps=syphamo&amp;gcd=13l3lPl2l2l1&amp;npa=0&amp;pscdl=noapi&amp;aip=1&amp;fledge=1&amp;frm=0&amp;tag_exp=102509683~102803279~102813109~102887800~102926062~103021830~103027016~103051953~103055465~103077950&amp;z=2108504389"
-        style="display: none; visibility: hidden;">
-    </iframe>
-    <div class="page-not-found">
-        <img class="image" alt="Page Not Found" src="/htdocs_error/page_not_found.svg" />
-        <h1 class="title">This Page Does Not Exist</h1>
-        <p class="text">
-            Sorry, the page you are looking for could not be found. It's just an
-            accident that was not intentional.
-        </p>
-    </div>
-
-</body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Flashcard Maker (Free Printable) | PrintableMama</title>
+<meta name="description" content="Free flashcard maker: type your terms and definitions, print a clean set of study flashcards, cut and learn. Great for vocabulary, test prep, and class review.">
+<link rel="alternate" hreflang="en" href="https://printablemama.com/flashcard-maker.html">
+<link rel="alternate" hreflang="x-default" href="https://printablemama.com/flashcard-maker.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PrintableMama">
+<meta property="og:title" content="Flashcard Maker (Free Printable)">
+<meta property="og:description" content="Type your terms and definitions, print a clean set of study flashcards. Free for test prep and classroom review.">
+<meta property="og:image" content="https://printablemama.com/images/flashcard-maker-preview.webp">
+<meta property="og:url" content="https://printablemama.com/flashcard-maker.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flashcard Maker (Free Printable)">
+<meta name="twitter:description" content="Type your terms and definitions, print a clean set of study flashcards. Free.">
+<meta name="twitter:image" content="https://printablemama.com/images/flashcard-maker-preview.webp">
+<link rel="canonical" href="https://printablemama.com/flashcard-maker.html">
 <style>
-    body {
-        color: #1d1e20;
-        background: #f4f5ff;
+/* PM-DESIGN-v13 PREMIUM — warm mom-blog aesthetic */
+:root{
+  --sage:#2D5A4C;--sage-d:#1E3D33;--sage-soft:#EAF1ED;--sage-mist:#F4F8F5;
+  --terra:#C67B5C;--terra-d:#A55F42;--terra-soft:#F9EDE3;--terra-glow:rgba(198,123,92,.14);
+  --gold:#D4A853;--gold-soft:#FAF3E3;
+  --cream:#FDFCF9;--paper:#FFFFFF;
+  --ink:#23282D;--ink-soft:#3A4148;
+  --muted:#7A7268;--faint:#A89E90;
+  --line:#EAE2D3;--line-soft:#F2EDE1;
+  --card:#ffffff;
+  --shadow-sm:0 2px 8px rgba(45,90,76,.07);
+  --shadow:0 10px 32px rgba(45,90,76,.10);
+  --shadow-lg:0 20px 48px rgba(45,90,76,.16);
+  --radius:20px;--radius-sm:14px;
+}
+h1,h2,.logo{font-family:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+background:var(--cream);color:var(--ink);line-height:1.7;font-size:17px;
+-webkit-font-smoothing:antialiased}
+a{color:var(--sage);text-decoration:none;transition:color .15s}
+a:hover{color:var(--terra-d)}
+::selection{background:var(--terra-soft);color:var(--sage-d)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(253,252,249,.97);
+backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(45,90,76,.05)}
+.site-header .wrap{display:flex;align-items:center;gap:20px;padding:14px 22px}
+.logo{font-size:28px;font-weight:800;color:var(--sage);letter-spacing:-.5px}
+.logo span{color:var(--terra)}
+.mainnav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.mainnav a{padding:9px 16px;border-radius:999px;font-weight:600;color:var(--ink-soft);font-size:15.5px;transition:all .18s}
+.mainnav a:hover{background:var(--sage-soft);color:var(--sage);text-decoration:none}
+.navdrop{position:relative;display:inline-flex;align-items:center}
+.dropmenu{display:none;position:absolute;top:calc(100% + 8px);left:0;background:#fff;
+border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);
+min-width:230px;z-index:80;padding:8px}
+.dropmenu a{display:block;padding:11px 16px;border-radius:10px;font-weight:600;color:var(--ink-soft);font-size:15px;white-space:nowrap}
+.mainnav .dropmenu a:hover,.mainnav .dropmenu a:focus,.mainnav .dropmenu a.active{background:var(--sage);color:#fff;text-decoration:none}
+.navdrop:hover .dropmenu,.navdrop:focus-within .dropmenu{display:block;animation:dropIn .18s ease}
+@keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:640px){.mainnav.open .navdrop{display:block}.mainnav.open .dropmenu{position:static;display:block;box-shadow:none;border:none;padding:2px 0 2px 14px;min-width:0}}
+.hamb{display:none;background:var(--sage-soft);border:1px solid var(--line);border-radius:10px;
+padding:8px 14px;font-size:20px;cursor:pointer;color:var(--sage)}
+@media(max-width:860px){.hamb{display:block}.mainnav{display:none}.mainnav.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 18px;box-shadow:var(--shadow)}}
+/* ---------- hero ---------- */
+.page-hero{background:linear-gradient(165deg,#FFFFFF 0%,var(--sage-mist) 55%,#F5EFE2 100%);
+border:1px solid var(--line);border-radius:28px;padding:52px 40px;margin:22px 0 28px;
+box-shadow:var(--shadow);position:relative;overflow:hidden;text-align:center}
+.page-hero::before{content:"";position:absolute;inset:0;
+background:radial-gradient(700px 240px at 50% -60px,var(--terra-glow),transparent 70%);
+pointer-events:none}
+.page-hero::after{content:"";position:absolute;bottom:-2px;left:10%;right:10%;height:3px;
+background:linear-gradient(90deg,transparent,var(--terra),transparent);border-radius:3px;opacity:.5}
+.page-hero h1{font-size:clamp(30px,4.4vw,46px);line-height:1.18;letter-spacing:-.5px;
+margin-bottom:14px;position:relative;color:var(--sage-d)}
+.page-hero .page-desc{position:relative;max-width:720px;margin:0 auto;color:var(--ink-soft);font-size:18px}
+.page-hero .page-desc p{margin-bottom:12px}
+.meta-info{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 8px;
+font-size:15px;color:var(--muted);font-weight:600}
+.meta-info span{background:#fff;border:1px solid var(--line);border-radius:999px;
+padding:7px 18px;box-shadow:var(--shadow-sm)}
+/* ---------- sections & cards ---------- */
+.section{margin:46px 0}
+.section h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px;letter-spacing:-.4px;color:var(--sage-d)}
+.section .sub{color:var(--muted);margin-bottom:22px;font-size:17px;max-width:700px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+overflow:hidden;transition:transform .22s cubic-bezier(.2,.7,.3,1.2),box-shadow .22s,border-color .22s;
+display:block;color:var(--ink);box-shadow:var(--shadow-sm);position:relative}
+.pcard:hover{transform:translateY(-6px);text-decoration:none;border-color:var(--terra);
+box-shadow:var(--shadow-lg)}
+.pcard .thumb{min-height:140px;display:flex;align-items:center;justify-content:center;
+font-size:60px;background:linear-gradient(180deg,var(--sage-mist) 0%,#fff 100%);
+border-bottom:1px solid var(--line-soft);padding:24px 16px;position:relative;overflow:hidden}
+.pcard .thumb::after{content:"";position:absolute;inset:0;
+background:radial-gradient(200px 100px at 50% 0%,rgba(255,255,255,.7),transparent 70%);pointer-events:none}
+.pcard .body{padding:18px 20px 20px}
+.pcard .body b{display:block;font-size:17.5px;margin-bottom:6px;letter-spacing:-.2px;
+color:var(--ink);line-height:1.35}
+.pcard:hover .body b{color:var(--sage)}
+.pcard .body small{color:var(--muted);font-size:14.5px;line-height:1.55;display:block}
+/* badges */
+.badge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+padding:5px 13px;border-radius:999px;color:#fff;margin-bottom:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.b-printable{background:linear-gradient(135deg,var(--sage),var(--sage-d))}
+.badge.b-new{background:linear-gradient(135deg,var(--terra),var(--terra-d))}
+.badge.b-popular{background:linear-gradient(135deg,var(--gold),#B8933F)}
+/* ---------- buttons ---------- */
+.btn{display:inline-block;background:linear-gradient(135deg,var(--sage),var(--sage-d));
+color:#fff;font-weight:700;font-size:17px;border:0;border-radius:999px;
+padding:15px 38px;cursor:pointer;margin:6px 8px 6px 0;
+box-shadow:0 8px 20px rgba(45,90,76,.28);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 12px 28px rgba(45,90,76,.38);
+text-decoration:none;color:#fff}
+.btn:active{transform:translateY(0)}
+.btn-teal{background:linear-gradient(135deg,var(--terra),var(--terra-d));
+box-shadow:0 8px 20px rgba(198,123,92,.30)}
+.btn-teal:hover{box-shadow:0 12px 28px rgba(198,123,92,.42)}
+.btn-dl{animation:none}
+@keyframes bounceBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.btn-dl:hover{animation:bounceBtn .5s}
+/* ---------- misc content blocks ---------- */
+.breadcrumb{font-size:14.5px;color:var(--muted);margin:20px 0 8px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--sage)}
+.printable-box{background:#fff;border:1px solid var(--line);border-radius:24px;
+padding:32px;margin:24px 0;text-align:center;box-shadow:var(--shadow)}
+.faq{margin:30px 0}
+.faq h2{margin-bottom:16px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+padding:16px 20px;margin-bottom:12px;box-shadow:var(--shadow-sm);transition:border-color .15s}
+.faq details:hover{border-color:var(--terra)}
+.faq details[open]{border-color:var(--sage)}
+.faq summary{font-weight:700;cursor:pointer;color:var(--sage-d);font-size:16.5px}
+.faq summary::marker{color:var(--terra)}
+.faq details p{margin-top:10px;color:var(--ink-soft)}
+.related-sec{margin:36px 0}
+/* footer */
+.site-footer{margin-top:60px;border-top:1px solid var(--line);background:#fff;
+padding:36px 0}
+.site-footer .wrap{display:flex;justify-content:space-between;align-items:center;
+gap:20px;flex-wrap:wrap}
+.site-footer nav a{color:var(--muted);font-weight:600;font-size:15px}
+.site-footer nav a:hover{color:var(--sage)}
+/* newsletter */
+.pm-newsletter{background:linear-gradient(150deg,var(--sage) 0%,var(--sage-d) 100%);
+border-radius:24px;padding:36px;margin:40px 0;color:#fff;text-align:center;
+box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.pm-newsletter::before{content:"";position:absolute;inset:0;
+background:radial-gradient(500px 200px at 50% -50px,rgba(255,255,255,.12),transparent 70%);pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter p{opacity:.92;position:relative;max-width:520px;margin:0 auto 18px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+/* print - DO NOT MODIFY */
+@page{size:A4;margin:10mm}
+@media print{.pm-newsletter{display:none!important}
+.site-header,.site-footer,.no-print,.breadcrumb,.faq,.related-sec,.btn-row,.newsletter,.cta,.prevnext,.page-desc,.page-hero,.share-row,.dl-panel,.meta-info{display:none!important}
+body{background:#fff;margin:0!important}
+.wrap{max-width:100%!important;margin:0!important;padding:0!important}
+.printable-box{border:0;padding:0;margin:0;background:#fff;box-shadow:none}
+#printArea{break-inside:avoid;width:100%!important;max-width:190mm!important;box-shadow:none!important;margin:0 auto!important;padding:0!important}
+#printArea svg{width:100%!important;height:auto!important;max-width:100%!important;max-height:277mm!important}
+#printArea>*{max-width:100%!important}
+#printArea{transform:none!important}}
 
-        font-size: 14px;
-        font-family: "DM Sans", "Roboto", sans-serif !important;
-        font-weight: 400;
-        -ms-text-size-adjust: 100%;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-    }
 
-    .page-not-found {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        height: 100vh;
-        padding: 0 16px;
+.page-hero-img{width:100%;max-width:800px;height:auto;border-radius:16px;margin:24px auto;display:block;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+@media print{.page-hero-img{display:none}}
 
-        img {
-            vertical-align: middle;
-            border-style: none;
-        }
-
-        .image {
-            max-width: 100%;
-            margin-bottom: 32px;
-            height: auto;
-            object-fit: contain;
-        }
-
-        .title {
-            text-align: center;
-            margin-top: 0;
-            margin-bottom: 8px;
-            font-size: 24px;
-            line-height: 32px;
-            font-weight: 700;
-        }
-
-        .text {
-            text-align: center;
-            max-width: 650px;
-            margin-bottom: 24px;
-            font-size: 16px;
-            line-height: 24px;
-            font-weight: 400;
-            color: #6D7081;
-        }
-
-
-    }
+.pm-newsletter::before{pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note,.pm-newsletter .form-msg{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+.pm-newsletter button:disabled{opacity:.6;cursor:wait}
+.form-msg{font-weight:700;margin-top:10px}
+/* ---------- flashcard maker tool ---------- */
+.tool-panel{background:#fff;border:1px solid var(--line);border-radius:24px;
+padding:32px;margin:24px 0;box-shadow:var(--shadow)}
+.tool-panel h2{font-size:clamp(24px,3vw,30px);color:var(--sage-d);margin-bottom:6px}
+.tool-panel .tool-sub{color:var(--muted);margin-bottom:20px;max-width:720px}
+.free-line{display:inline-block;background:var(--sage-soft);color:var(--sage-d);
+font-weight:800;font-size:15px;border-radius:999px;padding:8px 18px;margin-bottom:16px}
+.tool-panel .field label{display:block;font-weight:700;color:var(--sage-d);margin-bottom:8px}
+.tool-panel textarea{width:100%;min-height:220px;padding:16px 18px;border:2px solid var(--line);
+border-radius:var(--radius-sm);font-size:16px;line-height:1.6;font-family:inherit;resize:vertical}
+.tool-panel textarea:focus{outline:none;border-color:var(--sage)}
+.fc-counter{font-weight:700;color:var(--sage-d);margin:10px 0 4px}
+.fc-counter.over{color:#B3261E}
+.fc-note{color:var(--muted);font-size:14px}
+.fc-settings{display:flex;flex-wrap:wrap;gap:22px;margin:20px 0 6px}
+.fc-settings fieldset{border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 16px}
+.fc-settings legend{font-weight:700;color:var(--sage-d);font-size:14.5px;padding:0 6px}
+.fc-settings label{display:inline-flex;align-items:center;gap:6px;margin:4px 12px 4px 0;
+font-weight:600;font-size:15px;cursor:pointer}
+.fc-settings select{padding:9px 12px;border:2px solid var(--line);border-radius:10px;
+font-size:15px;font-family:inherit;font-weight:600;color:var(--sage-d);background:#fff}
+.fc-actions{display:flex;flex-wrap:wrap;gap:4px;margin-top:14px}
+.btn-ghost{background:#fff;color:var(--sage-d);border:2px solid var(--sage);
+box-shadow:none}
+.btn-ghost:hover{background:var(--sage-soft);color:var(--sage-d);box-shadow:none}
+.fc-status{margin-top:12px;font-weight:600;color:var(--sage-d)}
+/* example decks */
+.deck-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:16px}
+.deck{background:var(--sage-mist);border:1px solid var(--line);border-radius:var(--radius-sm);
+padding:20px}
+.deck h3{font-size:18px;color:var(--sage-d);margin-bottom:6px}
+.deck p{color:var(--ink-soft);font-size:15px;margin-bottom:12px}
+.deck ul{list-style:none;color:var(--ink-soft);font-size:14.5px;margin-bottom:14px}
+.deck ul li{padding:2px 0}
+.deck button{padding:10px 20px;border-radius:999px;border:0;background:var(--sage);
+color:#fff;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.deck button:hover{background:var(--sage-d)}
+/* live preview */
+.fc-preview-label{font-weight:700;color:var(--sage-d);margin:22px 0 12px}
+.fc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.fcard{border:2px dashed #9AA5A0;border-radius:12px;background:#fff;overflow:hidden;
+box-shadow:var(--shadow-sm)}
+.fcard .fc-front{padding:18px 16px 12px;font-weight:800;font-size:18px;color:var(--sage-d);
+text-align:center;min-height:64px;display:flex;align-items:center;justify-content:center}
+.fcard .fc-back{padding:12px 16px 18px;border-top:2px dashed #D8CFC0;text-align:center;
+color:var(--ink-soft);font-size:15.5px;min-height:56px;display:flex;align-items:center;justify-content:center}
+.fcard .fc-tag{font-size:11px;letter-spacing:1px;color:var(--faint);text-align:center;
+padding:6px 0 8px;font-weight:700}
+.fc-grid.school .fc-front,.fc-grid.school .fc-back{font-family:'Comic Sans MS','Chalkboard SE','Segoe Print',cursive}
+.fc-grid.classic .fc-front{font-family:'Playfair Display',Georgia,serif}
+.fc-empty{color:var(--muted);font-style:italic}
+/* guide */
+.guide{background:#fff;border:1px solid var(--line);border-radius:24px;
+padding:36px;margin:36px 0;box-shadow:var(--shadow-sm)}
+.guide h2{font-size:clamp(24px,3vw,32px);color:var(--sage-d);margin-bottom:14px}
+.guide h3{font-size:20px;color:var(--sage-d);margin:26px 0 8px}
+.guide p{margin-bottom:14px;color:var(--ink-soft);max-width:760px}
+.guide ol,.guide ul{margin:0 0 14px 24px;color:var(--ink-soft);max-width:760px}
+.guide li{margin-bottom:8px}
+.guide .tipbox{background:var(--gold-soft);border-left:4px solid var(--gold);
+border-radius:0 12px 12px 0;padding:14px 18px;margin:18px 0;max-width:760px}
+.guide .tipbox b{color:var(--sage-d)}
+/* ---------- print sheets (the part that matters) ---------- */
+#printArea{margin:24px 0}
+.fc-sheet{width:100%;margin:0 auto 24px;page-break-after:always;break-after:page}
+.fc-sheet:last-child{page-break-after:auto;break-after:auto}
+.fc-sheet-grid{display:grid;gap:0}
+.fc-sheet.per4 .fc-sheet-grid{grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,1fr)}
+.fc-sheet.per6 .fc-sheet-grid{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr)}
+.fc-sheet.per10 .fc-sheet-grid{grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,1fr)}
+.fc-sheet .fc-sheet-grid{height:257mm}
+body.pm-a4 .fc-sheet .fc-sheet-grid{height:277mm}
+.fc-cell{border:2px dashed #8a8a8a;display:flex;align-items:center;justify-content:center;
+text-align:center;padding:12px;overflow:hidden}
+.fc-cell .fc-cell-front{font-weight:700;font-size:22pt;color:#111}
+.fc-cell .fc-cell-back{font-size:16pt;color:#222}
+.fc-sheet.school .fc-cell{font-family:'Comic Sans MS','Chalkboard SE','Segoe Print',cursive}
+.fc-sheet.classic .fc-cell-front{font-family:Georgia,serif}
+.fc-sheet-label{font-size:10pt;color:#888;text-align:center;margin-bottom:6px}
+/* fold-over strips: one wide card per row, front left, answer right */
+.fc-fold{border:2px dashed #8a8a8a;display:grid;grid-template-columns:1fr 1fr;margin-bottom:0}
+.fc-fold .fc-fold-front,.fc-fold .fc-fold-back{display:flex;align-items:center;
+justify-content:center;text-align:center;padding:14px;min-height:0}
+.fc-fold .fc-fold-front{font-weight:700;font-size:20pt;border-right:2px dashed #8a8a8a}
+.fc-fold .fc-fold-back{font-size:15pt}
+.fc-sheet.per4 .fc-fold{min-height:64mm}
+.fc-sheet.per6 .fc-fold{min-height:42mm}
+.fc-sheet.per10 .fc-fold{min-height:25mm}
+body.pm-a4 .fc-sheet.per4 .fc-fold{min-height:69mm}
+body.pm-a4 .fc-sheet.per6 .fc-fold{min-height:46mm}
+body.pm-a4 .fc-sheet.per10 .fc-fold{min-height:27mm}
+@media print{
+.tool-panel,.deck-grid,.fc-preview-label,.fc-settings,.fc-actions,.fc-counter,.fc-note,
+.example-decks,.guide,.share-row,.pm-sizebar,.fc-status{display:none!important}
+#printArea{margin:0;break-inside:auto!important;max-width:100%!important}
+.fc-sheet{margin:0}
+.fc-sheet-label{display:none!important}
+}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PrintableMama","url":"https://printablemama.com/","description":"Free printable calendars, planners, coloring pages and learning tools.","inLanguage":["en","pt-BR"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Flashcard Maker","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://printablemama.com/flashcard-maker.html","description":"Free flashcard maker: type your terms and definitions, print a clean set of study flashcards."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://printablemama.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://printablemama.com/tools.html"},{"@type":"ListItem","position":3,"name":"Flashcard Maker","item":"https://printablemama.com/flashcard-maker.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How should I format my terms?","acceptedAnswer":{"@type":"Answer","text":"One flashcard per line, like this: TERM, definition. Everything before the separator goes on the front (the question side), everything after goes on the back (the answer side). A comma, colon, equals sign, or dash all work as the separator — use whichever feels natural."}},{"@type":"Question","name":"How many cards can I make at once?","acceptedAnswer":{"@type":"Answer","text":"Up to 300 cards in one set. The counter under the box keeps track as you type. For studying, though, 20–30 cards per set is the sweet spot; bigger sets are better split into two."}},{"@type":"Question","name":"How does double-sided printing work?","acceptedAnswer":{"@type":"Answer","text":"Choose Double-sided (mirrored backs) and print with your printer set to flip on the long edge. The backs print in a mirrored order, so each answer lands directly behind its question. Print one test page first, hold it up to the light, and check the fronts and backs line up before you print the whole set."}},{"@type":"Question","name":"What is the fold-over option?","acceptedAnswer":{"@type":"Answer","text":"Fold-over prints each card as one wide strip: the question on the left half, the answer on the right. Cut the strip out, fold it in half, and you have a card with the answer hidden on the inside. It is the easiest option if your printer cannot print double-sided."}},{"@type":"Question","name":"What is the best way to study with flashcards?","acceptedAnswer":{"@type":"Answer","text":"Say the answer out loud before flipping, shuffle between rounds, sort into know and don't-know piles, and space sessions across days. Short sessions spread over several days beat one long cramming session every time."}},{"@type":"Question","name":"Should I print on cardstock?","acceptedAnswer":{"@type":"Answer","text":"For sets you will reuse all semester, yes — cardstock survives handling far better. For a one-week test prep set, regular paper is fine (and cheaper)."}},{"@type":"Question","name":"Can I use my cards in Anki or Quizlet?","acceptedAnswer":{"@type":"Answer","text":"Yes. Press Download for Anki to save your set as a plain text file you can import straight into Anki, or press Copy for Quizlet to put the same list on your clipboard and paste it into Quizlet's import box."}},{"@type":"Question","name":"Can students make their own sets?","acceptedAnswer":{"@type":"Answer","text":"Please do — making the card is the first study session. Deciding what goes on front versus back forces exactly the kind of thinking that builds memory."}}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DW5LWKNPNT"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DW5LWKNPNT');
+</script>
+<style id="pmPageStyle">@page{size:letter;margin:10mm}</style>
+<style>
+.pm-sizebar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--sage-mist,#F4F8F5);border:1.5px dashed var(--sage,#2D5A4C);border-radius:14px;padding:14px 16px;margin:18px 0}
+.pm-sizebar b{font-size:15px;color:var(--sage-d,#1E3D33)}
+.pm-sizebtn{padding:10px 18px;border-radius:10px;border:2px solid var(--sage,#2D5A4C);background:#fff;color:var(--sage-d,#1E3D33);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.pm-sizebtn.active{background:var(--sage,#2D5A4C);color:#fff}
+.pm-sizebar small{color:var(--muted,#6b7280);font-size:13px;width:100%}
+#printArea svg,.printable-box svg{display:block;margin:0 auto;height:auto}
+body.pm-letter #printArea svg,body.pm-letter .printable-box svg{width:196mm;max-width:100%}
+body.pm-a4 #printArea svg,body.pm-a4 .printable-box svg{width:190mm;max-width:100%}
+@media print{body.pm-letter #printArea{max-width:196mm!important}body.pm-letter #printArea svg{max-height:255mm!important}body.pm-a4 #printArea{max-width:190mm!important}body.pm-a4 #printArea svg{max-height:273mm!important}}
+</style>
+</head>
+<body>
+<header class="site-header no-print"><div class="wrap">
+<a class="logo" href="/">Printable<span>Mama</span></a>
+<button class="hamb" aria-label="Menu" onclick="var n=this.parentElement.querySelector('.mainnav');n.classList.toggle('open');this.textContent=n.classList.contains('open')?'\u2715':'\u2630';">&#9776;</button><nav class="mainnav">
+<a href="/">Home</a>
+<a href="calendars.html">Calendars</a>
+<div class="navdrop"><a href="browse.html">Printables &#9662;</a><div class="dropmenu"><a href="kids.html">Kids</a><a href="planners-organization.html">Planners</a><a href="party-and-fun.html">Party</a><a href="teachers.html">Teachers</a><a href="business.html">Business</a><a href="cards-stationery.html">Cards &amp; Labels</a></div></div>
+<div class="navdrop"><a href="tools.html">Tools &#9662;</a><div class="dropmenu"><a href="tools.html">All Tools</a><a href="fancy-text-generator.html">Fancy Text</a><a href="typing-practice-sheets.html">Typing Practice</a></div></div>
+<div class="navdrop"><a href="learning.html">Learning &#9662;</a><div class="dropmenu"><a href="learning/teachers.html">For Teachers</a><a href="learning/students.html">For Students</a></div></div>
+<a href="articles/index.html">Blog</a>
+<a href="br/index.html">BR &#127463;&#127479;</a>
+</nav></div></header>
+<div class="wrap">
+<div class="breadcrumb no-print"><a href="/">Home</a> › <a href="tools.html">Tools</a> › Flashcard Maker</div>
+<div class="page-hero"><h1>📇 Free Flashcard Maker</h1><img src="images/flashcard-maker-preview.webp" alt="Educational flashcards for kids — alphabet, numbers and animals" class="page-hero-img" srcset="images/flashcard-maker-preview-sm.webp 800w, images/flashcard-maker-preview.webp 1200w" sizes="(max-width: 850px) 100vw, 800px" loading="eager" width="1200" height="800">
+<div class="page-desc">
+<p>Flashcards are one of the most effective study tools ever invented — when they're made right. The problem is the making: handwriting forty cards the night before a test is nobody's idea of a good time, and pre-made decks never quite match what your kid is actually studying. This maker closes the gap: type your terms and definitions once, print a clean set, cut along the lines, and you're studying in five minutes.</p>
+<p>Here's how to use it. Type one flashcard per line in the box, front first, then the answer — for example, "Photosynthesis, plants turn sunlight into food." A comma, a colon, an equals sign, or a dash all work as the divider, so use whichever feels natural. The part before the divider goes on the front of the card (the prompt), and the part after goes on the back (the answer). Keep each side to one idea: one term, one definition. If an answer takes more than a breath to say, split it into two cards — small cards learn faster than crowded ones. Hit "Make Flashcards," print, and cut along the dashed lines (or fold — the front/back layout works either way).</p>
+<p>Now the important part: using them right. The golden rule is to say the answer out loud before flipping — every time. Glancing at the front and flipping immediately feels like studying, but it's just reading; the learning happens in the effort of pulling the answer from memory. Shuffle between rounds so you're learning the content, not the order. Sort into "know" and "don't know" piles and drill the misses twice. And spread sessions across days rather than cramming — three short sessions beat one long one every time. Our full guide to <a href="articles/flashcards-that-actually-work.html">flashcards that actually work</a> covers all seven rules in detail.</p>
+<p>Teachers: generate class sets for vocabulary units and keep them in labeled baggies for station work — or better yet, have students type their own sets, since making the card is the first study session. Parents: this is your test-week secret weapon; fifteen minutes with a fresh set the night before, plus a quick morning review, beats an hour of rereading notes. Print on cardstock if the set needs to survive the semester, or plain paper for one-week wonders.</p>
+</div></div>
+<div class="meta-info no-print">🆓 <b>Free — no sign-up, no watermark</b> · 📇 <b>Front &amp; back layout</b> · ✂️ Cut-ready</div>
 
+<div class="tool-panel no-print">
+<h2>Make your flashcards</h2>
+<p class="tool-sub">Type your cards below, watch them appear in the preview, then print or export. Free — no sign-up, no watermark, and nothing you type ever leaves your browser.</p>
+<span class="free-line">🆓 Free — no sign-up, no watermark</span>
+<div class="field"><label for="fcInput">Your cards — one per line, front then back</label>
+<textarea id="fcInput" placeholder="Photosynthesis, plants turn sunlight into food
+Mitochondria: the powerhouse of the cell
+2 + 3 = 5
+red - rojo">Photosynthesis, plants turn sunlight into food
+Mitochondria: the powerhouse of the cell
+Evaporation, liquid turning into vapor from heat
+Gravity, the force that pulls objects toward Earth
+Ecosystem, a community of living things and their environment
+Habitat, the natural home of a plant or animal
+Predator, an animal that hunts other animals
+Prey, an animal hunted by predators</textarea></div>
+<p class="fc-counter" id="fcCounter">8 cards</p>
+<p class="fc-note">Separate front and back with a comma, a colon, an equals sign, or a dash — all four work. Up to 300 cards per set.</p>
+<div class="fc-settings">
+<fieldset><legend>Cards per page</legend>
+<label><input type="radio" name="fcPerPage" value="4"> 4</label>
+<label><input type="radio" name="fcPerPage" value="6" checked> 6</label>
+<label><input type="radio" name="fcPerPage" value="10"> 10</label>
+</fieldset>
+<fieldset><legend>Print style</legend>
+<label><input type="radio" name="fcMode" value="double" checked> Double-sided (mirrored backs)</label>
+<label><input type="radio" name="fcMode" value="fold"> Fold-over</label>
+</fieldset>
+<fieldset><legend>Lettering</legend>
+<label><input type="radio" name="fcFont" value="classic" checked> Classic</label>
+<label><input type="radio" name="fcFont" value="school"> School</label>
+</fieldset>
+</div>
+<div class="fc-actions">
+<button class="btn" type="button" onclick="generateFlashcards()">📇 Make Flashcards</button>
+<button class="btn btn-teal" type="button" onclick="printFlashcards()">🖨️ Print / Save as PDF</button>
+<button class="btn btn-ghost" type="button" onclick="downloadAnki()">⬇️ Download for Anki (.txt)</button>
+<button class="btn btn-ghost" type="button" onclick="copyQuizlet()">📋 Copy for Quizlet</button>
+</div>
+<p class="fc-status" id="fcStatus" role="status"></p>
+<p class="fc-preview-label">Live preview — this is what your cards look like:</p>
+<div id="fcPreview"></div>
+</div>
+
+<div class="pm-sizebar no-print"><b>📄 Paper size:</b>
+<button type="button" class="pm-sizebtn active" id="btnLetter" onclick="pmSetSize('letter')">🇺🇸 US Letter <span style="font-weight:400">(8.5 × 11 in)</span></button>
+<button type="button" class="pm-sizebtn" id="btnA4" onclick="pmSetSize('a4')">🇪🇺 A4 <span style="font-weight:400">(210 × 297 mm)</span></button>
+<small>Pick your paper, then press Print. The printable fits one page on both sizes — only the paper changes.</small></div>
+<div id="printArea"></div>
+<div class="no-print" style="text-align:center;margin:10px 0 24px"><button class="btn btn-teal" type="button" onclick="printFlashcards()">🖨️ Print Flashcards</button></div>
+
+<div class="section example-decks no-print">
+<h2>Try an example deck</h2>
+<p class="sub">Not sure where to start? Load one of these finished decks into the box above with one click, then change any card to make it your own.</p>
+<div class="deck-grid">
+<div class="deck">
+<h3>➕ Addition facts</h3>
+<p>First sums up to 10 — the ones every early learner needs cold. Front shows the sum, back shows the answer.</p>
+<ul><li>1 + 1, 2</li><li>2 + 3, 5</li><li>4 + 4, 8</li><li>5 + 5, 10</li><li>…and 6 more</li></ul>
+<button type="button" onclick="loadDeck('addition')">Load this deck</button>
+</div>
+<div class="deck">
+<h3>👀 Sight words</h3>
+<p>The ten most common early-reader words, each with a short sentence on the back so the word is learned in context, not on its own.</p>
+<ul><li>the: The cat sat on the mat.</li><li>and: Mum and Dad went home.</li><li>said: She said hello.</li><li>was: The dog was fast.</li><li>…and 6 more</li></ul>
+<button type="button" onclick="loadDeck('sight')">Load this deck</button>
+</div>
+<div class="deck">
+<h3>🎨 Spanish colours</h3>
+<p>Ten colours in English and Spanish. A gentle first step into a second language — say the Spanish word out loud before you flip.</p>
+<ul><li>red = rojo</li><li>blue = azul</li><li>green = verde</li><li>yellow = amarillo</li><li>…and 6 more</li></ul>
+<button type="button" onclick="loadDeck('spanish')">Load this deck</button>
+</div>
+</div>
+</div>
+
+<div class="guide no-print">
+<h2>How to print and use your flashcards</h2>
+<p>Making flashcards is the easy part — this page does that in about a minute. The part most people get wrong is the printing and the studying. Get those two right and a plain stack of paper turns into one of the strongest study tools there is. Here is the whole process, start to finish.</p>
+<h3>Print double-sided so the answers line up</h3>
+<p>The maker is set to double-sided printing with mirrored backs. That sounds technical, but it solves the one problem that ruins home-printed flashcards: answers that land behind the wrong question. When you print double-sided, the sheet goes through the printer twice — once for the fronts, once for the backs. If the backs print in the same left-to-right order as the fronts, flipping the sheet over puts each answer behind its neighbour's question. The maker fixes this by printing the backs in a mirrored order, so when you flip the sheet on its long edge, every answer sits directly behind its own question.</p>
+<p>Before you print a full set, do one test page. In your printer's settings, pick double-sided (sometimes called duplex) and "flip on long edge" — not short edge. Print a single page, hold it up to the light, and check that each back lines up with the front it belongs to. If the backs are upside down, your printer is flipping on the short edge; change that one setting and try again. If your printer cannot print double-sided at all, switch to the fold-over option instead — it prints each card as one wide strip, question on the left and answer on the right, and you fold it in half. No duplex needed.</p>
+<h3>Cutting and folding tips</h3>
+<p>Every card prints with a dashed cut line around it, so you always know exactly where the scissors go. A paper trimmer or guillotine is worth pulling out if you have one — it keeps the edges straight and turns a 30-card set into a two-minute job. With scissors, cut along the dashed lines one sheet at a time rather than stacking sheets, which tends to drift. If you chose fold-over, cut the strips out first, then fold each one in half along the dashed middle line and press the fold flat with a ruler or the back of a spoon. For cards that need to survive a whole term, print on cardstock (around 160–200 gsm) instead of plain paper — it costs a little more, but the cards stay stiff and the answers do not show through from the back. Laminating is overkill for most sets, but for classroom sets that twenty children will handle, it pays for itself.</p>
+<h3>How to study with flashcards so they actually stick</h3>
+<p>The cards only work if you use them the right way, and the right way feels harder than the wrong way — that is the point. Look at the front of a card and say the answer out loud before you flip it. Not in your head, out loud. Pulling an answer from memory is what builds the memory; reading the front and flipping straight to the back is just reading, and it feels productive without teaching you anything. Be honest with yourself: if you could not say it before flipping, the card goes in the "don't know" pile, even if the answer looks obvious once you see it.</p>
+<p>Shuffle the deck between rounds. If you always study in the same order, you end up learning the order, not the content — and the test will not ask the questions in your order. Run through the "don't know" pile again right away, then put the whole deck down and come back to it tomorrow. Three short sessions spread over three days beat one long session the night before, every time. That spacing is the single biggest difference between students who remember things in June and students who forget them by Friday. Keep sessions short, too — fifteen to twenty minutes of focused flipping is plenty, and it is far easier to repeat daily than an hour-long slog.</p>
+<div class="tipbox"><b>Try this:</b> study a new set the evening you make it, again the next morning, then once more two days later. Three short rounds like that will carry most sets through to test day.</div>
+<h3>Making good cards</h3>
+<p>One idea per card — that is the whole rule. A card that asks for a term and its definition works. A card that asks for a term, its definition, two examples, and a date does not, because you cannot hold all of that in your head at once and you will never quite know whether you got it right. If an answer is long, split it into two or three cards. Put a question or a prompt on the front, not just a word on its own: "What do plants use sunlight for?" teaches more than "Photosynthesis" alone, because the test will ask it as a question. Keep the back short enough to say in one breath. And mix up your card types in a set — some definitions, some examples, some "give an example of…" cards — so you are practising the material from different angles instead of repeating one shape of question.</p>
+<h3>Flashcards for teachers and classrooms</h3>
+<p>Teachers get the most out of this maker by letting students build their own sets. Choosing what goes on the front and the back is the first study session — it forces the exact kind of thinking that builds memory, and it is far more useful than handing out a finished deck. For station work, print class sets on cardstock, keep each set in a labelled zip bag, and number the sets so a missing card is easy to spot. The 10-per-page size is the best fit for classroom sets: the cards are smaller, but you use half the paper, and children handle small cards more easily. For younger children, switch the lettering to School — the rounded letters are closer to the handwriting they are learning to read. And if you are making sets for a whole class list, remember you can paste up to 300 cards in one go; build the full vocabulary unit in one set, then split it into weekly chunks when you print.</p>
+<h3>Using your cards in Anki and Quizlet</h3>
+<p>If you study on a phone as well as on paper, you do not need to retype anything. Press "Download for Anki" and you get a plain text file with one card per line, front and back separated by a tab — that is exactly the format Anki's import expects, so bring it in and your paper deck becomes a digital deck in seconds. Press "Copy for Quizlet" and the same list goes on your clipboard, ready to paste into Quizlet's import box. The paper cards and the app cards stay the same set, so a student can drill on the bus and review the paper stack at the kitchen table without keeping two versions in sync.</p>
+<p>That is the whole method: type your cards once, print them so the backs line up, cut along the dashed lines, and study in short, spaced, out-loud rounds. A stack of honest little cards, used properly, will carry a student further than an hour of rereading notes ever will.</p>
+</div>
+
+<div class="faq no-print"><h2>Frequently Asked Questions</h2>
+<details><summary>How should I format my terms?</summary><p>One flashcard per line, like this: TERM, definition. Everything before the separator goes on the front (the question side), everything after goes on the back (the answer side). A comma, colon, equals sign, or dash all work as the separator — use whichever feels natural.</p></details>
+<details><summary>How many cards can I make at once?</summary><p>Up to 300 cards in one set. The counter under the box keeps track as you type. For studying, though, 20–30 cards per set is the sweet spot; bigger sets are better split into two.</p></details>
+<details><summary>How does double-sided printing work?</summary><p>Choose Double-sided (mirrored backs) and print with your printer set to flip on the long edge. The backs print in a mirrored order, so each answer lands directly behind its question. Print one test page first, hold it up to the light, and check the fronts and backs line up before you print the whole set.</p></details>
+<details><summary>What is the fold-over option?</summary><p>Fold-over prints each card as one wide strip: the question on the left half, the answer on the right. Cut the strip out, fold it in half, and you have a card with the answer hidden on the inside. It is the easiest option if your printer cannot print double-sided.</p></details>
+<details><summary>What is the best way to study with flashcards?</summary><p>Say the answer out loud before flipping, shuffle between rounds, sort into know and don't-know piles, and space sessions across days. Short sessions spread over several days beat one long cramming session every time.</p></details>
+<details><summary>Should I print on cardstock?</summary><p>For sets you will reuse all semester, yes — cardstock survives handling far better. For a one-week test prep set, regular paper is fine (and cheaper).</p></details>
+<details><summary>Can I use my cards in Anki or Quizlet?</summary><p>Yes. Press Download for Anki to save your set as a plain text file you can import straight into Anki, or press Copy for Quizlet to put the same list on your clipboard and paste it into Quizlet's import box.</p></details>
+<details><summary>Can students make their own sets?</summary><p>Please do — making the card is the first study session. Deciding what goes on front versus back forces exactly the kind of thinking that builds memory.</p></details>
+</div>
+
+<div class="related-sec no-print"><h2>You may also like</h2><div class="pgrid">
+<a class="pcard" href="name-tracing-generator.html"><div class="thumb">✏️</div><div class="body"><b>Name Tracing Generator</b><small>Print a child's name in dotted letters to trace, with cursive and print styles.</small></div></a>
+<a class="pcard" href="typing-practice-sheets.html"><div class="thumb">⌨️</div><div class="body"><b>Typing Practice Sheets</b><small>Printable typing drills for kids learning the keyboard, one row at a time.</small></div></a>
+<a class="pcard" href="articles/flashcards-that-actually-work.html"><div class="thumb">📇</div><div class="body"><b>Flashcards That Actually Work</b><small>The seven rules that turn a stack of cards into real, lasting memory.</small></div></a>
+</div></div>
+
+<div class="share-row no-print"><span>Share:</span><a class="sp" href="https://pinterest.com/pin/create/button/?url=https%3A//printablemama.com/flashcard-maker.html&description=Flashcard%20Maker%20(Free%20Printable)" aria-label="Share on Pinterest" title="Pinterest">📌</a><a class="sf" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//printablemama.com/flashcard-maker.html" aria-label="Share on Facebook" title="Facebook">f</a><a class="se" href="mailto:?subject=Flashcard%20Maker%20(Free%20Printable)&body=https%3A//printablemama.com/flashcard-maker.html" aria-label="Share by email" title="Email">✉️</a><a class="sx" href="https://x.com/intent/tweet?url=https%3A//printablemama.com/flashcard-maker.html&text=Flashcard%20Maker%20(Free%20Printable)" aria-label="Share on X" title="X">𝕏</a></div>
+</div>
+<section class="pm-newsletter no-print">
+<div class="pm-newsletter-inner">
+<h2>Get new printables every week</h2>
+<p>One short email, every Monday morning. The week's best printables, no fluff.</p>
+<form action="https://api.web3forms.com/submit" method="POST">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="access_key" value="b105f3ed-9340-45ed-8e2c-fc252a65b961">
+      <input type="hidden" name="subject" value="New PrintableMama subscriber">
+      <input type="hidden" name="from_name" value="PrintableMama">
+<input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+<button type="submit">Join free</button>
+</form>
+<p class="pm-newsletter-note">No spam, unsubscribe anytime.</p>
+</div>
+</section>
+<footer class="site-footer no-print"><div class="wrap">
+<div><b style="color:var(--coral)">PrintableMama</b> — free printables for moms &amp; teachers.<br>
+<small>&copy; 2026 PrintableMama. Made with care.</small></div>
+<nav style="display:flex;gap:18px;flex-wrap:wrap">
+<a href="/about.html">About</a><a href="contact.html">Contact</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/disclaimer.html">Disclaimer</a><a href="articles/index.html">Blog</a>
+</nav></div></footer>
+<script>
+function escHtml(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+/* Split one line into {front, back}. Accepts comma, colon, equals, dash, or the
+   older pipe as the divider — whichever comes first on the line. A dash only
+   counts when it has spaces around it, so hyphenated words stay intact. */
+function splitCardLine(ln){
+  var m=ln.match(/^(.+?)\s*(?:\||,|:|=|\u2013|\u2014|\s-\s)\s*(.+)$/);
+  if(m){return {front:m[1].trim(),back:m[2].trim()};}
+  return {front:ln.trim(),back:''};
+}
+function parseCards(text){
+  var lines=String(text==null?'':text).split('\n');
+  var cards=[],truncated=false;
+  for(var i=0;i<lines.length;i++){
+    var ln=lines[i].trim();
+    if(!ln){continue;}
+    if(cards.length>=300){truncated=true;break;}
+    var c=splitCardLine(ln);
+    if(c.front){cards.push(c);}
+  }
+  return {cards:cards,truncated:truncated};
+}
+function getSettings(){
+  function val(name,def){
+    var el=document.querySelector('input[name="'+name+'"]:checked');
+    return el?el.value:def;
+  }
+  return {perPage:parseInt(val('fcPerPage','6'),10),mode:val('fcMode','double'),font:val('fcFont','classic')};
+}
+function updateCounter(parsed){
+  var el=document.getElementById('fcCounter');
+  var n=parsed.cards.length;
+  el.textContent=n+(n===1?' card':' cards')+(n>=300?' (300 max)':'')+' of 300';
+  el.classList.toggle('over',parsed.truncated);
+}
+function renderPreview(){
+  var parsed=parseCards(document.getElementById('fcInput').value);
+  updateCounter(parsed);
+  var prev=document.getElementById('fcPreview');
+  var st=getSettings();
+  if(!parsed.cards.length){
+    prev.innerHTML='<p class="fc-empty">Your cards will appear here as you type.</p>';
+    return;
+  }
+  var shown=parsed.cards.slice(0,24);
+  var html='<div class="fc-grid '+st.font+'">';
+  shown.forEach(function(c,i){
+    html+='<div class="fcard"><div class="fc-front">'+escHtml(c.front)+'</div><div class="fc-back">'+(c.back?escHtml(c.back):'<i style="color:#999">write the answer here</i>')+'</div><div class="fc-tag">CARD '+(i+1)+'</div></div>';
+  });
+  html+='</div>';
+  if(parsed.cards.length>shown.length){
+    html+='<p class="fc-note" style="margin-top:10px">Showing the first '+shown.length+' of '+parsed.cards.length+' cards — print to see them all.</p>';
+  }
+  prev.innerHTML=html;
+}
+/* Mirror the backs: on a back sheet, each row of cards is printed in reverse
+   left-right order. Flipping the sheet on its long edge then puts every
+   answer directly behind its own question. */
+function mirrorRows(chunk,cols){
+  var out=[];
+  for(var r=0;r<chunk.length;r+=cols){
+    var row=chunk.slice(r,r+cols).reverse();
+    for(var i=0;i<row.length;i++){out.push(row[i]);}
+  }
+  return out;
+}
+function buildSheets(cards,st){
+  var per=st.perPage,html='',pageNo=0;
+  for(var p=0;p<cards.length;p+=per){
+    var chunk=cards.slice(p,p+per);
+    pageNo++;
+    if(st.mode==='fold'){
+      html+='<div class="fc-sheet per'+per+' '+st.font+'"><div class="fc-sheet-label">Fold-over cards — page '+pageNo+' (cut strips out, fold in half)</div>';
+      chunk.forEach(function(c){
+        html+='<div class="fc-fold"><div class="fc-fold-front">'+escHtml(c.front)+'</div><div class="fc-fold-back">'+escHtml(c.back)+'</div></div>';
+      });
+      html+='</div>';
+    }else{
+      html+='<div class="fc-sheet per'+per+' '+st.font+'"><div class="fc-sheet-label">Fronts — page '+pageNo+'</div><div class="fc-sheet-grid">';
+      chunk.forEach(function(c){
+        html+='<div class="fc-cell"><div class="fc-cell-front">'+escHtml(c.front)+'</div></div>';
+      });
+      html+='</div></div>';
+      var backs=mirrorRows(chunk,2);
+      html+='<div class="fc-sheet per'+per+' '+st.font+'"><div class="fc-sheet-label">Backs — page '+pageNo+' (mirrored: flip sheet on long edge)</div><div class="fc-sheet-grid">';
+      backs.forEach(function(c){
+        html+='<div class="fc-cell"><div class="fc-cell-back">'+escHtml(c.back)+'</div></div>';
+      });
+      html+='</div></div>';
+    }
+  }
+  return html;
+}
+function generateFlashcards(scroll){
+  var parsed=parseCards(document.getElementById('fcInput').value);
+  updateCounter(parsed);
+  var status=document.getElementById('fcStatus'),area=document.getElementById('printArea');
+  if(!parsed.cards.length){
+    status.textContent='Please enter at least one card — one per line, front then back.';
+    area.innerHTML='';
+    return false;
+  }
+  var st=getSettings();
+  area.innerHTML=buildSheets(parsed.cards,st);
+  var sheets=Math.ceil(parsed.cards.length/st.perPage);
+  status.textContent=parsed.cards.length+' flashcards ready on '+sheets+(sheets===1?' page':' pages')+' — print and cut along the dashed lines.';
+  if(parsed.truncated){status.textContent+=' Only the first 300 cards were kept.';}
+  if(scroll){area.scrollIntoView({behavior:'smooth',block:'start'});}
+  return true;
+}
+function printFlashcards(){
+  if(generateFlashcards(false)){window.print();}
+}
+function cardsToTSV(cards){
+  return cards.map(function(c){return c.front+'\t'+c.back;}).join('\n');
+}
+function downloadAnki(){
+  var parsed=parseCards(document.getElementById('fcInput').value);
+  var status=document.getElementById('fcStatus');
+  if(!parsed.cards.length){status.textContent='Please enter at least one card first.';return;}
+  var blob=new Blob([cardsToTSV(parsed.cards)],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='flashcards-anki.txt';
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+  status.textContent='Downloaded '+parsed.cards.length+' cards for Anki — import the .txt file into Anki as a tab-separated deck.';
+}
+function copyQuizlet(){
+  var parsed=parseCards(document.getElementById('fcInput').value);
+  var status=document.getElementById('fcStatus');
+  if(!parsed.cards.length){status.textContent='Please enter at least one card first.';return;}
+  var tsv=cardsToTSV(parsed.cards);
+  function done(){status.textContent='Copied '+parsed.cards.length+' cards — paste them into Quizlet\u2019s import box (tab-separated).';}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(tsv).then(done,function(){fallbackCopy(tsv);done();});
+  }else{fallbackCopy(tsv);done();}
+}
+function fallbackCopy(text){
+  var ta=document.createElement('textarea');
+  ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}
+  ta.remove();
+}
+var DECKS={
+  addition:['1 + 1, 2','2 + 2, 4','2 + 3, 5','3 + 3, 6','3 + 4, 7','4 + 4, 8','4 + 5, 9','5 + 5, 10','1 + 4, 5','2 + 5, 7'].join('\n'),
+  sight:['the: The cat sat on the mat.','and: Mum and Dad went home.','said: She said hello.','was: The dog was fast.','you: Can you see me?','they: They went to school.','come: Come and sit here.','here: Put the book here.','look: Look at the bird.','see: I see a red bus.'].join('\n'),
+  spanish:['red = rojo','blue = azul','green = verde','yellow = amarillo','orange = naranja','purple = morado','pink = rosa','brown = marr\u00f3n','black = negro','white = blanco'].join('\n')
+};
+function loadDeck(name){
+  var ta=document.getElementById('fcInput');
+  ta.value=DECKS[name]||'';
+  renderPreview();
+  generateFlashcards(false);
+  document.getElementById('fcStatus').textContent='Example deck loaded — change any card to make it your own, then print.';
+  ta.scrollIntoView({behavior:'smooth',block:'start'});
+  ta.focus();
+}
+document.getElementById('fcInput').addEventListener('input',renderPreview);
+document.querySelectorAll('.fc-settings input').forEach(function(el){
+  el.addEventListener('change',function(){renderPreview();generateFlashcards(false);});
+});
+window.addEventListener('DOMContentLoaded',function(){renderPreview();generateFlashcards(false);});
+</script>
+<script>
+(function(){
+  var pt=(document.documentElement.lang||'').toLowerCase().indexOf('pt')===0;
+  var OK=pt?'Obrigado! Recebemos sua mensagem ✅':'Thank you! We got it ✅';
+  var ERR=pt?'Ops, algo deu errado. Tente de novo.':'Sorry, something went wrong. Please try again.';
+  var SEND=pt?'Enviando…':'Sending…';
+  document.querySelectorAll('form[action="https://api.web3forms.com/submit"]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var b=f.querySelector('button'),t=b?b.innerHTML:'';
+      if(b){b.disabled=true;b.innerHTML=SEND;}
+      var old=f.parentNode.querySelector('.form-msg'); if(old) old.remove();
+      fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var m=document.createElement('p');m.className='form-msg';m.setAttribute('role','status');
+          m.textContent=d.success?OK:ERR; f.after(m); if(d.success) f.reset();
+        })
+        .catch(function(){var m=document.createElement('p');m.className='form-msg';m.textContent=ERR;f.after(m);})
+        .finally(function(){if(b){b.disabled=false;b.innerHTML=t;}});
+    });
+  });
+})();
+</script>
+<script>
+function pmSetSize(s){
+  var st=document.getElementById('pmPageStyle');
+  if(st){st.textContent='@page{size:'+(s==='a4'?'A4':'letter')+';margin:10mm}';}
+  document.body.classList.toggle('pm-a4',s==='a4');
+  document.body.classList.toggle('pm-letter',s!=='a4');
+  var bl=document.getElementById('btnLetter'),ba=document.getElementById('btnA4');
+  if(bl){bl.classList.toggle('active',s!=='a4');}
+  if(ba){ba.classList.toggle('active',s==='a4');}
+}
+document.body.classList.add('pm-letter');
+</script>
+</body>
 </html>
