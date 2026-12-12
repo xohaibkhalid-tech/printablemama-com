@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="alternate" hreflang="en" href="https://printablemama.com/unicorn-coloring-printable.html" />
+<link rel="alternate" hreflang="pt-BR" href="https://printablemama.com/br/unicornios.html" />
+<link rel="alternate" hreflang="x-default" href="https://printablemama.com/unicorn-coloring-printable.html" />
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>22 Desenhos de Unicórnios para Colorir e Imprimir Grátis</title>
 <meta name="description" content="Desenhos de unicórnios para colorir: unicórnio mágico, arco-íris, bebê unicórnio e mais. Grátis para imprimir, sem cadastro.">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="canonical" href="https://printablemama.com/br/unicornios.html">
-<link rel="alternate" hreflang="pt-BR" href="https://printablemama.com/br/unicornios.html">
-<link rel="alternate" hreflang="en" href="https://printablemama.com/unicorn-coloring-printable.html">
-<link rel="alternate" hreflang="x-default" href="https://printablemama.com/unicorn-coloring-printable.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PrintableMama">
 <meta property="og:locale" content="pt_BR">
@@ -25,27 +25,206 @@
 <link rel="stylesheet" href="estilo.css">
 
 <style>
+/* PM-DESIGN-v13 PREMIUM — warm mom-blog aesthetic */
+:root{
+  --sage:#2D5A4C;--sage-d:#1E3D33;--sage-soft:#EAF1ED;--sage-mist:#F4F8F5;
+  --terra:#C67B5C;--terra-d:#A55F42;--terra-soft:#F9EDE3;--terra-glow:rgba(198,123,92,.14);
+  --gold:#D4A853;--gold-soft:#FAF3E3;
+  --cream:#FDFCF9;--paper:#FFFFFF;
+  --ink:#23282D;--ink-soft:#3A4148;
+  --muted:#7A7268;--faint:#A89E90;
+  --line:#EAE2D3;--line-soft:#F2EDE1;
+  --card:#ffffff;
+  --shadow-sm:0 2px 8px rgba(45,90,76,.07);
+  --shadow:0 10px 32px rgba(45,90,76,.10);
+  --shadow-lg:0 20px 48px rgba(45,90,76,.16);
+  --radius:20px;--radius-sm:14px;
+}
+h1,h2,.logo{font-family:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+background:var(--cream);color:var(--ink);line-height:1.7;font-size:17px;
+-webkit-font-smoothing:antialiased}
+a{color:var(--sage);text-decoration:none;transition:color .15s}
+a:hover{color:var(--terra-d)}
+::selection{background:var(--terra-soft);color:var(--sage-d)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(253,252,249,.97);
+backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(45,90,76,.05)}
+.site-header .wrap{display:flex;align-items:center;gap:20px;padding:14px 22px}
+.logo{font-size:28px;font-weight:800;color:var(--sage);letter-spacing:-.5px}
+.logo span{color:var(--terra)}
+.mainnav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.mainnav a{padding:9px 16px;border-radius:999px;font-weight:600;color:var(--ink-soft);font-size:15.5px;transition:all .18s}
+.mainnav a:hover{background:var(--sage-soft);color:var(--sage);text-decoration:none}
+.navdrop{position:relative;display:inline-flex;align-items:center}
+.dropmenu{display:none;position:absolute;top:calc(100% + 8px);left:0;background:#fff;
+border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);
+min-width:230px;z-index:80;padding:8px}
+.dropmenu a{display:block;padding:11px 16px;border-radius:10px;font-weight:600;color:var(--ink-soft);font-size:15px;white-space:nowrap}
+.mainnav .dropmenu a:hover,.mainnav .dropmenu a:focus,.mainnav .dropmenu a.active{background:var(--sage);color:#fff;text-decoration:none}
+.navdrop:hover .dropmenu,.navdrop:focus-within .dropmenu{display:block;animation:dropIn .18s ease}
+@keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:640px){.mainnav.open .navdrop{display:block}.mainnav.open .dropmenu{position:static;display:block;box-shadow:none;border:none;padding:2px 0 2px 14px;min-width:0}}
+.hamb{display:none;background:var(--sage-soft);border:1px solid var(--line);border-radius:10px;
+padding:8px 14px;font-size:20px;cursor:pointer;color:var(--sage)}
+@media(max-width:860px){.hamb{display:block}.mainnav{display:none}.mainnav.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 18px;box-shadow:var(--shadow)}}
+/* ---------- hero ---------- */
+.page-hero{background:linear-gradient(165deg,#FFFFFF 0%,var(--sage-mist) 55%,#F5EFE2 100%);
+border:1px solid var(--line);border-radius:28px;padding:52px 40px;margin:22px 0 28px;
+box-shadow:var(--shadow);position:relative;overflow:hidden;text-align:center}
+.page-hero::before{content:"";position:absolute;inset:0;
+background:radial-gradient(700px 240px at 50% -60px,var(--terra-glow),transparent 70%);
+pointer-events:none}
+.page-hero::after{content:"";position:absolute;bottom:-2px;left:10%;right:10%;height:3px;
+background:linear-gradient(90deg,transparent,var(--terra),transparent);border-radius:3px;opacity:.5}
+.page-hero h1{font-size:clamp(30px,4.4vw,46px);line-height:1.18;letter-spacing:-.5px;
+margin-bottom:14px;position:relative;color:var(--sage-d)}
+.page-hero .page-desc{position:relative;max-width:720px;margin:0 auto;color:var(--ink-soft);font-size:18px}
+.page-hero .page-desc p{margin-bottom:12px}
+.meta-info{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 8px;
+font-size:15px;color:var(--muted);font-weight:600}
+.meta-info span{background:#fff;border:1px solid var(--line);border-radius:999px;
+padding:7px 18px;box-shadow:var(--shadow-sm)}
+/* ---------- sections & cards ---------- */
+.section{margin:46px 0}
+.section h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px;letter-spacing:-.4px;color:var(--sage-d)}
+.section .sub{color:var(--muted);margin-bottom:22px;font-size:17px;max-width:700px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+overflow:hidden;transition:transform .22s cubic-bezier(.2,.7,.3,1.2),box-shadow .22s,border-color .22s;
+display:block;color:var(--ink);box-shadow:var(--shadow-sm);position:relative}
+.pcard:hover{transform:translateY(-6px);text-decoration:none;border-color:var(--terra);
+box-shadow:var(--shadow-lg)}
+.pcard .thumb{min-height:140px;display:flex;align-items:center;justify-content:center;
+font-size:60px;background:linear-gradient(180deg,var(--sage-mist) 0%,#fff 100%);
+border-bottom:1px solid var(--line-soft);padding:24px 16px;position:relative;overflow:hidden}
+.pcard .thumb::after{content:"";position:absolute;inset:0;
+background:radial-gradient(200px 100px at 50% 0%,rgba(255,255,255,.7),transparent 70%);pointer-events:none}
+.pcard .body{padding:18px 20px 20px}
+.pcard .body b{display:block;font-size:17.5px;margin-bottom:6px;letter-spacing:-.2px;
+color:var(--ink);line-height:1.35}
+.pcard:hover .body b{color:var(--sage)}
+.pcard .body small{color:var(--muted);font-size:14.5px;line-height:1.55;display:block}
+/* badges */
+.badge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+padding:5px 13px;border-radius:999px;color:#fff;margin-bottom:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.b-printable{background:linear-gradient(135deg,var(--sage),var(--sage-d))}
+.badge.b-new{background:linear-gradient(135deg,var(--terra),var(--terra-d))}
+.badge.b-popular{background:linear-gradient(135deg,var(--gold),#B8933F)}
+/* ---------- buttons ---------- */
+.btn{display:inline-block;background:linear-gradient(135deg,var(--sage),var(--sage-d));
+color:#fff;font-weight:700;font-size:17px;border:0;border-radius:999px;
+padding:15px 38px;cursor:pointer;margin:6px 8px 6px 0;
+box-shadow:0 8px 20px rgba(45,90,76,.28);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 12px 28px rgba(45,90,76,.38);
+text-decoration:none;color:#fff}
+.btn:active{transform:translateY(0)}
+.btn-teal{background:linear-gradient(135deg,var(--terra),var(--terra-d));
+box-shadow:0 8px 20px rgba(198,123,92,.30)}
+.btn-teal:hover{box-shadow:0 12px 28px rgba(198,123,92,.42)}
+.btn-dl{animation:none}
+@keyframes bounceBtn{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.btn-dl:hover{animation:bounceBtn .5s}
+/* ---------- misc content blocks ---------- */
+.breadcrumb{font-size:14.5px;color:var(--muted);margin:20px 0 8px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--sage)}
+.printable-box{background:#fff;border:1px solid var(--line);border-radius:24px;
+padding:32px;margin:24px 0;text-align:center;box-shadow:var(--shadow)}
+.faq{margin:30px 0}
+.faq h2{margin-bottom:16px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);
+padding:16px 20px;margin-bottom:12px;box-shadow:var(--shadow-sm);transition:border-color .15s}
+.faq details:hover{border-color:var(--terra)}
+.faq details[open]{border-color:var(--sage)}
+.faq summary{font-weight:700;cursor:pointer;color:var(--sage-d);font-size:16.5px}
+.faq summary::marker{color:var(--terra)}
+.faq details p{margin-top:10px;color:var(--ink-soft)}
+.related-sec{margin:36px 0}
+/* footer */
+.site-footer{margin-top:60px;border-top:1px solid var(--line);background:#fff;
+padding:36px 0}
+.site-footer .wrap{display:flex;justify-content:space-between;align-items:center;
+gap:20px;flex-wrap:wrap}
+.site-footer nav a{color:var(--muted);font-weight:600;font-size:15px}
+.site-footer nav a:hover{color:var(--sage)}
+/* newsletter */
+.pm-newsletter{background:linear-gradient(150deg,var(--sage) 0%,var(--sage-d) 100%);
+border-radius:24px;padding:36px;margin:40px 0;color:#fff;text-align:center;
+box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.pm-newsletter::before{content:"";position:absolute;inset:0;
+background:radial-gradient(500px 200px at 50% -50px,rgba(255,255,255,.12),transparent 70%);pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter p{opacity:.92;position:relative;max-width:520px;margin:0 auto 18px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+/* print - DO NOT MODIFY */
+@page{size:A4;margin:10mm}
+@media print{.pm-newsletter{display:none!important}
+.site-header,.site-footer,.no-print,.breadcrumb,.faq,.related-sec,.btn-row,.newsletter,.cta,.prevnext,.page-desc,.page-hero,.share-row,.dl-panel,.meta-info{display:none!important}
+body{background:#fff;margin:0!important}
+.wrap{max-width:100%!important;margin:0!important;padding:0!important}
+.printable-box{border:0;padding:0;margin:0;background:#fff;box-shadow:none}
+#printArea{break-inside:avoid;width:100%!important;max-width:190mm!important;box-shadow:none!important;margin:0 auto!important;padding:0!important}
+#printArea svg{width:100%!important;height:auto!important;max-width:100%!important;max-height:277mm!important}
+#printArea>*{max-width:100%!important}
+#printArea{transform:none!important}}
+
+/* BR PRINT FIX — DO NOT REMOVE (user verified "perfect") */
 #printSheet{display:none;}
 @media print{
   body > *:not(#printSheet){display:none !important;}
-  #printSheet{display:flex !important;flex-direction:column !important;
-    align-items:center !important;justify-content:flex-start !important;
-    position:static !important;width:100% !important;height:275mm !important;
-    max-height:275mm !important;overflow:hidden !important;
-    margin:0 !important;padding:0 !important;page-break-inside:avoid !important;}
-  #printSheet h1{font-size:18pt;text-align:center;margin:0 0 8px 0 !important;
-    font-family:Georgia,serif;color:#000;flex-shrink:0;}
-  #printSheet .thumb{margin:0 !important;padding:0 !important;flex:1;
-    display:flex !important;align-items:center !important;justify-content:center !important;
-    max-height:240mm !important;overflow:hidden !important;}
-  #printSheet .thumb img{height:235mm !important;max-height:235mm !important;
-    width:auto !important;max-width:180mm !important;
-    display:block !important;margin:0 auto !important;
-    object-fit:contain !important;border-radius:0 !important;}
+  #printSheet{display:block !important;width:100% !important;
+    margin:0 !important;padding:0 !important;text-align:center !important;}
+  #printSheet h1{font-size:18pt;text-align:center;margin:0 0 10px 0 !important;
+    font-family:Georgia,serif;color:#000;}
+  #printSheet .thumb{margin:0 auto !important;padding:0 !important;text-align:center !important;}
+  #printSheet img{display:inline-block !important;
+    max-width:160mm !important;max-height:200mm !important;
+    width:auto !important;height:auto !important;}
   #printSheet .src{text-align:center;font-size:8pt;color:#888;
-    margin:6px 0 0 0 !important;flex-shrink:0;font-family:Arial,sans-serif;}
-  @page{size:A4 portrait;margin:10mm;}
+    margin:8px 0 0 0 !important;font-family:Arial,sans-serif;}
+  @page{size:A4 portrait;margin:15mm;}
 }
+
+
+.pm-newsletter::before{pointer-events:none}
+.pm-newsletter h2,.pm-newsletter form,.pm-newsletter-note,.pm-newsletter .form-msg{position:relative;z-index:1}
+.pm-newsletter h2{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:8px}
+.pm-newsletter form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto 12px}
+.pm-newsletter input[type=email]{flex:1 1 240px;padding:14px 18px;border:0;border-radius:999px;font-size:16px;font-family:inherit}
+.pm-newsletter button{padding:14px 26px;border:0;border-radius:999px;background:#fff;color:var(--sage-d);font-weight:700;font-size:16px;cursor:pointer}
+.pm-newsletter button:hover{opacity:.9}
+.pm-newsletter button:disabled{opacity:.6;cursor:wait}
+.form-msg{font-weight:700;margin-top:10px}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DW5LWKNPNT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DW5LWKNPNT');
+</script>
+<style id="pmPageStyle">@page{size:A4;margin:10mm}</style>
+<style>
+.pm-sizebar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--sage-mist,#F4F8F5);border:1.5px dashed var(--sage,#2D5A4C);border-radius:14px;padding:14px 16px;margin:18px 0}
+.pm-sizebar b{font-size:15px;color:var(--sage-d,#1E3D33)}
+.pm-sizebtn{padding:10px 18px;border-radius:10px;border:2px solid var(--sage,#2D5A4C);background:#fff;color:var(--sage-d,#1E3D33);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.pm-sizebtn.active{background:var(--sage,#2D5A4C);color:#fff}
+.pm-sizebar small{color:var(--muted,#6b7280);font-size:13px;width:100%}
+#printArea svg,.printable-box svg{display:block;margin:0 auto;height:auto}
+body.pm-letter #printArea svg,body.pm-letter .printable-box svg{width:196mm;max-width:100%}
+body.pm-a4 #printArea svg,body.pm-a4 .printable-box svg{width:190mm;max-width:100%}
+@media print{body.pm-letter #printArea{max-width:196mm!important}body.pm-letter #printArea svg{max-height:255mm!important}body.pm-a4 #printArea{max-width:190mm!important}body.pm-a4 #printArea svg{max-height:273mm!important}}
 </style>
 </head>
 <body>
@@ -54,10 +233,10 @@
 <nav class="mainnav">
 <a href="index.html" >Desenhos para Colorir</a>
 <a href="../coloring-pages.html">Coloring Pages</a>
-<a class="lang" href="../index.html">&#127760; English</a>
+<a class="lang" href="/">&#127760; English</a>
 </nav></div></header>
 <div class="wrap">
-<nav class="crumb no-print"><a href="../index.html">Início</a> &rsaquo; <a href="index.html">Desenhos para Colorir</a> &rsaquo; Unicórnios</nav>
+<nav class="crumb no-print"><a href="/">Início</a> &rsaquo; <a href="index.html">Desenhos para Colorir</a> &rsaquo; Unicórnios</nav>
 <section class="hero">
 <span class="eyebrow">🦄 22 desenhos grátis</span>
 <h1>22 Desenhos de <span class="hl">Unicórnios</span> para Colorir</h1>
@@ -65,7 +244,11 @@
 </section>
 
 <section class="section no-print"><div class="section-head"><h2>Galeria de desenhos</h2><span class="tag">clique em imprimir em qualquer um</span></div>
-<div class="pgrid" id="printUI"><article class="pcard" data-title="Unicórnio Mágico"><div class="thumb"><img src="img/unicornios/uni-magical.png" alt="Desenho para colorir 1" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Mágico</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Cabeça de Unicórnio"><div class="thumb"><img src="img/unicornios/uni-head.png" alt="Desenho para colorir 2" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Cabeça de Unicórnio</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Bebê Unicórnio"><div class="thumb"><img src="img/unicornios/uni-baby.png" alt="Desenho para colorir 3" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Bebê Unicórnio</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio e Arco-Íris"><div class="thumb"><img src="img/unicornios/uni-rainbow.png" alt="Desenho para colorir 4" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio e Arco-Íris</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio Alado"><div class="thumb"><img src="img/unicornios/uni-butterfly.png" alt="Desenho para colorir 5" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Alado</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio entre Estrelas"><div class="thumb"><img src="img/unicornios/uni-family.png" alt="Desenho para colorir 6" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio entre Estrelas</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio no Jardim"><div class="thumb"><img src="img/unicornios/uni-jumping.png" alt="Desenho para colorir 7" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio no Jardim</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio Sonhador"><div class="thumb"><img src="img/unicornios/uni-stars.png" alt="Desenho para colorir 8" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Sonhador</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio Dançante"><div class="thumb"><img src="img/unicornios/uni-princess.png" alt="Desenho para colorir 9" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Dançante</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio Real"><div class="thumb"><img src="img/unicornios/uni-clouds.png" alt="Desenho para colorir 10" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Real</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Noite Mágica do Unicórnio"><div class="thumb"><img src="img/unicornios/uni-flower-crown.png" alt="Desenho para colorir 11" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Noite Mágica do Unicórnio</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Arco-Íris Encantado"><div class="thumb"><img src="img/unicornios/uni-sleeping.png" alt="Desenho para colorir 12" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Arco-Íris Encantado</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article></div></section>
+<div class="pm-sizebar no-print"><b>📄 Tamanho do papel:</b>
+<button type="button" class="pm-sizebtn" id="btnLetter" onclick="pmSetSize('letter')">🇺🇸 US Letter <span style="font-weight:400">(8.5 × 11 pol)</span></button>
+<button type="button" class="pm-sizebtn active" id="btnA4" onclick="pmSetSize('a4')">🇪🇺 A4 <span style="font-weight:400">(210 × 297 mm)</span></button>
+<small>Escolha o papel e depois clique em Imprimir. O desenho cabe em uma página nos dois tamanhos.</small></div>
+<div class="pgrid" id="printUI"><article class="pcard" data-title="Unicórnio Mágico"><div class="thumb"><img src="img/unicornios/uni-magical.webp" alt="Desenho para colorir 1" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Mágico</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Cabeça de Unicórnio"><div class="thumb"><img src="img/unicornios/uni-head.webp" alt="Desenho para colorir 2" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Cabeça de Unicórnio</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Bebê Unicórnio"><div class="thumb"><img src="img/unicornios/uni-baby.webp" alt="Desenho para colorir 3" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Bebê Unicórnio</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio e Arco-Íris"><div class="thumb"><img src="img/unicornios/uni-rainbow.webp" alt="Desenho para colorir 4" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio e Arco-Íris</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio Alado"><div class="thumb"><img src="img/unicornios/uni-butterfly.webp" alt="Desenho para colorir 5" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Alado</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio entre Estrelas"><div class="thumb"><img src="img/unicornios/uni-family.webp" alt="Desenho para colorir 6" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio entre Estrelas</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio no Jardim"><div class="thumb"><img src="img/unicornios/uni-jumping.webp" alt="Desenho para colorir 7" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio no Jardim</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio Sonhador"><div class="thumb"><img src="img/unicornios/uni-stars.webp" alt="Desenho para colorir 8" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Sonhador</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio Dançante"><div class="thumb"><img src="img/unicornios/uni-princess.webp" alt="Desenho para colorir 9" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Dançante</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Unicórnio Real"><div class="thumb"><img src="img/unicornios/uni-clouds.webp" alt="Desenho para colorir 10" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Unicórnio Real</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Noite Mágica do Unicórnio"><div class="thumb"><img src="img/unicornios/uni-flower-crown.webp" alt="Desenho para colorir 11" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Noite Mágica do Unicórnio</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article><article class="pcard" data-title="Arco-Íris Encantado"><div class="thumb"><img src="img/unicornios/uni-sleeping.webp" alt="Desenho para colorir 12" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px;"></div><div class="pbody"><b>Arco-Íris Encantado</b><button class="printbtn" onclick="imprimirCard(this)">&#128438; Imprimir</button></div></article></div></section>
 
 <section class="section"><div class="article">
 <h2>Sobre estes desenhos de unicórnios</h2>
@@ -86,6 +269,22 @@
 <p class="sub">Mais personagens esperando pelos lápis de cor:</p>
 <div class="xlinks"><a href="dinossauros.html">🦕 Dinossauros &bull; 24</a><a href="oceano.html">🐠 Oceano &bull; 20</a><a href="espaco.html">🚀 Espaço &bull; 18</a><a href="princesas.html">👸 Princesas &bull; 26</a><a href="animais.html">🐱 Animais &bull; 28</a><a href="carros.html">🏎️ Carros &bull; 16</a><a href="flores.html">🌸 Flores &bull; 20</a></div></section>
 </div>
+<section class="pm-newsletter">
+  <div class="pm-newsletter-inner">
+    <h2>Get new printables every week</h2>
+    <p>One short email, every Monday morning. The week's best printables, no fluff.</p>
+    
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="access_key" value="b105f3ed-9340-45ed-8e2c-fc252a65b961">
+      <input type="hidden" name="subject" value="New PrintableMama subscriber">
+      <input type="hidden" name="from_name" value="PrintableMama">
+      <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+      <button type="submit">Join free</button>
+    </form>
+    <p class="pm-newsletter-note">No spam, unsubscribe anytime.</p>
+  </div>
+</section>
 <footer class="site-footer no-print"><div class="wrap">
 <div><h3>PrintableMama</h3>
 <p>Desenhos para colorir grátis para imprimir — sem cadastro, sem custo. Feitos com carinho para famílias que amam criar juntas.</p></div>
@@ -99,9 +298,10 @@
 <li><a href="animais.html">Animais</a></li>
 <li><a href="carros.html">Carros</a></li>
 <li><a href="flores.html">Flores</a></li></ul></div>
-<div class="copy"><span>&copy; 2026 PrintableMama — Desenhos grátis para colorir e imprimir.</span><span><a href="../index.html">English version</a></span></div>
+<div class="copy"><span>&copy; 2026 PrintableMama — Desenhos grátis para colorir e imprimir.</span><span><a href="/">English version</a> · <a href="/about.html">About</a> · <a href="/privacy-policy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/disclaimer.html">Disclaimer</a></span></div>
 </div></footer>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"22 Desenhos de Unicórnios para Colorir e Imprimir Grátis","inLanguage":"pt-BR","url":"https://printablemama.com/br/unicornios.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://printablemama.com/"},{"@type":"ListItem","position":2,"name":"Desenhos para Colorir","item":"https://printablemama.com/br/index.html"},{"@type":"ListItem","position":3,"name":"Unicórnios","item":"https://printablemama.com/br/unicornios.html"}]}</script>
 <div id="printSheet" aria-hidden="true"></div>
 <script>
 function imprimirCard(btn){
@@ -114,19 +314,41 @@ function imprimirCard(btn){
 }
 </script>
 <!-- PM-DESIGN-v12 newsletter snippet -->
-<section class="pm-newsletter">
-  <div class="pm-newsletter-inner">
-    <h2>Get new printables every week</h2>
-    <p>One short email, every Monday morning. The week's best printables, no fluff.</p>
-    <!-- OWNER: replace STORE_EMAIL with your email -->
-    <form action="https://formsubmit.co/STORE_EMAIL" method="POST">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-      <input type="hidden" name="_subject" value="New PrintableMama subscriber">
-      <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
-      <button type="submit">Join free</button>
-    </form>
-    <p class="pm-newsletter-note">No spam, unsubscribe anytime.</p>
-  </div>
-</section>
+<script>
+(function(){
+  var pt=(document.documentElement.lang||'').toLowerCase().indexOf('pt')===0;
+  var OK=pt?'Obrigado! Recebemos sua mensagem ✅':'Thank you! We got it ✅';
+  var ERR=pt?'Ops, algo deu errado. Tente de novo.':'Sorry, something went wrong. Please try again.';
+  var SEND=pt?'Enviando…':'Sending…';
+  document.querySelectorAll('form[action="https://api.web3forms.com/submit"]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var b=f.querySelector('button'),t=b?b.innerHTML:'';
+      if(b){b.disabled=true;b.innerHTML=SEND;}
+      var old=f.parentNode.querySelector('.form-msg'); if(old) old.remove();
+      fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+        .then(function(r){return r.json();})
+        .then(function(d){
+          var m=document.createElement('p');m.className='form-msg';m.setAttribute('role','status');
+          m.textContent=d.success?OK:ERR; f.after(m); if(d.success) f.reset();
+        })
+        .catch(function(){var m=document.createElement('p');m.className='form-msg';m.textContent=ERR;f.after(m);})
+        .finally(function(){if(b){b.disabled=false;b.innerHTML=t;}});
+    });
+  });
+})();
+</script>
+<script>
+function pmSetSize(s){
+  var st=document.getElementById('pmPageStyle');
+  if(st){st.textContent='@page{size:'+(s==='a4'?'A4':'letter')+';margin:10mm}';}
+  document.body.classList.toggle('pm-a4',s==='a4');
+  document.body.classList.toggle('pm-letter',s!=='a4');
+  var bl=document.getElementById('btnLetter'),ba=document.getElementById('btnA4');
+  if(bl){bl.classList.toggle('active',s!=='a4');}
+  if(ba){ba.classList.toggle('active',s==='a4');}
+}
+document.body.classList.add('pm-a4');
+</script>
 </body>
 </html>
