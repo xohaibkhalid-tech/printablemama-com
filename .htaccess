@@ -1,0 +1,46 @@
+# PrintableMama.com - Apache configuration
+# Week 1 SEO fixes (18 Oct 2026)
+
+RewriteEngine On
+
+# 1. www -> non-www 301 redirect (SEO: avoid duplicate site)
+RewriteCond %{HTTP_HOST} ^www\.printablemama\.com [NC]
+RewriteRule ^(.*)$ https://printablemama.com/$1 [L,R=301]
+
+# 2. Force HTTPS (if not already handled by Hostinger)
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
+
+# 3. /index.html -> / 301 (consolidate homepage signals)
+Redirect 301 /index.html https://printablemama.com/
+
+# --- PrintableMama old WordPress URL redirects (added 13 Dec 2026) ---
+# Google still indexes pre-static-site WP URLs; send them to current pages.
+RewriteEngine On
+
+# Specific old post URLs -> current pages
+RewriteRule ^printable-2027-calendar/?$ /2027-calendar-printable.html [R=301,L]
+RewriteRule ^printable-2026-calendar/?$ /2026-calendar-printable.html [R=301,L]
+RewriteRule ^printable-thank-you-cards/?$ /thank-you-cards-printable.html [R=301,L]
+RewriteRule ^printable-labels/?$ /stickers-labels.html [R=301,L]
+RewriteRule ^learning/?$ /learning.html [R=301,L]
+
+# Old category URLs -> current category pages
+RewriteRule ^category/free-printables/?$ /browse.html [R=301,L]
+RewriteRule ^category/organization/?$ /planners-organization.html [R=301,L]
+RewriteRule ^category/kids-activities/?$ /kids.html [R=301,L]
+RewriteRule ^category/planners-trackers/?$ /charts-and-trackers.html [R=301,L]
+RewriteRule ^category/labels-tags/?$ /stickers-labels.html [R=301,L]
+RewriteRule ^category/[^/]+/?$ /browse.html [R=301,L]
+
+# Old post slug printable-<topic> -> <topic>-printable.html (only if target exists)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1-printable.html -f
+RewriteRule ^printable-([a-z0-9-]+)/?$ /$1-printable.html [R=301,L]
+
+# Old post slug <slug> -> <slug>.html (only if target exists, never real dirs/files)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([a-z0-9-]+)/?$ /$1.html [R=301,L]
+# --- end old URL redirects ---
